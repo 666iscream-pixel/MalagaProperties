@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import PropertyCard from '../../components/PropertyCard.astro';
+import LeadForm from '../../components/LeadForm.astro';
 import { getProperties, formatPrice, similarTo } from '../../lib/feed';
 import { site, url, wa, tg, tel } from '../../data/site';
 
@@ -81,9 +82,8 @@ const details = [
           <a class="btn" href="#request" style="margin-top:12px">Записаться на просмотр</a>
           <div class="prop-head__actions">
             <button class="round" type="button" data-fav={p.ref} title="В избранное" aria-label="В избранное"><Icon name="heart" /></button>
-            <button class="round" type="button" data-compare={p.ref} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
+            <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
             <button class="round" type="button" data-share={pageUrl} title="Поделиться" aria-label="Поделиться"><Icon name="share" /></button>
-            <button class="round" type="button" onclick="window.print()" title="Распечатать" aria-label="Распечатать"><Icon name="print" /></button>
           </div>
         </div>
       </div>
@@ -159,6 +159,39 @@ const details = [
           }
         </section>
 
+        <section class="tile" id="mortgage">
+          <h2 style="font-size:24px;margin-bottom:20px">Ипотечный калькулятор</h2>
+          <form class="calc" data-calc>
+            <div class="calc__inputs">
+              <label>Стоимость объекта, €<input name="price" type="number" min="0" step="1000" value={p.price} /></label>
+              <label>Первый взнос, %<input name="down" type="number" min="0" max="100" step="5" value="30" /></label>
+              <label>Ставка, % годовых<input name="rate" type="number" min="0" step="0.1" value="3.5" /></label>
+              <label>Срок, лет<input name="years" type="number" min="1" max="40" value="25" /></label>
+            </div>
+            <div class="calc__chart">
+              <div class="donut">
+                <svg viewBox="0 0 42 42" aria-hidden="true">
+                  <circle class="donut__bg" cx="21" cy="21" r="15.915" />
+                  <circle class="donut__seg donut__seg--down" cx="21" cy="21" r="15.915" data-seg="down" />
+                  <circle class="donut__seg donut__seg--loan" cx="21" cy="21" r="15.915" data-seg="loan" />
+                  <circle class="donut__seg donut__seg--interest" cx="21" cy="21" r="15.915" data-seg="interest" />
+                </svg>
+                <div class="donut__center">
+                  <strong data-out="monthly">—</strong>
+                  <span>в месяц</span>
+                </div>
+              </div>
+              <ul class="legend">
+                <li><i class="legend__down"></i>Первый взнос<b data-out="down">—</b></li>
+                <li><i class="legend__loan"></i>Сумма кредита<b data-out="loan">—</b></li>
+                <li><i class="legend__interest"></i>Проценты банку<b data-out="interest">—</b></li>
+                <li class="legend__total">Итого с учётом процентов<b data-out="total">—</b></li>
+              </ul>
+            </div>
+          </form>
+          <p class="form__note" style="margin-top:14px">Расчёт примерный. Налоги и расходы на оформление сделки не включены — посчитаем их под конкретный объект.</p>
+        </section>
+
         {
           p.lat && p.lng && (
             <section class="tile">
@@ -180,13 +213,7 @@ const details = [
         <section class="tile" id="request">
           <h2 style="font-size:22px">Узнать подробнее</h2>
           <p class="muted" style="margin:8px 0 16px;font-size:14px">Ответим в течение часа и запишем на просмотр — лично или по видеосвязи.</p>
-          <form class="form" data-lead data-ref={p.ref} data-title={p.title}>
-            <input name="name" required placeholder="Ваше имя" autocomplete="name" />
-            <input name="phone" required type="tel" placeholder="Телефон или WhatsApp" autocomplete="tel" />
-            <textarea name="message">{`Здравствуйте! Интересует объект ${p.ref}. Хочу узнать подробнее и записаться на просмотр.`}</textarea>
-            <button class="btn" type="submit">Отправить заявку</button>
-            <p class="form__note">Прототип: заявка откроется в WhatsApp. На рабочем сайте она сразу попадёт в CRM Inmobalia.</p>
-          </form>
+          <LeadForm name="property" ref={p.ref} title={p.title} message={`Здравствуйте! Интересует объект ${p.ref}. Хочу узнать подробнее и записаться на просмотр.`} />
           <div class="contact-row" style="margin-top:10px">
             <a class="btn btn--wa btn--sm" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
             <a class="btn btn--ghost btn--sm" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
@@ -194,27 +221,6 @@ const details = [
           <a class="btn btn--ghost btn--sm" href={tel} style="width:100%;margin-top:8px"><Icon name="phone" />{site.phone}</a>
         </section>
 
-        <section class="tile" id="mortgage">
-          <h2 style="font-size:22px;margin-bottom:14px">Ипотечный калькулятор</h2>
-          <form class="calc" data-calc>
-            <label>Стоимость, €<input name="price" type="number" min="0" step="1000" value={p.price} /></label>
-            <div class="calc__grid">
-              <label>Первый взнос, %<input name="down" type="number" min="0" max="100" step="5" value="30" /></label>
-              <label>Ставка, % годовых<input name="rate" type="number" min="0" step="0.1" value="3.5" /></label>
-            </div>
-            <label>Срок, лет<input name="years" type="number" min="1" max="40" value="25" /></label>
-            <div class="calc__result">
-              <span class="muted" style="font-size:13px">Ежемесячный платёж</span>
-              <strong data-out="monthly">—</strong>
-              <dl>
-                <div><dt>Первый взнос</dt><dd data-out="down">—</dd></div>
-                <div><dt>Сумма кредита</dt><dd data-out="loan">—</dd></div>
-                <div><dt>Переплата</dt><dd data-out="interest">—</dd></div>
-              </dl>
-            </div>
-            <p class="form__note">Расчёт примерный. Налоги и расходы на оформление сделки не включены — посчитаем их под конкретный объект.</p>
-          </form>
-        </section>
       </aside>
     </div>
 
@@ -275,7 +281,7 @@ const details = [
     });
   }
 
-  // ипотечный калькулятор (аннуитет)
+  // ипотечный калькулятор (аннуитет) с круговой диаграммой: взнос / кредит / проценты
   const calc = document.querySelector<HTMLFormElement>('[data-calc]');
   if (calc) {
     const eur = (n: number) => `${new Intl.NumberFormat('ru-RU').format(Math.round(n))} €`;
@@ -283,30 +289,36 @@ const details = [
       const el = calc.querySelector(`[data-out="${k}"]`);
       if (el) el.textContent = v;
     };
+    const segs = (parts: Record<string, number>) => {
+      const total = Object.values(parts).reduce((x, y) => x + y, 0) || 1;
+      let offset = 25; // начало сверху
+      for (const [k, v] of Object.entries(parts)) {
+        const el = calc.querySelector<SVGCircleElement>(`[data-seg="${k}"]`);
+        if (!el) continue;
+        const len = (v / total) * 100;
+        el.style.strokeDasharray = `${len} ${100 - len}`;
+        el.style.strokeDashoffset = String(offset);
+        offset = (offset - len + 100) % 100;
+      }
+    };
     const run = () => {
       const f = new FormData(calc);
       const price = Number(f.get('price')) || 0;
-      const down = price * (Number(f.get('down')) || 0) / 100;
+      const down = (price * (Number(f.get('down')) || 0)) / 100;
       const loan = Math.max(0, price - down);
       const r = (Number(f.get('rate')) || 0) / 100 / 12;
       const n = (Number(f.get('years')) || 1) * 12;
       const monthly = r ? (loan * r) / (1 - Math.pow(1 + r, -n)) : loan / n;
+      const interest = Math.max(0, monthly * n - loan);
       out('monthly', eur(monthly));
       out('down', eur(down));
       out('loan', eur(loan));
-      out('interest', eur(monthly * n - loan));
+      out('interest', eur(interest));
+      out('total', eur(down + loan + interest));
+      segs({ down, loan, interest });
     };
     calc.addEventListener('input', run);
     calc.addEventListener('submit', (e) => e.preventDefault());
     run();
   }
-
-  // заявка: в прототипе открывается WhatsApp с заполненным текстом
-  const lead = document.querySelector<HTMLFormElement>('[data-lead]');
-  lead?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = new FormData(lead);
-    const text = `${f.get('message')}\n\nИмя: ${f.get('name')}\nТелефон: ${f.get('phone')}\nОбъект: ${lead.dataset.ref} — ${lead.dataset.title}\n${location.href}`;
-    window.open(`https://wa.me/34633123856?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-  });
 </script>

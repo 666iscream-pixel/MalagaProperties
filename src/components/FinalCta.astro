@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import LeadForm from './LeadForm.astro';
 import { tel, tg, wa } from '../data/site';
 
 interface Props {
@@ -8,19 +9,23 @@ interface Props {
 }
 const {
   title = 'Расскажите, что вы ищете',
-  text = 'Опишите бюджет, район и тип жилья — подберём объекты из базы 1000 агентств и пришлём подборку в мессенджер.',
+  text = 'Опишите бюджет, район и тип жилья — пришлём подборку объектов и ответим на вопросы о покупке.',
 } = Astro.props;
 const msg = 'Здравствуйте! Хочу купить недвижимость. Бюджет: … Район: …';
 ---
 
-<section class="tile tile--accent cta" id="contact-cta">
-  <div>
+<section class="tile tile--accent final" id="contact-cta">
+  <div class="final__text">
     <h2>{title}</h2>
     <p>{text}</p>
+    <div class="cta__actions">
+      <a class="btn btn--light" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+      <a class="btn btn--light" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
+      <a class="btn btn--light" href={tel}><Icon name="phone" />Позвонить</a>
+    </div>
   </div>
-  <div class="cta__actions">
-    <a class="btn btn--light" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
-    <a class="btn btn--light" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
-    <a class="btn btn--light" href={tel}><Icon name="phone" />Позвонить</a>
+  <div class="final__form">
+    <h3>Или оставьте заявку</h3>
+    <LeadForm name="request" />
   </div>
 </section>

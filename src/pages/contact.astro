@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import LeadForm from '../components/LeadForm.astro';
 import { site, url, wa, tg, tel } from '../data/site';
 const hello = 'Здравствуйте! Интересует покупка недвижимости.';
 ---
@@ -25,8 +26,14 @@ const hello = 'Здравствуйте! Интересует покупка н�
             <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook" style="background:var(--page)"><Icon name="facebook" /></a>
           </div>
         </div>
-        <iframe src={site.mapEmbed} title="Офис на карте" loading="lazy" style="width:100%;height:440px;border:0;border-radius:20px"></iframe>
+        <div class="final__form" style="border:1px solid var(--line)">
+          <h3>Оставьте заявку</h3>
+          <LeadForm name="contact" />
+        </div>
       </div>
+    </section>
+    <section class="tile" style="padding:0;overflow:hidden">
+      <iframe src={site.mapEmbed} title="Офис на карте" loading="lazy" style="display:block;width:100%;height:420px;border:0"></iframe>
     </section>
   </main>
 </Base>

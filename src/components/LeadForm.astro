@@ -1,0 +1,53 @@
+---
+// Форма заявки с email. Отправка пока не подключена (решение клиента);
+// позже — письмо на почту агентства и во «входящие заявки» Inmobalia по их спецификации.
+interface Props {
+  name?: string;
+  ref?: string;
+  title?: string;
+  message?: string;
+  button?: string;
+  compact?: boolean;
+}
+const {
+  name = 'lead',
+  ref = '',
+  title = '',
+  message = '',
+  button = 'Отправить заявку',
+  compact = false,
+} = Astro.props;
+---
+
+<form class:list={['form', { 'form--compact': compact }]} name={name} data-lead-form>
+  <input type="hidden" name="ref" value={ref} />
+  <input type="hidden" name="object" value={title} />
+  <input type="hidden" name="page" value="" data-page />
+  <input name="name" required placeholder="Ваше имя" autocomplete="name" />
+  <div class="form__row">
+    <input name="email" type="email" required placeholder="Email" autocomplete="email" />
+    <input name="phone" type="tel" placeholder="Телефон / WhatsApp" autocomplete="tel" />
+  </div>
+  <textarea name="message" placeholder="Какой объект ищете: район, бюджет, сроки">{message}</textarea>
+  <label class="form__consent">
+    <input type="checkbox" name="consent" required />
+    <span>Согласен на обработку персональных данных для ответа на заявку</span>
+  </label>
+  <button class="btn" type="submit">{button}</button>
+  <p class="form__status" data-status hidden></p>
+</form>
+
+<script>
+  // прототип: заявка никуда не уходит, только показываем, как будет выглядеть ответ
+  document.querySelectorAll<HTMLFormElement>('[data-lead-form]').forEach((form) => {
+    const page = form.querySelector<HTMLInputElement>('[data-page]');
+    if (page) page.value = location.href;
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      status.className = 'form__status is-ok';
+      status.textContent = 'Спасибо! Мы свяжемся с вами в течение часа. (Прототип: отправка заявок пока не подключена.)';
+      status.hidden = false;
+    });
+  });
+</script>

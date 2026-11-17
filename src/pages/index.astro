@@ -20,7 +20,7 @@ const best = [...all]
 
 const steps = [
   ['Консультация', 'Обсуждаем бюджет, цели покупки и районы: жить, отдыхать или сдавать.'],
-  ['Подбор объектов', 'Ищем по базе 1000 агентств Коста-дель-Соль и присылаем подборку.'],
+  ['Подбор объектов', 'Присылаем подборку под ваш запрос и честно рассказываем о плюсах и минусах каждого варианта.'],
   ['Просмотры', 'Показываем объекты лично или по видеосвязи, если вы ещё не в Испании.'],
   ['Проверка и документы', 'NIE, банковский счёт, юридическая проверка объекта и продавца.'],
   ['Резерв и задаток', 'Ведём переговоры о цене и подписываем договор задатка (arras).'],
@@ -28,13 +28,13 @@ const steps = [
 ];
 ---
 
-<Base title="Купить недвижимость в Малаге, Марбелье и Нерхе — Malaga Community">
+<Base title="Купить недвижимость в Малаге, Марбелье и Нерхе — Malaga Community" active="home">
   <main class="wrap">
     <section class="tile hero">
       <img class="hero__bg" src={url('/img/hero.jpg')} alt="" fetchpriority="high" />
       <p class="hero__slogan">Жить в Испании — отличная идея.</p>
       <h1>Недвижимость на <span style="color:var(--accent-light)">Коста-дель-Соль</span></h1>
-      <p class="hero__lead">Квартиры, виллы и новостройки в Малаге, Марбелье и Нерхе. Объекты 1000 агентств в одном поиске и сопровождение сделки на русском.</p>
+      <p class="hero__lead">Подберём квартиру, виллу или новостройку в Малаге, Марбелье и Нерхе, проверим документы и проведём сделку до ключей — на русском языке.</p>
       <SearchForm />
     </section>
 
@@ -104,27 +104,27 @@ const steps = [
     </div>
 
     <section class="tile tile--tint" id="steps">
-      <div class="head">
-        <div>
+      <div class="process">
+        <div class="process__head">
           <p class="eyebrow">Как купить</p>
           <h2><span class="hl">Шаги</span> покупки недвижимости в Испании</h2>
-          <p class="lead">Ведём сделку от первого звонка до ключей — на русском языке и с юристом.</p>
+          <p class="lead" style="margin-top:14px">Ведём сделку от первого звонка до ключей — на русском языке, вместе с юристом. Обычно от выбора объекта до сделки проходит 1–3 месяца.</p>
+          <div class="section-foot">
+            <a class="btn" href={url('/about/')}>Подробнее о нас и офисе →</a>
+            <a class="link" href={url('/blog/kak-kupit-nedvizhimost-v-ispanii/')}>Гид по покупке</a>
+          </div>
         </div>
-      </div>
-      <ol class="steps">
-        {
-          steps.map(([t, d], i) => (
-            <li class="step">
-              <span class="step__num">{i + 1}</span>
-              <h3>{t}</h3>
-              <p>{d}</p>
-            </li>
-          ))
-        }
-      </ol>
-      <div class="section-foot">
-        <a class="btn" href={url('/about/')}>Подробнее о нас и нашем офисе →</a>
-        <a class="link" href={url('/blog/kak-kupit-nedvizhimost-v-ispanii/')}>Гид по покупке в блоге</a>
+        <ol class="timeline">
+          {
+            steps.map(([t, d], i) => (
+              <li>
+                <span class="timeline__num">{i + 1}</span>
+                <h3>{t}</h3>
+                <p>{d}</p>
+              </li>
+            ))
+          }
+        </ol>
       </div>
     </section>
 
@@ -167,11 +167,11 @@ const steps = [
         <div>
           <p class="eyebrow">О нас</p>
           <h2><span class="hl">Malaga</span> Community</h2>
-          <p class="lead" style="margin-top:14px">4 года помогаем иностранцам переехать и обустроиться на Коста-дель-Соль. Знаем рынок изнутри, работаем с сетью из 1000 агентств и ведём сделку на русском языке.</p>
+          <p class="lead" style="margin-top:14px">4 года помогаем иностранцам переехать и обустроиться на Коста-дель-Соль. Знаем рынок изнутри, проверяем каждый объект и ведём сделку на русском языке.</p>
           <ul class="facts">
             <li><strong>4 года</strong><span>на рынке Испании</span></li>
-            <li><strong>400+</strong><span>контрактов для клиентов</span></li>
-            <li><strong>1000</strong><span>агентств в нашей базе</span></li>
+            <li><strong>400+</strong><span>контрактов аренды для клиентов</span></li>
+            <li><strong>5,0</strong><span>рейтинг в Google Maps</span></li>
           </ul>
           <a class="btn" href={url('/about/')}>Подробнее о нас →</a>
         </div>

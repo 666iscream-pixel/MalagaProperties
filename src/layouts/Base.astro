@@ -10,10 +10,11 @@ interface Props {
   description?: string;
   active?: string;
 }
-const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Объекты 1000 агентств, сопровождение сделки на русском.', active } = Astro.props;
+const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Подбор объектов и сопровождение сделки на русском языке.', active } = Astro.props;
 const fullTitle = title.includes('Malaga Community') ? title : `${title} — Malaga Community`;
 
 const links = [
+  { key: 'home', href: url('/'), label: 'Главная' },
   { key: 'search', href: url('/search/'), label: 'Купить' },
   { key: 'regions', href: url('/#regions'), label: 'Регионы' },
   { key: 'steps', href: url('/#steps'), label: 'Как купить' },
@@ -69,7 +70,7 @@ const hello = 'Здравствуйте! Интересует покупка н�
         <div class="footer__grid">
           <div class="footer__brand">
             <a href={url('/')}><img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" loading="lazy" /></a>
-            <p>Покупка недвижимости на Коста-дель-Соль. Объекты 1000 агентств и сопровождение сделки на русском языке.</p>
+            <p>Покупка недвижимости на Коста-дель-Соль: подбор объектов, проверка документов и сопровождение сделки на русском языке.</p>
           </div>
           {
             regions.map((r) => (
@@ -116,8 +117,13 @@ const hello = 'Здравствуйте! Интересует покупка н�
       <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
     </nav>
     <div class="compare-bar" data-compare-bar hidden>
-      <span>К сравнению: <b data-compare-count>0</b></span>
+      <div class="compare-bar__thumbs" data-compare-thumbs></div>
+      <div class="compare-bar__text">
+        <b>Сравнение</b>
+        <span><span data-compare-count>0</span> из 4 объектов</span>
+      </div>
       <a class="btn btn--sm" href={url('/favorites/#compare')}>Сравнить</a>
+      <button class="compare-bar__clear" type="button" data-compare-clear aria-label="Очистить сравнение" title="Очистить">×</button>
     </div>
 
     <script>
@@ -137,6 +143,14 @@ const hello = 'Здравствуйте! Интересует покупка н�
         document.dispatchEvent(new CustomEvent('mc:store'));
       };
 
+      // миниатюры для плашки сравнения: ref → фото
+      const readMap = (): Record<string, string> => {
+        try {
+          return JSON.parse(localStorage.getItem('mc-compare-img') || '{}');
+        } catch {
+          return {};
+        }
+      };
       const sync = () => {
         const fav = read(KEY.fav);
         const cmp = read(KEY.compare);
@@ -161,6 +175,18 @@ const hello = 'Здравствуйте! Интересует покупка н�
           bar.hidden = cmp.length === 0 || onFavPage;
           const c = bar.querySelector('[data-compare-count]');
           if (c) c.textContent = String(cmp.length);
+          const imgs = readMap();
+          const thumbs = bar.querySelector('[data-compare-thumbs]');
+          if (thumbs) {
+            thumbs.innerHTML = '';
+            for (const ref of cmp) {
+              if (!imgs[ref]) continue;
+              const i = document.createElement('img');
+              i.src = imgs[ref] || '';
+              i.alt = '';
+              thumbs.appendChild(i);
+            }
+          }
         }
       };
 
@@ -179,8 +205,20 @@ const hello = 'Здравствуйте! Интересует покупка н�
           e.preventDefault();
           const list = read(KEY.compare);
           const id = cmp.dataset.compare!;
+          const img = cmp.dataset.img || cmp.closest<HTMLElement>('[data-card]')?.dataset.img || '';
+          if (img) {
+            const map = readMap();
+            map[id] = img;
+            try {
+              localStorage.setItem('mc-compare-img', JSON.stringify(map));
+            } catch {}
+          }
           if (list.includes(id)) write(KEY.compare, list.filter((x) => x !== id));
           else write(KEY.compare, [...list, id].slice(-4));
+          return;
+        }
+        if (t.closest('[data-compare-clear]')) {
+          write(KEY.compare, []);
           return;
         }
         const share = t.closest<HTMLElement>('[data-share]');

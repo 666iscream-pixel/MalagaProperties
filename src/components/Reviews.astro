@@ -1,40 +1,63 @@
 ---
+// Отзывы: один крупный отзыв со стрелками и точками + плитка «Ещё больше отзывов» (как на лендинге)
+import Icon from './Icon.astro';
 import { reviews } from '../data/reviews';
-import { url } from '../data/site';
+import { site, url } from '../data/site';
 ---
 
-<section class="tile" id="reviews">
-  <div class="head">
-    <div>
-      <p class="eyebrow">Отзывы</p>
-      <h2><span class="hl">Что</span> говорят наши клиенты</h2>
-    </div>
-    <div class="rail-arrows" data-rail-wrap-controls>
-      <button class="arrow" type="button" data-dir="-1" aria-label="Назад">‹</button>
-      <button class="arrow" type="button" data-dir="1" aria-label="Вперёд">›</button>
-    </div>
-  </div>
-  <div class="rail-wrap" data-rail-wrap>
-    <div class="rail">
-      {
-        reviews.map((r) => (
-          <figure class="review">
-            <blockquote>{r.quote}</blockquote>
-            <figcaption>
-              <img src={url(r.avatar)} alt="" width="52" height="52" loading="lazy" />
-              <span>
-                {r.author}
-                <small>
+<div class="duo duo--reviews" id="reviews">
+  <section class="tile">
+    <p class="eyebrow">Отзывы</p>
+    <div class="slider" data-slider>
+      <button class="arrow slider__arrow slider__arrow--prev" type="button" data-slide="-1" aria-label="Предыдущий отзыв">‹</button>
+      <div class="slider__track">
+        {
+          reviews.map((r) => (
+            <figure class="quote">
+              <blockquote>{r.quote}</blockquote>
+              <figcaption>
+                <img src={url(r.avatar)} alt="" width="72" height="72" loading="lazy" />
+                <span>
+                  {r.author}
                   <a href={r.link} target="_blank" rel="noopener">
                     Отзыв в Instagram
                   </a>
-                </small>
-              </span>
-            </figcaption>
-          </figure>
-        ))
-      }
+                </span>
+              </figcaption>
+            </figure>
+          ))
+        }
+      </div>
+      <button class="arrow slider__arrow slider__arrow--next" type="button" data-slide="1" aria-label="Следующий отзыв">›</button>
+      <div class="dots" aria-hidden="true">
+        {reviews.map((_, i) => <span class:list={['dot', { 'is-active': i === 0 }]} />)}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+  <aside class="tile tile--accent more">
+    <p class="more__rating">5,0 <span aria-hidden="true">★★★★★</span></p>
+    <p class="more__note">106 отзывов в Google Maps</p>
+    <h3>Ещё больше отзывов</h3>
+    <p>Отзывы наших клиентов собраны в Instagram и в Google Maps.</p>
+    <div class="more__links">
+      <a class="more__btn" href={site.instagram} target="_blank" rel="noopener"><Icon name="instagram" />Instagram</a>
+      <a class="more__btn" href={site.googleReviews} target="_blank" rel="noopener"><Icon name="pin" />Google Maps</a>
+    </div>
+  </aside>
+</div>
 
+<script>
+  document.querySelectorAll<HTMLElement>('[data-slider]').forEach((slider) => {
+    const track = slider.querySelector<HTMLElement>('.slider__track')!;
+    const dots = slider.querySelectorAll<HTMLElement>('.dot');
+    const count = track.children.length;
+    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    slider.querySelectorAll<HTMLButtonElement>('[data-slide]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const next = (current() + Number(b.dataset.slide) + count) % count;
+        track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' });
+      }),
+    );
+    track.addEventListener('scroll', () => dots.forEach((d, i) => d.classList.toggle('is-active', i === current())), { passive: true });
+  });
+</script>
