@@ -47,7 +47,7 @@ const details = [
 ].filter(Boolean) as [string, string | number][];
 ---
 
-<Base title={`${p.title} — ${formatPrice(p.price)}`} description={`${p.type}, ${place}: ${p.beds} спальни, ${p.built} м². ${formatPrice(p.price)}. Номер ${p.ref}.`}>
+<Base title={`${p.type}, ${p.areaName} — ${formatPrice(p.price)}`} image={p.images[0]} type="article" description={`${p.type}, ${place}: ${p.beds} спальни, ${p.built} м². ${formatPrice(p.price)}. Номер ${p.ref}.`}>
   <main class="wrap">
     <section class="tile" style="padding-bottom:calc(var(--pad) * .7)">
       <nav class="crumbs" aria-label="Навигация">
@@ -60,7 +60,7 @@ const details = [
         {
           p.images.slice(0, 5).map((src, i) => (
             <button type="button" data-open={i} aria-label={`Фото ${i + 1}`}>
-              <img src={src} alt={i === 0 ? p.title : ''} loading={i === 0 ? 'eager' : 'lazy'} />
+              <img src={src} alt={`${p.title} — фото ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} />
               {i === Math.min(4, p.images.length - 1) && <span class="gallery__all">Все фото ({p.images.length})</span>}
             </button>
           ))
@@ -83,7 +83,9 @@ const details = [
           <div class="prop-head__actions">
             <button class="round" type="button" data-fav={p.ref} title="В избранное" aria-label="В избранное"><Icon name="heart" /></button>
             <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} data-title={p.title} data-price={formatPrice(p.price)} data-href={url(`/property/${p.slug}/`)} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
-            <button class="round" type="button" data-share={pageUrl} title="Поделиться" aria-label="Поделиться"><Icon name="share" /></button>
+            <a class="round" href={`https://wa.me/?text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}: ${pageUrl}`)}`} target="_blank" rel="noopener" title="Отправить в WhatsApp" aria-label="Отправить в WhatsApp"><Icon name="wa" /></a>
+            <a class="round" href={`https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}`)}`} target="_blank" rel="noopener" title="Отправить в Telegram" aria-label="Отправить в Telegram"><Icon name="tg" /></a>
+            <button class="round" type="button" data-share={pageUrl} title="Поделиться или скопировать ссылку" aria-label="Поделиться"><Icon name="share" /></button>
           </div>
         </div>
       </div>

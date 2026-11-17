@@ -9,20 +9,48 @@ interface Props {
   title: string;
   description?: string;
   active?: string;
+  image?: string; // картинка для превью ссылки в мессенджерах и соцсетях
+  type?: string;
 }
-const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Подбор объектов, проверка документов и сопровождение сделки.', active } = Astro.props;
+const {
+  title,
+  description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Подбор объектов, проверка документов и сопровождение сделки.',
+  active,
+  image,
+  type = 'website',
+} = Astro.props;
 const fullTitle = title.includes('Malaga Community') ? title : `${title} — Malaga Community`;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const ogImage = new URL(image ?? url('/img/hero.jpg'), Astro.site ?? Astro.url).href;
 
 const links = [
   { key: 'home', href: url('/'), label: 'Главная' },
-  { key: 'search', href: url('/search/'), label: 'Купить' },
+  { key: 'search', href: url('/search/'), label: 'Каталог' },
   { key: 'regions', href: url('/#regions'), label: 'Регионы' },
-  { key: 'steps', href: url('/#steps'), label: 'Как купить' },
+  { key: 'steps', href: url('/#steps'), label: 'Этапы покупки' },
   { key: 'blog', href: url('/blog/'), label: 'Блог' },
   { key: 'about', href: url('/about/'), label: 'О нас' },
   { key: 'contact', href: url('/contact/'), label: 'Контакты' },
 ];
+// языки: пока только русский; остальные — после утверждения макета
+const langs = [
+  { code: 'RU', on: true },
+  { code: 'ES', on: false },
+  { code: 'UA', on: false },
+  { code: 'EN', on: false },
+];
 const hello = 'Здравствуйте! Интересует покупка недвижимости.';
+const org = {
+  '@context': 'https://schema.org',
+  '@type': 'RealEstateAgent',
+  name: 'Malaga Community',
+  url: new URL(url('/'), Astro.site ?? Astro.url).href,
+  logo: new URL(url('/img/logo-full.png'), Astro.site ?? Astro.url).href,
+  telephone: site.phone,
+  address: { '@type': 'PostalAddress', streetAddress: 'Pl. de la Solidaridad, 12, 5ª planta', postalCode: '29006', addressLocality: 'Málaga', addressCountry: 'ES' },
+  areaServed: ['Málaga', 'Marbella', 'Nerja'],
+  sameAs: [site.instagram, site.tiktok, site.facebook],
+};
 ---
 
 <!doctype html>
@@ -32,28 +60,68 @@ const hello = 'Здравствуйте! Интересует покупка н�
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#0797b0" />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content="Malaga Community" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href={url('/img/logo.png')} />
+    <script type="application/ld+json" set:html={JSON.stringify(org)} />
     <slot name="head" />
   </head>
   <body data-base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+    <div class="topbar">
+      <div class="wrap topbar__inner">
+        <div class="topbar__contacts">
+          <a href={tel}><Icon name="phone" />{site.phone}</a>
+          <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+          <span class="topbar__addr"><Icon name="pin" />Málaga, Pl. de la Solidaridad 12</span>
+        </div>
+        <div class="topbar__side">
+          <div class="topbar__socials">
+            <a href={site.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icon name="instagram" /></a>
+            <a href={site.tiktok} target="_blank" rel="noopener" aria-label="TikTok"><Icon name="tiktok" /></a>
+            <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook"><Icon name="facebook" /></a>
+          </div>
+          <div class="langs" role="group" aria-label="Язык сайта">
+            {
+              langs.map((l) =>
+                l.on ? (
+                  <span class="langs__item is-active" aria-current="true">{l.code}</span>
+                ) : (
+                  <span class="langs__item is-soon" title="Перевод появится после утверждения макета">{l.code}</span>
+                ),
+              )
+            }
+          </div>
+        </div>
+      </div>
+    </div>
     <header class="nav">
       <div class="wrap nav__inner">
         <a class="brand" href={url('/')} aria-label="Malaga Community — на главную">
           <img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" />
         </a>
         <nav class="nav__links" aria-label="Основное меню">
-          {links.map((l) => <a href={l.href} class:list={{ 'is-active': active === l.key }}>{l.label}</a>)}
+          {links.map((l) => <a href={l.href} class:list={{ 'is-active': active === l.key }} aria-current={active === l.key ? 'page' : undefined}>{l.label}</a>)}
           <a class="nav__rent" href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
         </nav>
         <div class="nav__side">
-          <a class="fav-link" href={url('/favorites/')} aria-label="Избранное">
+          <a class="nav__icon" href={url('/favorites/')} aria-label="Избранное" title="Избранное">
             <Icon name="heart" />
-            <span class="fav-link__count" data-fav-count hidden>0</span>
+            <span class="nav__count" data-fav-count hidden>0</span>
           </a>
-          <a class="btn" href={wa(hello)} target="_blank" rel="noopener">Написать</a>
-          <button class="burger" type="button" aria-label="Меню" data-burger><Icon name="menu" /></button>
+          <a class="nav__icon" href={url('/compare/')} aria-label="Сравнение" title="Сравнение">
+            <Icon name="compare" />
+            <span class="nav__count" data-cmp-head hidden>0</span>
+          </a>
+          <a class="btn nav__cta" href={wa('Здравствуйте! Помогите подобрать объект.')} target="_blank" rel="noopener">Подобрать объект</a>
+          <button class="burger" type="button" aria-label="Меню" aria-expanded="false" data-burger><Icon name="menu" /></button>
         </div>
       </div>
       <nav class="drawer" data-drawer aria-label="Меню">
@@ -61,6 +129,9 @@ const hello = 'Здравствуйте! Интересует покупка н�
         <a href={url('/favorites/')}>Избранное</a>
         <a href={url('/compare/')}>Сравнение</a>
         <a href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
+        <div class="langs langs--drawer" role="group" aria-label="Язык сайта">
+          {langs.map((l) => <span class:list={['langs__item', l.on ? 'is-active' : 'is-soon']}>{l.code}</span>)}
+        </div>
       </nav>
     </header>
 
@@ -116,6 +187,7 @@ const hello = 'Здравствуйте! Интересует покупка н�
       <a href={tel}><Icon name="phone" />Позвонить</a>
       <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
       <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
+      <button type="button" data-cmp-toggle><Icon name="compare" />Сравнение<span class="nav__count" data-cmp-mob hidden>0</span></button>
     </nav>
     <aside class="cmp" data-cmp hidden aria-label="Сравнение объектов">
       <button class="cmp__tab" type="button" data-cmp-toggle aria-label="Открыть сравнение">
@@ -175,6 +247,10 @@ const hello = 'Здравствуйте! Интересует покупка н�
           b.classList.toggle('is-on', on);
           b.setAttribute('aria-pressed', String(on));
         });
+        document.querySelectorAll<HTMLElement>('[data-cmp-head], [data-cmp-mob]').forEach((el) => {
+          el.textContent = String(cmp.length);
+          el.hidden = cmp.length === 0;
+        });
         const count = document.querySelector<HTMLElement>('[data-fav-count]');
         if (count) {
           count.textContent = String(fav.length);
@@ -185,7 +261,8 @@ const hello = 'Здравствуйте! Интересует покупка н�
         if (panel) {
           const meta = readMap();
           // объекты, добавленные без данных (например, до обновления сайта): подтягиваем из каталога
-          if (cmp.some((r) => !meta[r]?.title) && !metaLoading) {
+          // данные панели обновляем из каталога один раз за визит: фото и цены могли измениться
+          if (cmp.length && !metaLoading) {
             metaLoading = true;
             fetch(`${document.body.dataset.base || ''}/data/properties.json`)
               .then((r) => r.json())
@@ -199,7 +276,7 @@ const hello = 'Здравствуйте! Интересует покупка н�
               })
               .catch(() => {});
           }
-          panel.hidden = cmp.length === 0 || location.pathname.includes('/compare');
+          panel.hidden = (cmp.length === 0 && !panel.classList.contains('is-open')) || location.pathname.includes('/compare');
           panel.querySelectorAll('[data-cmp-count]').forEach((el) => (el.textContent = String(cmp.length)));
           const list = panel.querySelector('[data-cmp-list]')!;
           list.innerHTML = '';
@@ -213,7 +290,10 @@ const hello = 'Здравствуйте! Интересует покупка н�
             list.appendChild(li);
           }
           const hint = panel.querySelector<HTMLElement>('[data-cmp-hint]');
-          if (hint) hint.hidden = cmp.length >= 2;
+          if (hint) {
+            hint.hidden = cmp.length >= 2;
+            hint.textContent = cmp.length === 0 ? 'Нажмите значок сравнения на карточке объекта, чтобы добавить его сюда.' : 'Добавьте ещё хотя бы один объект, чтобы сравнить.';
+          }
           panel.querySelector('[data-cmp-go]')?.classList.toggle('is-disabled', cmp.length < 2);
         }
       };
@@ -253,6 +333,7 @@ const hello = 'Здравствуйте! Интересует покупка н�
         }
         if (t.closest('[data-cmp-toggle]')) {
           document.querySelector('[data-cmp]')?.classList.toggle('is-open');
+          sync();
           return;
         }
         if (t.closest('[data-cmp-go].is-disabled')) {
@@ -296,7 +377,11 @@ const hello = 'Здравствуйте! Интересует покупка н�
       // меню на планшетах и телефонах
       const burger = document.querySelector('[data-burger]');
       const drawer = document.querySelector('[data-drawer]');
-      burger?.addEventListener('click', () => drawer?.classList.toggle('is-open'));
+      burger?.addEventListener('click', () => {
+        const open = !drawer?.classList.contains('is-open');
+        drawer?.classList.toggle('is-open', open);
+        burger.setAttribute('aria-expanded', String(open));
+      });
       drawer?.addEventListener('click', (e) => {
         if ((e.target as HTMLElement).closest('a')) drawer.classList.remove('is-open');
       });

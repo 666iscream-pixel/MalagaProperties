@@ -183,12 +183,13 @@ const { items, live = false, map = true } = Astro.props;
         const lat = Number(c.dataset.lat), lng = Number(c.dataset.lng);
         if (!lat || !lng) continue;
         pts.push([lat, lng]);
-        const href = c.querySelector('h3 a')?.getAttribute('href') || '#';
-        const price = c.querySelector('.card__price')?.textContent || '';
+        const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]!);
+        const href = esc(c.querySelector('h3 a')?.getAttribute('href') || '#');
+        const price = esc(c.querySelector('.card__price')?.textContent || '');
         L.marker([lat, lng])
           .addTo(layer)
           .bindPopup(
-            `<a href="${href}" style="display:block;width:200px;color:inherit;text-decoration:none"><img src="${c.dataset.img}" style="width:100%;height:120px;object-fit:cover;border-radius:8px"><b style="display:block;margin-top:6px">${price}</b>${c.dataset.title}</a>`,
+            `<a href="${href}" style="display:block;width:200px;color:inherit;text-decoration:none"><img src="${esc(c.dataset.img || '')}" style="width:100%;height:120px;object-fit:cover;border-radius:8px"><b style="display:block;margin-top:6px">${price}</b>${esc(c.dataset.title || '')}</a>`,
           );
       }
       if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 14 });

@@ -15,7 +15,7 @@ export const posts: Post[] = [
     slug: 'kak-kupit-nedvizhimost-v-ispanii',
     title: 'Как купить недвижимость в Испании иностранцу: пошагово',
     excerpt: 'От выбора района до ключей: какие документы нужны и сколько времени занимает сделка.',
-    image: '/img/areas/malaga-centro.jpg',
+    image: '/img/areas/malaga-centro.webp',
     date: '2026-11-10',
     minutes: 6,
     body: [
@@ -29,7 +29,7 @@ export const posts: Post[] = [
     slug: 'nie-chto-eto-i-kak-poluchit',
     title: 'NIE: что это и как его получить',
     excerpt: 'Без налогового номера иностранца сделку не провести. Рассказываем, где и как его оформить.',
-    image: '/img/areas/benalmadena.jpg',
+    image: '/img/areas/benalmadena.webp',
     date: '2026-11-03',
     minutes: 4,
     body: [
@@ -42,7 +42,7 @@ export const posts: Post[] = [
     slug: 'nalogi-pri-pokupke-zhilya',
     title: 'Налоги и расходы при покупке жилья в Андалусии',
     excerpt: 'Сколько закладывать сверх цены объекта: налоги, нотариус, реестр и юрист.',
-    image: '/img/areas/marbella.jpg',
+    image: '/img/areas/marbella.webp',
     date: '2026-10-27',
     minutes: 5,
     body: [
@@ -56,7 +56,7 @@ export const posts: Post[] = [
     slug: 'ipoteka-dlya-nerezidentov',
     title: 'Ипотека в Испании для нерезидентов',
     excerpt: 'Можно ли взять ипотеку без резидентства, какой нужен первый взнос и что смотрят банки.',
-    image: '/img/areas/puerto-banus.jpg',
+    image: '/img/areas/puerto-banus.webp',
     date: '2026-10-20',
     minutes: 5,
     body: [
@@ -69,7 +69,7 @@ export const posts: Post[] = [
     slug: 'malaga-marbella-ili-nerha',
     title: 'Малага, Марбелья или Нерха: где купить',
     excerpt: 'Сравниваем три направления по ценам, инфраструктуре и образу жизни.',
-    image: '/img/areas/nerja.jpg',
+    image: '/img/areas/nerja.webp',
     date: '2026-10-13',
     minutes: 7,
     body: [
@@ -82,7 +82,7 @@ export const posts: Post[] = [
     slug: 'novostroyki-kosta-del-sol',
     title: 'Новостройки на Коста-дель-Соль: на что смотреть',
     excerpt: 'Покупка на этапе строительства: преимущества, риски и проверка застройщика.',
-    image: '/img/areas/estepona.jpg',
+    image: '/img/areas/estepona.webp',
     date: '2026-10-06',
     minutes: 5,
     body: [

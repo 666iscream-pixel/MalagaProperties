@@ -34,16 +34,16 @@
     <selling_price_eur>220000</selling_price_eur>
     <selling_price currency="eur">220000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1001_1.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1001_2.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1001_3.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1001_4.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1001_5.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1001_6.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1001_7.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1001_8.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1001_9.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1001_10.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1001_1.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1001_2.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1001_3.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1001_4.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1001_5.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1001_6.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1001_7.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1001_8.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1001_9.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1001_10.jpg</image>
     </images>
     <latitude>36.719132</latitude>
     <longitude>-4.421181</longitude>
@@ -100,16 +100,16 @@
     <selling_price_eur>180000</selling_price_eur>
     <selling_price currency="eur">180000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1002_1.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1002_2.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1002_3.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1002_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1002_5.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1002_6.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1002_7.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1002_8.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1002_9.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1002_10.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1002_1.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1002_2.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1002_3.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1002_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1002_5.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1002_6.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1002_7.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1002_8.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1002_9.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1002_10.jpg</image>
     </images>
     <latitude>36.71727</latitude>
     <longitude>-4.409129</longitude>
@@ -167,16 +167,16 @@
     <selling_price_eur>320000</selling_price_eur>
     <selling_price currency="eur">320000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1003_1.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1003_2.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1003_3.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1003_4.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1003_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1003_6.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1003_7.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1003_8.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1003_9.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1003_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1003_1.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1003_2.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1003_3.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1003_4.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1003_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1003_6.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1003_7.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1003_8.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1003_9.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1003_10.jpg</image>
     </images>
     <latitude>36.727803</latitude>
     <longitude>-4.411232</longitude>
@@ -235,16 +235,16 @@
     <selling_price_eur>430000</selling_price_eur>
     <selling_price currency="eur">430000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1004_1.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1004_2.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1004_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1004_4.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1004_5.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1004_6.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1004_7.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1004_8.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1004_9.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1004_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1004_1.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1004_2.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1004_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1004_4.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1004_5.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1004_6.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1004_7.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1004_8.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1004_9.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1004_10.jpg</image>
     </images>
     <latitude>36.619012</latitude>
     <longitude>-4.501228</longitude>
@@ -298,12 +298,12 @@
     <selling_price_eur>180000</selling_price_eur>
     <selling_price currency="eur">180000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1005_1.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1005_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1005_3.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1005_4.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1005_5.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1005_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1005_1.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1005_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1005_3.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1005_4.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1005_5.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1005_6.jpg</image>
     </images>
     <latitude>36.623294</latitude>
     <longitude>-4.484907</longitude>
@@ -357,14 +357,14 @@
     <selling_price_eur>250000</selling_price_eur>
     <selling_price currency="eur">250000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1006_1.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1006_2.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1006_3.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1006_4.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1006_5.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1006_6.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1006_7.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1006_8.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1006_1.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1006_2.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1006_3.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1006_4.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1006_5.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1006_6.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1006_7.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1006_8.jpg</image>
     </images>
     <latitude>36.630769</latitude>
     <longitude>-4.490045</longitude>
@@ -421,12 +421,12 @@
     <selling_price_eur>440000</selling_price_eur>
     <selling_price currency="eur">440000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1007_1.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1007_2.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1007_3.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1007_4.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1007_5.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1007_6.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1007_1.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1007_2.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1007_3.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1007_4.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1007_5.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1007_6.jpg</image>
     </images>
     <latitude>36.605573</latitude>
     <longitude>-4.518989</longitude>
@@ -482,13 +482,13 @@
     <selling_price_eur>580000</selling_price_eur>
     <selling_price currency="eur">580000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1008_1.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1008_2.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1008_3.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1008_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1008_5.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1008_6.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1008_7.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1008_1.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1008_2.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1008_3.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1008_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1008_5.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1008_6.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1008_7.jpg</image>
     </images>
     <latitude>36.609022</latitude>
     <longitude>-4.51638</longitude>
@@ -543,16 +543,16 @@
     <selling_price_eur>290000</selling_price_eur>
     <selling_price currency="eur">290000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1009_1.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1009_2.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1009_3.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1009_4.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1009_5.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1009_6.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1009_7.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1009_8.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1009_9.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1009_10.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1009_1.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1009_2.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1009_3.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1009_4.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1009_5.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1009_6.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1009_7.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1009_8.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1009_9.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1009_10.jpg</image>
     </images>
     <latitude>36.607393</latitude>
     <longitude>-4.509686</longitude>
@@ -611,12 +611,12 @@
     <selling_price_eur>710000</selling_price_eur>
     <selling_price currency="eur">710000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1010_1.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1010_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1010_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1010_4.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1010_5.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1010_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1010_1.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1010_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1010_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1010_4.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1010_5.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1010_6.jpg</image>
     </images>
     <latitude>36.530187</latitude>
     <longitude>-4.609913</longitude>
@@ -676,16 +676,16 @@
     <selling_price_eur>350000</selling_price_eur>
     <selling_price currency="eur">350000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1011_1.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1011_2.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1011_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1011_4.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1011_5.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1011_6.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1011_7.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1011_8.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1011_9.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1011_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1011_1.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1011_2.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1011_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1011_4.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1011_5.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1011_6.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1011_7.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1011_8.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1011_9.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1011_10.jpg</image>
     </images>
     <latitude>36.538515</latitude>
     <longitude>-4.615614</longitude>
@@ -742,14 +742,14 @@
     <selling_price_eur>660000</selling_price_eur>
     <selling_price currency="eur">660000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1012_1.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1012_2.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1012_3.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1012_4.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1012_5.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1012_6.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1012_7.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1012_8.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1012_1.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1012_2.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1012_3.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1012_4.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1012_5.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1012_6.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1012_7.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1012_8.jpg</image>
     </images>
     <latitude>36.528199</latitude>
     <longitude>-4.637044</longitude>
@@ -803,12 +803,12 @@
     <selling_price_eur>470000</selling_price_eur>
     <selling_price currency="eur">470000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1013_1.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1013_2.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1013_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1013_4.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1013_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1013_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1013_1.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1013_2.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1013_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1013_4.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1013_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1013_6.jpg</image>
     </images>
     <latitude>36.716443</latitude>
     <longitude>-4.280597</longitude>
@@ -867,12 +867,12 @@
     <selling_price_eur>500000</selling_price_eur>
     <selling_price currency="eur">500000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1014_1.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1014_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1014_3.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1014_4.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1014_5.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1014_6.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1014_1.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1014_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1014_3.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1014_4.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1014_5.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1014_6.jpg</image>
     </images>
     <latitude>36.713972</latitude>
     <longitude>-4.291525</longitude>
@@ -930,15 +930,15 @@
     <selling_price_eur>320000</selling_price_eur>
     <selling_price currency="eur">320000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1015_1.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1015_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1015_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1015_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1015_5.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1015_6.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1015_7.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1015_8.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1015_9.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1015_1.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1015_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1015_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1015_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1015_5.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1015_6.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1015_7.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1015_8.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1015_9.jpg</image>
     </images>
     <latitude>36.7083</latitude>
     <longitude>-4.286269</longitude>
@@ -998,12 +998,12 @@
     <selling_price_eur>1260000</selling_price_eur>
     <selling_price currency="eur">1260000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1016_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1016_2.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1016_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1016_4.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1016_5.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1016_6.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1016_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1016_2.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1016_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1016_4.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1016_5.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1016_6.jpg</image>
     </images>
     <latitude>36.503136</latitude>
     <longitude>-4.892251</longitude>
@@ -1061,15 +1061,15 @@
     <selling_price_eur>5590000</selling_price_eur>
     <selling_price currency="eur">5590000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1017_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1017_2.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1017_3.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1017_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1017_5.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1017_6.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1017_7.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1017_8.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1017_9.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1017_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1017_2.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1017_3.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1017_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1017_5.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1017_6.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1017_7.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1017_8.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1017_9.jpg</image>
     </images>
     <latitude>36.511704</latitude>
     <longitude>-4.884677</longitude>
@@ -1125,16 +1125,16 @@
     <selling_price_eur>880000</selling_price_eur>
     <selling_price currency="eur">880000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1018_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1018_2.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1018_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1018_4.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1018_5.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1018_6.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1018_7.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1018_8.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1018_9.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1018_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1018_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1018_2.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1018_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1018_4.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1018_5.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1018_6.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1018_7.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1018_8.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1018_9.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1018_10.jpg</image>
     </images>
     <latitude>36.512059</latitude>
     <longitude>-4.88332</longitude>
@@ -1195,14 +1195,14 @@
     <selling_price_eur>460000</selling_price_eur>
     <selling_price currency="eur">460000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1019_1.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1019_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1019_3.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1019_4.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1019_5.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1019_6.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1019_7.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1019_8.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1019_1.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1019_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1019_3.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1019_4.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1019_5.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1019_6.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1019_7.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1019_8.jpg</image>
     </images>
     <latitude>36.504037</latitude>
     <longitude>-4.882599</longitude>
@@ -1259,16 +1259,16 @@
     <selling_price_eur>4170000</selling_price_eur>
     <selling_price currency="eur">4170000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1020_1.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1020_2.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1020_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1020_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1020_5.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1020_6.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1020_7.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1020_8.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1020_9.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1020_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1020_1.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1020_2.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1020_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1020_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1020_5.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1020_6.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1020_7.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1020_8.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1020_9.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1020_10.jpg</image>
     </images>
     <latitude>36.475906</latitude>
     <longitude>-4.955341</longitude>
@@ -1324,15 +1324,15 @@
     <selling_price_eur>1230000</selling_price_eur>
     <selling_price currency="eur">1230000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1021_1.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1021_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1021_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1021_4.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1021_5.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1021_6.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1021_7.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1021_8.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1021_9.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1021_1.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1021_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1021_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1021_4.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1021_5.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1021_6.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1021_7.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1021_8.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1021_9.jpg</image>
     </images>
     <latitude>36.491267</latitude>
     <longitude>-4.958064</longitude>
@@ -1392,12 +1392,12 @@
     <selling_price_eur>710000</selling_price_eur>
     <selling_price currency="eur">710000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1022_1.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1022_2.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1022_3.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1022_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1022_5.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1022_6.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1022_1.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1022_2.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1022_3.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1022_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1022_5.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1022_6.jpg</image>
     </images>
     <latitude>36.488909</latitude>
     <longitude>-4.939742</longitude>
@@ -1456,12 +1456,12 @@
     <selling_price_eur>1180000</selling_price_eur>
     <selling_price currency="eur">1180000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1023_1.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1023_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1023_3.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1023_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1023_5.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1023_6.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1023_1.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1023_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1023_3.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1023_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1023_5.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1023_6.jpg</image>
     </images>
     <latitude>36.48396</latitude>
     <longitude>-4.963108</longitude>
@@ -1522,14 +1522,14 @@
     <selling_price_eur>2410000</selling_price_eur>
     <selling_price currency="eur">2410000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1024_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1024_2.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1024_3.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1024_4.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1024_5.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1024_6.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1024_7.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1024_8.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1024_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1024_2.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1024_3.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1024_4.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1024_5.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1024_6.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1024_7.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1024_8.jpg</image>
     </images>
     <latitude>36.414932</latitude>
     <longitude>-5.13681</longitude>
@@ -1588,12 +1588,12 @@
     <selling_price_eur>2240000</selling_price_eur>
     <selling_price currency="eur">2240000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1025_1.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1025_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1025_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1025_4.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1025_5.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1025_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1025_1.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1025_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1025_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1025_4.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1025_5.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1025_6.jpg</image>
     </images>
     <latitude>36.428607</latitude>
     <longitude>-5.133942</longitude>
@@ -1651,13 +1651,13 @@
     <selling_price_eur>370000</selling_price_eur>
     <selling_price currency="eur">370000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1026_1.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1026_2.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1026_3.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1026_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1026_5.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1026_6.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1026_7.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1026_1.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1026_2.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1026_3.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1026_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1026_5.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1026_6.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1026_7.jpg</image>
     </images>
     <latitude>36.429894</latitude>
     <longitude>-5.137832</longitude>
@@ -1716,16 +1716,16 @@
     <selling_price_eur>850000</selling_price_eur>
     <selling_price currency="eur">850000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1027_1.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1027_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1027_3.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1027_4.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1027_5.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1027_6.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1027_7.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1027_8.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1027_9.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1027_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1027_1.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1027_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1027_3.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1027_4.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1027_5.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1027_6.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1027_7.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1027_8.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1027_9.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1027_10.jpg</image>
     </images>
     <latitude>36.414487</latitude>
     <longitude>-5.143884</longitude>
@@ -1786,14 +1786,14 @@
     <selling_price_eur>940000</selling_price_eur>
     <selling_price currency="eur">940000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1028_1.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1028_2.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1028_3.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1028_4.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1028_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1028_6.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1028_7.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1028_8.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1028_1.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1028_2.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1028_3.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1028_4.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1028_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1028_6.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1028_7.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1028_8.jpg</image>
     </images>
     <latitude>36.483125</latitude>
     <longitude>-4.983908</longitude>
@@ -1850,16 +1850,16 @@
     <selling_price_eur>690000</selling_price_eur>
     <selling_price currency="eur">690000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1029_1.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1029_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1029_3.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1029_4.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1029_5.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1029_6.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1029_7.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1029_8.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1029_9.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1029_10.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1029_1.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1029_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1029_3.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1029_4.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1029_5.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1029_6.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1029_7.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1029_8.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1029_9.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1029_10.jpg</image>
     </images>
     <latitude>36.481556</latitude>
     <longitude>-5.006623</longitude>
@@ -1915,15 +1915,15 @@
     <selling_price_eur>640000</selling_price_eur>
     <selling_price currency="eur">640000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1030_1.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1030_2.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1030_3.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1030_4.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1030_5.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1030_6.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1030_7.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1030_8.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1030_9.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1030_1.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1030_2.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1030_3.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1030_4.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1030_5.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1030_6.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1030_7.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1030_8.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1030_9.jpg</image>
     </images>
     <latitude>36.489366</latitude>
     <longitude>-4.99973</longitude>
@@ -1981,16 +1981,16 @@
     <selling_price_eur>510000</selling_price_eur>
     <selling_price currency="eur">510000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1031_1.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1031_2.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1031_3.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1031_4.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1031_5.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1031_6.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1031_7.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1031_8.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1031_9.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1031_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1031_1.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1031_2.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1031_3.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1031_4.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1031_5.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1031_6.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1031_7.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1031_8.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1031_9.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1031_10.jpg</image>
     </images>
     <latitude>36.495345</latitude>
     <longitude>-4.98926</longitude>
@@ -2044,16 +2044,16 @@
     <selling_price_eur>1150000</selling_price_eur>
     <selling_price currency="eur">1150000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1032_1.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1032_2.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1032_3.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1032_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1032_5.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1032_6.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1032_7.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1032_8.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1032_9.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1032_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1032_1.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1032_2.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1032_3.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1032_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1032_5.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1032_6.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1032_7.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1032_8.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1032_9.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1032_10.jpg</image>
     </images>
     <latitude>36.534351</latitude>
     <longitude>-5.052943</longitude>
@@ -2107,15 +2107,15 @@
     <selling_price_eur>2460000</selling_price_eur>
     <selling_price currency="eur">2460000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1033_1.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1033_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1033_3.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1033_4.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1033_5.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1033_6.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1033_7.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1033_8.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1033_9.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1033_1.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1033_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1033_3.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1033_4.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1033_5.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1033_6.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1033_7.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1033_8.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1033_9.jpg</image>
     </images>
     <latitude>36.533214</latitude>
     <longitude>-5.043073</longitude>
@@ -2171,16 +2171,16 @@
     <selling_price_eur>600000</selling_price_eur>
     <selling_price currency="eur">600000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1034_1.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1034_2.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1034_3.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1034_4.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1034_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1034_6.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1034_7.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1034_8.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1034_9.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1034_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1034_1.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1034_2.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1034_3.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1034_4.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1034_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1034_6.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1034_7.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1034_8.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1034_9.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1034_10.jpg</image>
     </images>
     <latitude>36.516468</latitude>
     <longitude>-5.034895</longitude>
@@ -2239,15 +2239,15 @@
     <selling_price_eur>4380000</selling_price_eur>
     <selling_price currency="eur">4380000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1035_1.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1035_2.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1035_3.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1035_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1035_5.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1035_6.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1035_7.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1035_8.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1035_9.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1035_1.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1035_2.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1035_3.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1035_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1035_5.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1035_6.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1035_7.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1035_8.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1035_9.jpg</image>
     </images>
     <latitude>36.513802</latitude>
     <longitude>-5.044044</longitude>
@@ -2307,16 +2307,16 @@
     <selling_price_eur>340000</selling_price_eur>
     <selling_price currency="eur">340000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1036_1.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1036_2.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1036_3.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1036_4.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1036_5.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1036_6.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1036_7.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1036_8.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1036_9.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1036_10.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1036_1.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1036_2.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1036_3.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1036_4.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1036_5.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1036_6.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1036_7.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1036_8.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1036_9.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1036_10.jpg</image>
     </images>
     <latitude>36.749985</latitude>
     <longitude>-3.867688</longitude>
@@ -2373,13 +2373,13 @@
     <selling_price_eur>540000</selling_price_eur>
     <selling_price currency="eur">540000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1037_1.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1037_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1037_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1037_4.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1037_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1037_6.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1037_7.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1037_1.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1037_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1037_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1037_4.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1037_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1037_6.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1037_7.jpg</image>
     </images>
     <latitude>36.761468</latitude>
     <longitude>-3.881731</longitude>
@@ -2433,12 +2433,12 @@
     <selling_price_eur>760000</selling_price_eur>
     <selling_price currency="eur">760000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1038_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1038_2.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1038_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1038_4.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1038_5.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1038_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1038_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1038_2.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1038_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1038_4.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1038_5.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1038_6.jpg</image>
     </images>
     <latitude>36.767094</latitude>
     <longitude>-3.874083</longitude>
@@ -2494,16 +2494,16 @@
     <selling_price_eur>140000</selling_price_eur>
     <selling_price currency="eur">140000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1039_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1039_2.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1039_3.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1039_4.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1039_5.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1039_6.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1039_7.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1039_8.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1039_9.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1039_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1039_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1039_2.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1039_3.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1039_4.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1039_5.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1039_6.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1039_7.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1039_8.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1039_9.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1039_10.jpg</image>
     </images>
     <latitude>36.801954</latitude>
     <longitude>-3.887515</longitude>
@@ -2561,14 +2561,14 @@
     <selling_price_eur>170000</selling_price_eur>
     <selling_price currency="eur">170000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1040_1.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1040_2.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1040_3.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1040_4.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1040_5.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1040_6.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1040_7.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1040_8.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1040_1.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1040_2.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1040_3.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1040_4.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1040_5.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1040_6.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1040_7.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1040_8.jpg</image>
     </images>
     <latitude>36.799408</latitude>
     <longitude>-3.902576</longitude>
@@ -2627,13 +2627,13 @@
     <selling_price_eur>210000</selling_price_eur>
     <selling_price currency="eur">210000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1041_1.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1041_2.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1041_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1041_4.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1041_5.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1041_6.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1041_7.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1041_1.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1041_2.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1041_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1041_4.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1041_5.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1041_6.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1041_7.jpg</image>
     </images>
     <latitude>36.800625</latitude>
     <longitude>-3.900185</longitude>
@@ -2689,16 +2689,16 @@
     <selling_price_eur>290000</selling_price_eur>
     <selling_price currency="eur">290000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1042_1.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1042_2.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1042_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1042_4.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1042_5.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1042_6.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1042_7.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1042_8.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1042_9.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1042_10.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1042_1.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1042_2.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1042_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1042_4.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1042_5.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1042_6.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1042_7.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1042_8.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1042_9.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1042_10.jpg</image>
     </images>
     <latitude>36.723404</latitude>
     <longitude>-3.961649</longitude>
@@ -2753,12 +2753,12 @@
     <selling_price_eur>300000</selling_price_eur>
     <selling_price currency="eur">300000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1043_1.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1043_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1043_3.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1043_4.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1043_5.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1043_6.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1043_1.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1043_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1043_3.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1043_4.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1043_5.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1043_6.jpg</image>
     </images>
     <latitude>36.732725</latitude>
     <longitude>-3.944023</longitude>
@@ -2815,13 +2815,13 @@
     <selling_price_eur>190000</selling_price_eur>
     <selling_price currency="eur">190000</selling_price>
     <images>
-      <image url="/img/props/ext-40.jpg">MC-1044_1.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1044_2.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1044_3.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1044_4.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1044_5.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1044_6.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1044_7.jpg</image>
+      <image url="/img/props/ext-40.webp">MC-1044_1.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1044_2.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1044_3.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1044_4.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1044_5.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1044_6.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1044_7.jpg</image>
     </images>
     <latitude>36.720926</latitude>
     <longitude>-3.942122</longitude>
@@ -2879,12 +2879,12 @@
     <selling_price_eur>320000</selling_price_eur>
     <selling_price currency="eur">320000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1045_1.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1045_2.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1045_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1045_4.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1045_5.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1045_6.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.webp">MC-1045_1.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1045_2.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1045_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1045_4.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1045_5.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1045_6.jpg</image>
     </images>
     <latitude>36.745685</latitude>
     <longitude>-4.102092</longitude>
@@ -2939,13 +2939,13 @@
     <selling_price_eur>410000</selling_price_eur>
     <selling_price currency="eur">410000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1046_1.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1046_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1046_3.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1046_4.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1046_5.jpg</image>
-      <image url="/img/props/int-11.jpg">MC-1046_6.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1046_7.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.webp">MC-1046_1.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1046_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1046_3.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1046_4.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1046_5.jpg</image>
+      <image url="/img/props/int-11.webp">MC-1046_6.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1046_7.jpg</image>
     </images>
     <latitude>36.731647</latitude>
     <longitude>-4.085761</longitude>
@@ -3001,16 +3001,16 @@
     <selling_price_eur>110000</selling_price_eur>
     <selling_price currency="eur">110000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1047_1.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1047_2.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1047_3.jpg</image>
-      <image url="/img/props/int-26.jpg">MC-1047_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1047_5.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1047_6.jpg</image>
-      <image url="/img/props/int-46.jpg">MC-1047_7.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1047_8.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1047_9.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1047_10.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.webp">MC-1047_1.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1047_2.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1047_3.jpg</image>
+      <image url="/img/props/int-26.webp">MC-1047_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1047_5.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1047_6.jpg</image>
+      <image url="/img/props/int-46.webp">MC-1047_7.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1047_8.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1047_9.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1047_10.jpg</image>
     </images>
     <latitude>36.751461</latitude>
     <longitude>-4.091149</longitude>
@@ -3067,15 +3067,15 @@
     <selling_price_eur>340000</selling_price_eur>
     <selling_price currency="eur">340000</selling_price>
     <images>
-      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1048_1.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1048_2.jpg</image>
-      <image url="/img/props/int-05.jpg">MC-1048_3.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1048_4.jpg</image>
-      <image url="/img/props/int-23.jpg">MC-1048_5.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1048_6.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1048_7.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1048_8.jpg</image>
-      <image url="/img/props/int-27.jpg">MC-1048_9.jpg</image>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.webp">MC-1048_1.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1048_2.jpg</image>
+      <image url="/img/props/int-05.webp">MC-1048_3.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1048_4.jpg</image>
+      <image url="/img/props/int-23.webp">MC-1048_5.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1048_6.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1048_7.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1048_8.jpg</image>
+      <image url="/img/props/int-27.webp">MC-1048_9.jpg</image>
     </images>
     <latitude>36.788912</latitude>
     <longitude>-4.09525</longitude>
@@ -3130,12 +3130,12 @@
     <selling_price_eur>110000</selling_price_eur>
     <selling_price currency="eur">110000</selling_price>
     <images>
-      <image url="/img/props/ext-00.jpg">MC-1049_1.jpg</image>
-      <image url="/img/props/int-07.jpg">MC-1049_2.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1049_3.jpg</image>
-      <image url="/img/props/int-12.jpg">MC-1049_4.jpg</image>
-      <image url="/img/props/int-10.jpg">MC-1049_5.jpg</image>
-      <image url="/img/props/int-19.jpg">MC-1049_6.jpg</image>
+      <image url="/img/props/ext-00.webp">MC-1049_1.jpg</image>
+      <image url="/img/props/int-07.webp">MC-1049_2.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1049_3.jpg</image>
+      <image url="/img/props/int-12.webp">MC-1049_4.jpg</image>
+      <image url="/img/props/int-10.webp">MC-1049_5.jpg</image>
+      <image url="/img/props/int-19.webp">MC-1049_6.jpg</image>
     </images>
     <latitude>36.777468</latitude>
     <longitude>-4.11253</longitude>
@@ -3194,12 +3194,12 @@
     <selling_price_eur>260000</selling_price_eur>
     <selling_price currency="eur">260000</selling_price>
     <images>
-      <image url="/img/props/ext-38.jpg">MC-1050_1.jpg</image>
-      <image url="/img/props/int-24.jpg">MC-1050_2.jpg</image>
-      <image url="/img/props/int-20.jpg">MC-1050_3.jpg</image>
-      <image url="/img/props/int-04.jpg">MC-1050_4.jpg</image>
-      <image url="/img/props/int-06.jpg">MC-1050_5.jpg</image>
-      <image url="/img/props/int-22.jpg">MC-1050_6.jpg</image>
+      <image url="/img/props/ext-38.webp">MC-1050_1.jpg</image>
+      <image url="/img/props/int-24.webp">MC-1050_2.jpg</image>
+      <image url="/img/props/int-20.webp">MC-1050_3.jpg</image>
+      <image url="/img/props/int-04.webp">MC-1050_4.jpg</image>
+      <image url="/img/props/int-06.webp">MC-1050_5.jpg</image>
+      <image url="/img/props/int-22.webp">MC-1050_6.jpg</image>
     </images>
     <latitude>36.792439</latitude>
     <longitude>-4.108238</longitude>

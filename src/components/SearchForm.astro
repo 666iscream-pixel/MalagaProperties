@@ -38,7 +38,7 @@ const PRICE_STEP = 50000;
       <option value="">Все регионы</option>
       {regions.map((r) => <option value={r.slug}>{r.name}</option>)}
     </select>
-    <select class="search__input" name="area" aria-label="Район" data-area-select>
+    <select class="search__input m-extra" name="area" aria-label="Район" data-area-select>
       <option value="">Все районы</option>
       {
         regions.map((r) =>
@@ -50,27 +50,28 @@ const PRICE_STEP = 50000;
         )
       }
     </select>
-    <select class="search__input" name="type" aria-label="Тип">
+    <select class="search__input m-extra" name="type" aria-label="Тип">
       <option value="">Все типы</option>
       {types.map(([v, l]) => <option value={v}>{l}</option>)}
     </select>
   </div>
 
   <div class="search__row search__row--bottom">
-    <select class="search__input" name="beds" aria-label="Спальни">
+    <select class="search__input m-extra" name="beds" aria-label="Спальни">
       <option value="">Спальни</option>
       {[1, 2, 3, 4, 5].map((n) => <option value={n}>от {n}</option>)}
     </select>
-    <select class="search__input" name="baths" aria-label="Ванные">
+    <select class="search__input m-extra" name="baths" aria-label="Ванные">
       <option value="">Ванные</option>
       {[1, 2, 3, 4].map((n) => <option value={n}>от {n}</option>)}
     </select>
-    <input class="search__input" name="m2" type="number" min="0" step="10" inputmode="numeric" placeholder="Мин. площадь, м²" aria-label="Минимальная площадь" />
-    <input class="search__input" name="m2max" type="number" min="0" step="10" inputmode="numeric" placeholder="Макс. площадь, м²" aria-label="Максимальная площадь" />
+    <input class="search__input m-extra" name="m2" type="number" min="0" step="10" inputmode="numeric" placeholder="Мин. площадь, м²" aria-label="Минимальная площадь" />
+    <input class="search__input m-extra" name="m2max" type="number" min="0" step="10" inputmode="numeric" placeholder="Макс. площадь, м²" aria-label="Максимальная площадь" />
+    <button class="search__toggle-m" type="button" data-m-toggle aria-expanded="false">Все фильтры</button>
     <button class="btn search__btn" type="submit"><Icon name="search" />Найти</button>
   </div>
 
-  <div class="price-range" data-range data-max={PRICE_MAX}>
+  <div class="price-range m-extra" data-range data-max={PRICE_MAX}>
     <p class="price-range__head">
       <b>Цена</b>
       <span>›</span>
@@ -150,6 +151,18 @@ const PRICE_STEP = 50000;
       if (areaSel.selectedOptions[0]?.hidden) areaSel.value = '';
     };
     regionSel.addEventListener('change', filterAreas);
+
+    // на телефоне дополнительные поля открываются кнопкой
+    const mToggle = form.querySelector<HTMLButtonElement>('[data-m-toggle]');
+    mToggle?.addEventListener('click', () => {
+      const open = form.classList.toggle('is-expanded');
+      mToggle.textContent = open ? 'Скрыть фильтры' : 'Все фильтры';
+      mToggle.setAttribute('aria-expanded', String(open));
+    });
+    if (location.pathname.includes('/search') && ['area', 'type', 'beds', 'baths', 'm2', 'm2max', 'min', 'max'].some((k) => params.get(k))) {
+      form.classList.add('is-expanded');
+      if (mToggle) mToggle.textContent = 'Скрыть фильтры';
+    }
     areaSel.addEventListener('change', () => {
       const r = areaSel.selectedOptions[0]?.dataset.region;
       if (r) regionSel.value = r;

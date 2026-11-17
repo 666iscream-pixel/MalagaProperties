@@ -11,7 +11,7 @@ const { post } = Astro.props;
 const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
 ---
 
-<Base title={post.title} description={post.excerpt} active="blog">
+<Base title={post.title.length > 52 ? post.title.slice(0, post.title.lastIndexOf(' ', 52)) + '…' : post.title} description={post.excerpt} active="blog" image={url(post.image)} type="article">
   <main class="wrap">
     <section class="tile">
       <article class="article">
