@@ -18,7 +18,6 @@ const { items, live = false, map = true } = Astro.props;
     <p class="toolbar__count"><span data-count>{items.length}</span> <span data-count-word>объектов</span></p>
     <div class="toolbar__right">
       <select data-sort aria-label="Сортировка">
-        <option value="featured">Сначала лучшие</option>
         <option value="new">Сначала новые</option>
         <option value="price-asc">Цена по возрастанию</option>
         <option value="price-desc">Цена по убыванию</option>
@@ -126,7 +125,6 @@ const { items, live = false, map = true } = Astro.props;
     };
 
     const sorters: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
-      featured: (a, b) => Number(b.dataset.featured) - Number(a.dataset.featured) || (b.dataset.date || '').localeCompare(a.dataset.date || ''),
       new: (a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''),
       'price-asc': (a, b) => Number(a.dataset.price) - Number(b.dataset.price),
       'price-desc': (a, b) => Number(b.dataset.price) - Number(a.dataset.price),
@@ -135,7 +133,7 @@ const { items, live = false, map = true } = Astro.props;
 
     const render = () => {
       const q = criteria();
-      visible = cards.filter((c) => matches(c, q)).sort(sorters[sortSel.value] || sorters.featured);
+      visible = cards.filter((c) => matches(c, q)).sort(sorters[sortSel.value] || sorters.new);
       const pages = Math.max(1, Math.ceil(visible.length / PER_PAGE));
       page = Math.min(page, pages);
       const shown = new Set(visible.slice((page - 1) * PER_PAGE, page * PER_PAGE));

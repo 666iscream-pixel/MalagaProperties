@@ -33,7 +33,6 @@ const short = p.description.length > 220 ? `${p.description.slice(0, p.descripti
   data-price={p.price}
   data-price-text={formatPrice(p.price)}
   data-date={p.created}
-  data-featured={p.isFeatured || p.isExclusive ? '1' : '0'}
   data-features={p.features.join('|')}
   data-pool={p.pool ? '1' : '0'}
   data-garden={p.garden ? '1' : '0'}
@@ -53,7 +52,6 @@ const short = p.description.length > 220 ? `${p.description.slice(0, p.descripti
     <div class="badges">
       {p.isExclusive && <span class="badge">Эксклюзив</span>}
       {p.isNew && <span class="badge badge--light">Новое</span>}
-      {p.isLuxury && <span class="badge badge--dark">Люкс</span>}
     </div>
     <span class="badge badge--dark card__photos"><Icon name="photo" />{p.images.length}</span>
     <div class="card__tools">
