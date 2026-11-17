@@ -20,21 +20,21 @@ random.seed(17)
 
 # город/район из фида Inmobalia → координаты центра и ценовой уровень
 TOWNS = [
-    # (cityname, subarea, lat, lng, price_factor)
-    ('Málaga', 'Centro', 36.7213, -4.4214, 1.1),
-    ('Torremolinos', 'La Carihuela', 36.6206, -4.4997, 0.95),
-    ('Benalmádena', 'Benalmádena Costa', 36.5989, -4.5168, 1.0),
-    ('Fuengirola', 'Los Boliches', 36.5398, -4.6247, 0.95),
-    ('Rincón de la Victoria', 'La Cala del Moral', 36.7167, -4.2779, 0.85),
-    ('Marbella', 'Golden Mile', 36.5101, -4.8825, 2.4),
-    ('Marbella', 'Puerto Banús', 36.4877, -4.9530, 2.6),
-    ('Estepona', 'New Golden Mile', 36.4256, -5.1462, 1.5),
-    ('Marbella', 'San Pedro de Alcántara', 36.4859, -4.9932, 1.6),
+    # (cityname, subarea, lat, lng, price_factor); точка — на суше, чуть вглубь от берега
+    ('Málaga', 'Centro', 36.7225, -4.4240, 1.1),
+    ('Torremolinos', 'La Carihuela', 36.6255, -4.5060, 0.95),
+    ('Benalmádena', 'Benalmádena Costa', 36.6010, -4.5320, 1.0),
+    ('Fuengirola', 'Los Boliches', 36.5440, -4.6310, 0.95),
+    ('Rincón de la Victoria', 'La Cala del Moral', 36.7225, -4.2830, 0.85),
+    ('Marbella', 'Golden Mile', 36.5165, -4.9050, 2.4),
+    ('Marbella', 'Puerto Banús', 36.4995, -4.9580, 2.6),
+    ('Estepona', 'New Golden Mile', 36.4310, -5.1440, 1.5),
+    ('Marbella', 'San Pedro de Alcántara', 36.4890, -4.9930, 1.6),
     ('Benahavís', 'La Quinta', 36.5232, -5.0459, 2.2),
-    ('Nerja', 'Burriana', 36.7581, -3.8740, 1.0),
+    ('Nerja', 'Burriana', 36.7600, -3.8710, 1.0),
     ('Frigiliana', 'Pueblo', 36.7900, -3.8957, 0.8),
-    ('Torrox', 'Torrox Costa', 36.7290, -3.9550, 0.75),
-    ('Vélez-Málaga', 'Torre del Mar', 36.7406, -4.0919, 0.8),
+    ('Torrox', 'Torrox Costa', 36.7365, -3.9505, 0.75),
+    ('Vélez-Málaga', 'Torre del Mar', 36.7465, -4.0930, 0.8),
     ('Vélez-Málaga', 'Centro', 36.7807, -4.1003, 0.65),
 ]
 
@@ -144,8 +144,9 @@ def main():
             pics = [COVERS[n % len(COVERS)]] + random.sample(INTERIORS, random.randint(5, 9))
             for j, u in enumerate(pics):
                 sub(imgs, 'image', f'{ref}_{j + 1}.jpg', url=u)
-            sub(p, 'latitude', round(lat + random.uniform(-0.012, 0.012), 6))
-            sub(p, 'longitude', round(lng + random.uniform(-0.015, 0.015), 6))
+            # море к югу: объекты разбрасываем только к северу от опорной точки и недалеко по долготе
+            sub(p, 'latitude', round(lat + random.uniform(0, 0.006), 6))
+            sub(p, 'longitude', round(lng + random.uniform(-0.004, 0.004), 6))
             sub(p, 'agency_id', 10)
             opts = random.sample(OPTIONS, random.randint(4, 9))
             o = sub(p, 'options')
