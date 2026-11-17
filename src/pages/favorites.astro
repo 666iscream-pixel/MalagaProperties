@@ -1,0 +1,176 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { url } from '../data/site';
+---
+
+<Base title="Избранное и сравнение" description="Ваша подборка объектов: сохраните, сравните и отправьте менеджеру.">
+  <main class="wrap">
+    <section class="tile">
+      <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Избранное</span></nav>
+      <div class="head" style="margin-bottom:20px">
+        <div>
+          <h1 style="font-size:clamp(28px,3.4vw,44px)" data-fav-title><span class="hl">Избранное</span></h1>
+          <p class="lead" data-fav-lead>Отмечайте объекты сердечком — подборка сохранится на этом устройстве без регистрации.</p>
+        </div>
+        <div class="cta__actions" data-fav-actions hidden>
+          <button class="btn" type="button" data-send><Icon name="wa" />Отправить подборку менеджеру</button>
+          <button class="btn btn--ghost" type="button" data-copy><Icon name="share" /><span>Скопировать ссылку</span></button>
+          <button class="btn btn--ghost" type="button" data-save hidden>Сохранить в моё избранное</button>
+        </div>
+      </div>
+      <div class="cards" data-fav-list></div>
+      <div class="empty" data-fav-empty hidden>
+        <h3>Пока пусто</h3>
+        <p class="muted" style="margin:8px 0 18px">Нажмите на сердечко на карточке объекта, чтобы добавить его сюда.</p>
+        <a class="btn" href={url('/search/')}>Перейти в каталог</a>
+      </div>
+    </section>
+
+    <section class="tile" id="compare">
+      <div class="head" style="margin-bottom:20px">
+        <div>
+          <h2><span class="hl">Сравнение</span> объектов</h2>
+          <p class="lead">Добавьте до 4 объектов кнопкой сравнения на карточке.</p>
+        </div>
+        <label class="check" data-diff-wrap hidden><input type="checkbox" data-diff />Только различия</label>
+      </div>
+      <div class="compare" data-compare-table></div>
+      <div class="empty" data-compare-empty hidden>
+        <h3>Нечего сравнивать</h3>
+        <p class="muted" style="margin-top:8px">Отметьте объекты значком сравнения в каталоге.</p>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<script>
+  type Item = {
+    ref: string; href: string; title: string; img: string; price: number; priceText: string; type: string; place: string;
+    beds: number; baths: number; built: number; plot: number; terrace: number; year: number | null;
+    pool: string; garden: string; garage: string; features: string[]; community: number;
+  };
+  const base = document.body.dataset.base || '';
+  const read = (k: string): string[] => {
+    try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch { return []; }
+  };
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const heart = '<svg class="icon icon--heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9Z"/></svg>';
+  const cmpIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M17 4v16M4 8l3-4 3 4M14 16l3 4 3-4"/></svg>';
+
+  const card = (p: Item) => `
+    <article class="card">
+      <div class="card__photo">
+        <img src="${esc(p.img)}" alt="" loading="lazy">
+        <div class="card__tools">
+          <button class="round" type="button" data-fav="${esc(p.ref)}" aria-label="В избранное">${heart}</button>
+          <button class="round" type="button" data-compare="${esc(p.ref)}" aria-label="Сравнить">${cmpIcon}</button>
+        </div>
+      </div>
+      <div class="card__body">
+        <p class="card__place">${esc(p.place)}</p>
+        <h3><a href="${esc(p.href)}">${esc(p.title)}</a></h3>
+        <p class="card__specs"><span>${esc(p.type)}</span><span>${p.beds === 0 ? 'Студия' : p.beds + ' сп.'}</span><span>${p.built} м²</span></p>
+        <p class="card__price">${esc(p.priceText)}</p>
+      </div>
+    </article>`;
+
+  const rows: [string, (p: Item) => string][] = [
+    ['Цена', (p) => p.priceText],
+    ['Цена за м²', (p) => `${Math.round(p.price / p.built).toLocaleString('ru-RU')} €`],
+    ['Район', (p) => p.place],
+    ['Тип', (p) => p.type],
+    ['Площадь', (p) => `${p.built} м²`],
+    ['Участок', (p) => (p.plot ? `${p.plot} м²` : '—')],
+    ['Терраса', (p) => (p.terrace ? `${p.terrace} м²` : '—')],
+    ['Спальни', (p) => String(p.beds)],
+    ['Ванные', (p) => String(p.baths)],
+    ['Бассейн', (p) => p.pool || '—'],
+    ['Сад', (p) => p.garden || '—'],
+    ['Парковка', (p) => p.garage || '—'],
+    ['Год постройки', (p) => (p.year ? String(p.year) : '—')],
+    ['Вид на море', (p) => (p.features.includes('Вид на море') ? 'да' : '—')],
+    ['Рядом с пляжем', (p) => (p.features.includes('Рядом с пляжем') ? 'да' : '—')],
+    ['Комьюнити в месяц', (p) => (p.community ? `${p.community.toLocaleString('ru-RU')} €` : '—')],
+  ];
+
+  fetch(`${base}/data/properties.json`)
+    .then((r) => r.json())
+    .then((all: Item[]) => {
+      const byRef = new Map(all.map((p) => [p.ref, p]));
+      const shared = new URLSearchParams(location.search).get('ids');
+      const list = document.querySelector<HTMLElement>('[data-fav-list]')!;
+      const empty = document.querySelector<HTMLElement>('[data-fav-empty]')!;
+      const actions = document.querySelector<HTMLElement>('[data-fav-actions]')!;
+      const table = document.querySelector<HTMLElement>('[data-compare-table]')!;
+      const cmpEmpty = document.querySelector<HTMLElement>('[data-compare-empty]')!;
+      const diffWrap = document.querySelector<HTMLElement>('[data-diff-wrap]')!;
+      const diff = document.querySelector<HTMLInputElement>('[data-diff]')!;
+
+      if (shared) {
+        document.querySelector('[data-fav-title]')!.innerHTML = '<span class="hl">Подборка</span> объектов';
+        document.querySelector('[data-fav-lead]')!.textContent = 'С вами поделились подборкой. Сохраните её в своё избранное или напишите нам.';
+        document.querySelector<HTMLElement>('[data-save]')!.hidden = false;
+      }
+
+      const favRefs = () => (shared ? shared.split(',') : read('mc-fav')).filter((r) => byRef.has(r));
+
+      const renderFav = () => {
+        const refs = favRefs();
+        list.innerHTML = refs.map((r) => card(byRef.get(r)!)).join('');
+        empty.hidden = refs.length > 0;
+        actions.hidden = refs.length === 0;
+        document.dispatchEvent(new CustomEvent('mc:sync'));
+      };
+
+      const renderCompare = () => {
+        const items = read('mc-compare').map((r) => byRef.get(r)).filter(Boolean) as Item[];
+        cmpEmpty.hidden = items.length > 0;
+        diffWrap.hidden = items.length < 2;
+        if (!items.length) { table.innerHTML = ''; return; }
+        const head = `<tr><th></th>${items.map((p) => `<td><a href="${esc(p.href)}"><img src="${esc(p.img)}" alt=""><b style="display:block;margin-top:8px">${esc(p.title)}</b></a><button class="link" type="button" data-compare="${esc(p.ref)}" style="border:0;background:none;padding:6px 0;cursor:pointer">Убрать</button></td>`).join('')}</tr>`;
+        const body = rows
+          .map(([label, fn]) => {
+            const vals = items.map(fn);
+            if (diff.checked && new Set(vals).size === 1) return '';
+            return `<tr><th>${label}</th>${vals.map((v) => `<td>${esc(v)}</td>`).join('')}</tr>`;
+          })
+          .join('');
+        table.innerHTML = `<table>${head}${body}</table>`;
+        document.dispatchEvent(new CustomEvent('mc:sync'));
+      };
+
+      // избранное или сравнение изменились — перерисовываем
+      document.addEventListener('mc:store', () => {
+        if (!shared) renderFav();
+        renderCompare();
+      });
+      diff.addEventListener('change', renderCompare);
+
+      // ссылка на подборку и отправка менеджеру
+      const shareLink = () => `${location.origin}${base}/favorites/?ids=${favRefs().join(',')}`;
+      document.querySelector('[data-copy]')!.addEventListener('click', (e) => {
+        const btn = e.currentTarget as HTMLElement;
+        navigator.clipboard?.writeText(shareLink()).then(() => {
+          const s = btn.querySelector('span')!;
+          s.textContent = 'Ссылка скопирована';
+          setTimeout(() => (s.textContent = 'Скопировать ссылку'), 1800);
+        });
+      });
+      document.querySelector('[data-send]')!.addEventListener('click', () => {
+        const refs = favRefs();
+        const lines = refs.map((r) => `• ${r} — ${byRef.get(r)!.title}, ${byRef.get(r)!.priceText}`);
+        const text = `Здравствуйте! Меня интересуют эти объекты:\n${lines.join('\n')}\n\nПодборка: ${shareLink()}`;
+        window.open(`https://wa.me/34633123856?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      });
+      document.querySelector('[data-save]')!.addEventListener('click', () => {
+        const mine = read('mc-fav');
+        const merged = [...new Set([...mine, ...favRefs()])];
+        try { localStorage.setItem('mc-fav', JSON.stringify(merged)); } catch {}
+        location.href = `${base}/favorites/`;
+      });
+
+      renderFav();
+      renderCompare();
+    });
+</script>

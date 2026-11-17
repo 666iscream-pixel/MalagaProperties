@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { site, url, wa, tg, tel } from '../data/site';
+const hello = 'Здравствуйте! Интересует покупка недвижимости.';
+---
+
+<Base title="Контакты" active="contact">
+  <main class="wrap">
+    <section class="tile">
+      <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Контакты</span></nav>
+      <div class="about">
+        <div>
+          <h1 style="font-size:clamp(30px,3.8vw,50px)"><span class="hl">Свяжитесь</span> с нами</h1>
+          <p class="lead" style="margin:14px 0 24px">Ответим в мессенджере, подберём объекты и запишем на просмотр — лично или по видеосвязи.</p>
+          <div style="display:grid;gap:10px;max-width:420px">
+            <a class="btn btn--wa" href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+            <a class="btn btn--ghost" href={tg(hello)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
+            <a class="btn btn--ghost" href={tel}><Icon name="phone" />{site.phone}</a>
+          </div>
+          <p class="muted" style="margin-top:24px">{site.address}</p>
+          <div class="socials" style="margin-top:14px">
+            <a href={site.instagram} target="_blank" rel="noopener" aria-label="Instagram" style="background:var(--page)"><Icon name="instagram" /></a>
+            <a href={site.tiktok} target="_blank" rel="noopener" aria-label="TikTok" style="background:var(--page)"><Icon name="tiktok" /></a>
+            <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook" style="background:var(--page)"><Icon name="facebook" /></a>
+          </div>
+        </div>
+        <iframe src={site.mapEmbed} title="Офис на карте" loading="lazy" style="width:100%;height:440px;border:0;border-radius:20px"></iframe>
+      </div>
+    </section>
+  </main>
+</Base>

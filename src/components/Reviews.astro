@@ -1,0 +1,40 @@
+---
+import { reviews } from '../data/reviews';
+import { url } from '../data/site';
+---
+
+<section class="tile" id="reviews">
+  <div class="head">
+    <div>
+      <p class="eyebrow">Отзывы</p>
+      <h2><span class="hl">Что</span> говорят наши клиенты</h2>
+    </div>
+    <div class="rail-arrows" data-rail-wrap-controls>
+      <button class="arrow" type="button" data-dir="-1" aria-label="Назад">‹</button>
+      <button class="arrow" type="button" data-dir="1" aria-label="Вперёд">›</button>
+    </div>
+  </div>
+  <div class="rail-wrap" data-rail-wrap>
+    <div class="rail">
+      {
+        reviews.map((r) => (
+          <figure class="review">
+            <blockquote>{r.quote}</blockquote>
+            <figcaption>
+              <img src={url(r.avatar)} alt="" width="52" height="52" loading="lazy" />
+              <span>
+                {r.author}
+                <small>
+                  <a href={r.link} target="_blank" rel="noopener">
+                    Отзыв в Instagram
+                  </a>
+                </small>
+              </span>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </div>
+</section>
+

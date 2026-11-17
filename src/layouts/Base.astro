@@ -1,0 +1,246 @@
+---
+import '@fontsource-variable/montserrat';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import { regions } from '../data/regions';
+import { site, url, wa, tel } from '../data/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  active?: string;
+}
+const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Объекты 1000 агентств, сопровождение сделки на русском.', active } = Astro.props;
+const fullTitle = title.includes('Malaga Community') ? title : `${title} — Malaga Community`;
+
+const links = [
+  { key: 'search', href: url('/search/'), label: 'Купить' },
+  { key: 'regions', href: url('/#regions'), label: 'Регионы' },
+  { key: 'steps', href: url('/#steps'), label: 'Как купить' },
+  { key: 'blog', href: url('/blog/'), label: 'Блог' },
+  { key: 'about', href: url('/about/'), label: 'О нас' },
+  { key: 'contact', href: url('/contact/'), label: 'Контакты' },
+];
+const hello = 'Здравствуйте! Интересует покупка недвижимости.';
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" type="image/png" href={url('/img/logo.png')} />
+    <slot name="head" />
+  </head>
+  <body data-base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+    <header class="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href={url('/')} aria-label="Malaga Community — на главную">
+          <img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" />
+        </a>
+        <nav class="nav__links" aria-label="Основное меню">
+          {links.map((l) => <a href={l.href} class:list={{ 'is-active': active === l.key }}>{l.label}</a>)}
+          <a class="nav__rent" href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
+        </nav>
+        <div class="nav__side">
+          <a class="fav-link" href={url('/favorites/')} aria-label="Избранное">
+            <Icon name="heart" />
+            <span class="fav-link__count" data-fav-count hidden>0</span>
+          </a>
+          <a class="btn" href={wa(hello)} target="_blank" rel="noopener">Написать</a>
+          <button class="burger" type="button" aria-label="Меню" data-burger><Icon name="menu" /></button>
+        </div>
+      </div>
+      <nav class="drawer" data-drawer aria-label="Меню">
+        {links.map((l) => <a href={l.href}>{l.label}</a>)}
+        <a href={url('/favorites/')}>Избранное и сравнение</a>
+        <a href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
+      </nav>
+    </header>
+
+    <slot />
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href={url('/')}><img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" loading="lazy" /></a>
+            <p>Покупка недвижимости на Коста-дель-Соль. Объекты 1000 агентств и сопровождение сделки на русском языке.</p>
+          </div>
+          {
+            regions.map((r) => (
+              <div>
+                <h4>{r.name}</h4>
+                <ul>
+                  {r.areas.map((a) => (
+                    <li>
+                      <a href={url(`/area/${a.slug}/`)}>{a.name}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+          <div>
+            <h4>Компания</h4>
+            <ul>
+              <li><a href={url('/about/')}>О нас</a></li>
+              <li><a href={url('/blog/')}>Блог</a></li>
+              <li><a href={url('/contact/')}>Контакты</a></li>
+              <li><a href={site.rentUrl} target="_blank" rel="noopener">Аренда</a></li>
+              <li><a href={tel}>{site.phone}</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© {new Date().getFullYear()} Malaga Community · {site.address}</span>
+          <div class="socials">
+            <a href={site.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icon name="instagram" /></a>
+            <a href={site.tiktok} target="_blank" rel="noopener" aria-label="TikTok"><Icon name="tiktok" /></a>
+            <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook"><Icon name="facebook" /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a class="sticky-wa" href={wa(hello)} target="_blank" rel="noopener" data-expand aria-label="Написать в WhatsApp">
+      <Icon name="wa" /><span>Написать в WhatsApp</span>
+    </a>
+    <nav class="mobile-bar" aria-label="Связаться">
+      <a href={tel}><Icon name="phone" />Позвонить</a>
+      <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+      <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
+    </nav>
+    <div class="compare-bar" data-compare-bar hidden>
+      <span>К сравнению: <b data-compare-count>0</b></span>
+      <a class="btn btn--sm" href={url('/favorites/#compare')}>Сравнить</a>
+    </div>
+
+    <script>
+      // избранное и сравнение без регистрации: хранятся в браузере посетителя
+      const KEY = { fav: 'mc-fav', compare: 'mc-compare' } as const;
+      const read = (k: string): string[] => {
+        try {
+          return JSON.parse(localStorage.getItem(k) || '[]');
+        } catch {
+          return [];
+        }
+      };
+      const write = (k: string, v: string[]) => {
+        try {
+          localStorage.setItem(k, JSON.stringify(v));
+        } catch {}
+        document.dispatchEvent(new CustomEvent('mc:store'));
+      };
+
+      const sync = () => {
+        const fav = read(KEY.fav);
+        const cmp = read(KEY.compare);
+        document.querySelectorAll<HTMLElement>('[data-fav]').forEach((b) => {
+          const on = fav.includes(b.dataset.fav!);
+          b.classList.toggle('is-on', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        document.querySelectorAll<HTMLElement>('[data-compare]').forEach((b) => {
+          const on = cmp.includes(b.dataset.compare!);
+          b.classList.toggle('is-on', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        const count = document.querySelector<HTMLElement>('[data-fav-count]');
+        if (count) {
+          count.textContent = String(fav.length);
+          count.hidden = fav.length === 0;
+        }
+        const bar = document.querySelector<HTMLElement>('[data-compare-bar]');
+        const onFavPage = location.pathname.includes('/favorites');
+        if (bar) {
+          bar.hidden = cmp.length === 0 || onFavPage;
+          const c = bar.querySelector('[data-compare-count]');
+          if (c) c.textContent = String(cmp.length);
+        }
+      };
+
+      document.addEventListener('click', (e) => {
+        const t = e.target as HTMLElement;
+        const fav = t.closest<HTMLElement>('[data-fav]');
+        if (fav) {
+          e.preventDefault();
+          const list = read(KEY.fav);
+          const id = fav.dataset.fav!;
+          write(KEY.fav, list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
+          return;
+        }
+        const cmp = t.closest<HTMLElement>('[data-compare]');
+        if (cmp) {
+          e.preventDefault();
+          const list = read(KEY.compare);
+          const id = cmp.dataset.compare!;
+          if (list.includes(id)) write(KEY.compare, list.filter((x) => x !== id));
+          else write(KEY.compare, [...list, id].slice(-4));
+          return;
+        }
+        const share = t.closest<HTMLElement>('[data-share]');
+        if (share) {
+          e.preventDefault();
+          const link = share.dataset.share || location.href;
+          if (navigator.share) navigator.share({ title: document.title, url: link }).catch(() => {});
+          else
+            navigator.clipboard?.writeText(link).then(() => {
+              share.setAttribute('data-copied', '');
+              setTimeout(() => share.removeAttribute('data-copied'), 1600);
+            });
+        }
+      });
+      document.addEventListener('mc:store', sync);
+      document.addEventListener('mc:sync', sync);
+      window.addEventListener('storage', sync);
+      sync();
+
+      // кнопка WhatsApp на компьютере: первое нажатие раскрывает, второе открывает чат
+      const expand = document.querySelector<HTMLElement>('[data-expand]');
+      if (expand) {
+        let timer = 0;
+        expand.addEventListener('click', (e) => {
+          if (expand.classList.contains('is-open')) return;
+          e.preventDefault();
+          expand.classList.add('is-open');
+          clearTimeout(timer);
+          timer = window.setTimeout(() => expand.classList.remove('is-open'), 5000);
+        });
+      }
+
+      // меню на планшетах и телефонах
+      const burger = document.querySelector('[data-burger]');
+      const drawer = document.querySelector('[data-drawer]');
+      burger?.addEventListener('click', () => drawer?.classList.toggle('is-open'));
+      drawer?.addEventListener('click', (e) => {
+        if ((e.target as HTMLElement).closest('a')) drawer.classList.remove('is-open');
+      });
+
+      // горизонтальные карусели: стрелки в шапке блока листают карусель этого блока
+      document.querySelectorAll<HTMLElement>('[data-rail-wrap-controls]').forEach((ctrl) => {
+        const rail = ctrl.closest('section')?.querySelector<HTMLElement>('.rail');
+        ctrl.querySelectorAll<HTMLButtonElement>('[data-dir]').forEach((btn) =>
+          btn.addEventListener('click', () => {
+            if (!rail) return;
+            const step = (rail.firstElementChild as HTMLElement)?.offsetWidth || 300;
+            rail.scrollBy({ left: Number(btn.dataset.dir) * (step + 16), behavior: 'smooth' });
+          }),
+        );
+      });
+
+      // видео: запуск по нажатию
+      document.querySelectorAll<HTMLElement>('[data-player]').forEach((player) => {
+        const video = player.querySelector('video');
+        if (!video) return;
+        player.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
+        video.addEventListener('play', () => player.classList.add('is-playing'));
+        video.addEventListener('pause', () => player.classList.remove('is-playing'));
+      });
+    </script>
+  </body>
+</html>

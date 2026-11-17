@@ -1,0 +1,187 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchForm from '../components/SearchForm.astro';
+import PropertyCard from '../components/PropertyCard.astro';
+import Reviews from '../components/Reviews.astro';
+import FinalCta from '../components/FinalCta.astro';
+import Icon from '../components/Icon.astro';
+import { regions } from '../data/regions';
+import { posts } from '../data/blog';
+import { getProperties, objects } from '../lib/feed';
+import { url, wa } from '../data/site';
+
+const all = await getProperties();
+const countIn = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
+const regionCount = (slug: string) => all.filter((p) => p.regionSlug === slug).length;
+// «Лучшие предложения»: объекты, отмеченные в CRM как эксклюзив или рекомендуемые
+const best = [...all]
+  .sort((a, b) => Number(b.isExclusive || b.isFeatured) - Number(a.isExclusive || a.isFeatured) || b.created.localeCompare(a.created))
+  .slice(0, 6);
+
+const steps = [
+  ['Консультация', 'Обсуждаем бюджет, цели покупки и районы: жить, отдыхать или сдавать.'],
+  ['Подбор объектов', 'Ищем по базе 1000 агентств Коста-дель-Соль и присылаем подборку.'],
+  ['Просмотры', 'Показываем объекты лично или по видеосвязи, если вы ещё не в Испании.'],
+  ['Проверка и документы', 'NIE, банковский счёт, юридическая проверка объекта и продавца.'],
+  ['Резерв и задаток', 'Ведём переговоры о цене и подписываем договор задатка (arras).'],
+  ['Сделка у нотариуса', 'Подписание, регистрация права собственности и ключи.'],
+];
+---
+
+<Base title="Купить недвижимость в Малаге, Марбелье и Нерхе — Malaga Community">
+  <main class="wrap">
+    <section class="tile hero">
+      <img class="hero__bg" src={url('/img/hero.jpg')} alt="" fetchpriority="high" />
+      <p class="hero__slogan">Жить в Испании — отличная идея.</p>
+      <h1>Недвижимость на <span style="color:var(--accent-light)">Коста-дель-Соль</span></h1>
+      <p class="hero__lead">Квартиры, виллы и новостройки в Малаге, Марбелье и Нерхе. Объекты 1000 агентств в одном поиске и сопровождение сделки на русском.</p>
+      <SearchForm />
+    </section>
+
+    <div id="regions" style="display:contents"></div>
+    {
+      regions.map((r) => (
+        <section class="tile region" id={`region-${r.slug}`}>
+          <div class="head">
+            <div>
+              <p class="eyebrow">{objects(regionCount(r.slug))}</p>
+              <h2>
+                Недвижимость в регионе <span class="hl">{r.name}</span>
+              </h2>
+              <p class="lead">{r.lead}</p>
+            </div>
+            <a class="btn btn--ghost" href={url(`/search/?loc=r:${r.slug}`)}>
+              Все объекты региона →
+            </a>
+          </div>
+          <div class="areas">
+            {r.areas.map((a) => (
+              <a class="area" href={url(`/area/${a.slug}/`)}>
+                <img src={url(a.image)} alt="" loading="lazy" />
+                <span class="area__count">{objects(countIn(a.slug))}</span>
+                <h3>{a.name}</h3>
+                <span class="area__more">Подробнее →</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    <section class="tile video-tile">
+      <div>
+        <p class="eyebrow">Видео</p>
+        <h2><span class="hl">Побережье</span>, на котором хочется жить</h2>
+        <p class="lead" style="margin-top:14px">300 солнечных дней в году, море, горы и аэропорт в 20 минутах. Покажем районы и объекты вживую или по видеосвязи.</p>
+        <div class="section-foot">
+          <a class="btn" href={wa('Здравствуйте! Хочу записаться на онлайн-просмотр.')} target="_blank" rel="noopener">Записаться на онлайн-просмотр</a>
+        </div>
+        <p class="muted" style="margin-top:14px;font-size:13px">Временное видео из Instagram Malaga Community — заменим на презентацию побережья.</p>
+      </div>
+      <button class="player" type="button" data-player aria-label="Смотреть видео">
+        <video src={url('/video/intro.mp4')} poster={url('/img/video-poster.jpg')} playsinline preload="none"></video>
+        <span class="player__play" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <section class="tile" id="best">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Лучшие предложения</p>
+          <h2><span class="hl">Отобрали</span> для вас</h2>
+          <p class="lead">Эксклюзивы Malaga Community и объекты с лучшим соотношением цены и расположения.</p>
+        </div>
+        <a class="btn btn--ghost" href={url('/search/')}>Смотреть все объекты →</a>
+      </div>
+      <div class="cards">
+        {best.map((p) => <PropertyCard p={p} />)}
+      </div>
+    </section>
+
+    <div class="cta-inline">
+      <strong>Не нашли подходящий вариант? Подберём под ваш запрос.</strong>
+      <a class="btn" href={wa('Здравствуйте! Подберите, пожалуйста, объекты под мой запрос.')} target="_blank" rel="noopener"><Icon name="wa" />Написать в WhatsApp</a>
+    </div>
+
+    <section class="tile tile--tint" id="steps">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Как купить</p>
+          <h2><span class="hl">Шаги</span> покупки недвижимости в Испании</h2>
+          <p class="lead">Ведём сделку от первого звонка до ключей — на русском языке и с юристом.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        {
+          steps.map(([t, d], i) => (
+            <li class="step">
+              <span class="step__num">{i + 1}</span>
+              <h3>{t}</h3>
+              <p>{d}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <div class="section-foot">
+        <a class="btn" href={url('/about/')}>Подробнее о нас и нашем офисе →</a>
+        <a class="link" href={url('/blog/kak-kupit-nedvizhimost-v-ispanii/')}>Гид по покупке в блоге</a>
+      </div>
+    </section>
+
+    <section class="tile" id="blog">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Блог</p>
+          <h2><span class="hl">Полезно</span> перед покупкой</h2>
+        </div>
+        <div class="rail-arrows" data-rail-wrap-controls>
+          <button class="arrow" type="button" data-dir="-1" aria-label="Назад">‹</button>
+          <button class="arrow" type="button" data-dir="1" aria-label="Вперёд">›</button>
+        </div>
+      </div>
+      <div class="rail-wrap">
+        <div class="rail">
+          {
+            posts.map((p) => (
+              <a class="post" href={url(`/blog/${p.slug}/`)}>
+                <img src={url(p.image)} alt="" loading="lazy" />
+                <div class="post__body">
+                  <p class="post__meta">{new Date(p.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })} · {p.minutes} мин</p>
+                  <h3>{p.title}</h3>
+                  <p>{p.excerpt}</p>
+                </div>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+      <div class="section-foot">
+        <a class="btn btn--ghost" href={url('/blog/')}>Все статьи блога →</a>
+      </div>
+    </section>
+
+    <Reviews />
+
+    <section class="tile" id="about">
+      <div class="about">
+        <div>
+          <p class="eyebrow">О нас</p>
+          <h2><span class="hl">Malaga</span> Community</h2>
+          <p class="lead" style="margin-top:14px">4 года помогаем иностранцам переехать и обустроиться на Коста-дель-Соль. Знаем рынок изнутри, работаем с сетью из 1000 агентств и ведём сделку на русском языке.</p>
+          <ul class="facts">
+            <li><strong>4 года</strong><span>на рынке Испании</span></li>
+            <li><strong>400+</strong><span>контрактов для клиентов</span></li>
+            <li><strong>1000</strong><span>агентств в нашей базе</span></li>
+          </ul>
+          <a class="btn" href={url('/about/')}>Подробнее о нас →</a>
+        </div>
+        <div class="about__photo">
+          <img src={url('/img/areas/malaga-centro.jpg')} alt="Малага" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <FinalCta />
+  </main>
+</Base>
+

@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import Reviews from '../components/Reviews.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { site, url } from '../data/site';
+---
+
+<Base title="О нас" active="about" description="Malaga Community — помощь иностранцам в переезде и покупке недвижимости на Коста-дель-Соль.">
+  <main class="wrap">
+    <section class="tile">
+      <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>О нас</span></nav>
+      <div class="about">
+        <div>
+          <h1 style="font-size:clamp(30px,3.8vw,50px)"><span class="hl">О</span> нас</h1>
+          <p class="lead" style="margin-top:16px;color:var(--text);font-weight:600">Malaga Community — помощь иностранцам в релокации и покупке недвижимости в Испании.</p>
+          <p class="lead" style="margin-top:14px">За четыре года работы на испанском рынке недвижимости мы приобрели опыт в коммуникациях и доверие собственников и агентств. Работаем с сетью из 1000 агентств Коста-дель-Соль, ведём переговоры, проверяем объекты и сопровождаем сделку до ключей — на русском языке.</p>
+          <ul class="facts">
+            <li><strong>4 года</strong><span>на рынке Испании</span></li>
+            <li><strong>400+</strong><span>контрактов для клиентов</span></li>
+            <li><strong>1000</strong><span>агентств в нашей базе</span></li>
+          </ul>
+          <p class="muted" style="font-size:13px">Текст временный — финальное наполнение готовит Malaga Community.</p>
+        </div>
+        <div class="about__photo" style="aspect-ratio:auto;height:100%;min-height:360px">
+          <iframe src={site.mapEmbed} title="Офис Malaga Community на карте" loading="lazy" style="width:100%;height:100%;min-height:360px;border:0"></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="tile tile--tint">
+      <h2 style="margin-bottom:12px"><span class="hl">Наш</span> офис</h2>
+      <p class="lead">{site.address}. Приходите на встречу — обсудим ваш запрос и покажем объекты.</p>
+      <div class="section-foot">
+        <a class="btn" href={site.googleMaps} target="_blank" rel="noopener">Проложить маршрут</a>
+        <a class="link" href={url('/contact/')}>Все контакты →</a>
+      </div>
+    </section>
+    <Reviews />
+    <FinalCta />
+  </main>
+</Base>

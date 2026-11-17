@@ -1,0 +1,224 @@
+---
+// Список объектов: фильтры из адреса и формы, сортировка, страницы по 12, вид «список / карта».
+// Все карточки есть в HTML (их видит Google); скрипт только скрывает и пересортировывает их.
+import PropertyCard from './PropertyCard.astro';
+import type { Property } from '../lib/feed';
+
+interface Props {
+  items: Property[];
+  live?: boolean; // фильтровать по форме поиска на этой же странице
+  map?: boolean;
+}
+const { items, live = false, map = true } = Astro.props;
+---
+
+<div data-listing data-live={live ? '1' : '0'}>
+  <div class="toolbar">
+    <p class="toolbar__count"><span data-count>{items.length}</span> <span data-count-word>объектов</span></p>
+    <div class="toolbar__right">
+      <select data-sort aria-label="Сортировка">
+        <option value="featured">Сначала лучшие</option>
+        <option value="new">Сначала новые</option>
+        <option value="price-asc">Цена по возрастанию</option>
+        <option value="price-desc">Цена по убыванию</option>
+        <option value="m2-desc">Площадь по убыванию</option>
+      </select>
+      {
+        map && (
+          <div class="seg" role="tablist" aria-label="Вид">
+            <button type="button" class="is-active" data-view="grid">
+              Список
+            </button>
+            <button type="button" data-view="map">
+              Карта
+            </button>
+          </div>
+        )
+      }
+    </div>
+  </div>
+  <div class="cards" data-grid>
+    {items.map((p) => <PropertyCard p={p} />)}
+  </div>
+  {map && <div class="map" data-map hidden />}
+  <div class="empty" data-empty hidden>
+    <h3>Под эти условия объектов пока нет</h3>
+    <p class="muted" style="margin-top:8px">Измените фильтры или напишите нам — подберём варианты из базы 1000 агентств.</p>
+  </div>
+  <div class="pager" data-pager></div>
+</div>
+
+<script>
+  const PER_PAGE = 12;
+  const word = (n: number) => {
+    const m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return 'объект';
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'объекта';
+    return 'объектов';
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-listing]').forEach((root) => {
+    const grid = root.querySelector<HTMLElement>('[data-grid]')!;
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-card]'));
+    const sortSel = root.querySelector<HTMLSelectElement>('[data-sort]')!;
+    const pager = root.querySelector<HTMLElement>('[data-pager]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const mapEl = root.querySelector<HTMLElement>('[data-map]');
+    const countEl = root.querySelector('[data-count]')!;
+    const countWord = root.querySelector('[data-count-word]')!;
+    const live = root.dataset.live === '1';
+    const form = live ? document.querySelector<HTMLFormElement>('[data-search]') : null;
+    let page = 1;
+    let view: 'grid' | 'map' = 'grid';
+    let visible: HTMLElement[] = cards;
+
+    const criteria = () => {
+      const p = new URLSearchParams(location.search);
+      if (form) {
+        const fd = new FormData(form);
+        const q = new URLSearchParams();
+        for (const [k, v] of fd.entries()) if (v) q.append(k, String(v));
+        return q;
+      }
+      return p;
+    };
+
+    const matches = (c: HTMLElement, q: URLSearchParams) => {
+      const d = c.dataset;
+      const loc = q.get('loc') || '';
+      if (loc.startsWith('r:') && d.region !== loc.slice(2)) return false;
+      if (loc.startsWith('a:') && d.area !== loc.slice(2)) return false;
+      if (q.get('type') && d.typeKey !== q.get('type')) return false;
+      if (q.get('beds') && Number(d.beds) < Number(q.get('beds'))) return false;
+      if (q.get('baths') && Number(d.baths) < Number(q.get('baths'))) return false;
+      if (q.get('min') && Number(d.price) < Number(q.get('min'))) return false;
+      if (q.get('max') && Number(d.price) > Number(q.get('max'))) return false;
+      if (q.get('m2') && Number(d.built) < Number(q.get('m2'))) return false;
+      const ref = (q.get('ref') || '').trim().toLowerCase();
+      if (ref && !d.ref!.toLowerCase().includes(ref)) return false;
+      const f = d.features || '';
+      for (const x of q.getAll('f')) {
+        if (x === 'sea' && !f.includes('Вид на море')) return false;
+        if (x === 'beach' && !/пляж/i.test(f)) return false;
+        if (x === 'new' && !f.includes('Новый объект')) return false;
+        if (x === 'pool' && d.pool !== '1') return false;
+        if (x === 'garden' && d.garden !== '1') return false;
+        if (x === 'garage' && d.garage !== '1') return false;
+      }
+      return true;
+    };
+
+    const sorters: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+      featured: (a, b) => Number(b.dataset.featured) - Number(a.dataset.featured) || (b.dataset.date || '').localeCompare(a.dataset.date || ''),
+      new: (a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''),
+      'price-asc': (a, b) => Number(a.dataset.price) - Number(b.dataset.price),
+      'price-desc': (a, b) => Number(b.dataset.price) - Number(a.dataset.price),
+      'm2-desc': (a, b) => Number(b.dataset.built) - Number(a.dataset.built),
+    };
+
+    const render = () => {
+      const q = criteria();
+      visible = cards.filter((c) => matches(c, q)).sort(sorters[sortSel.value] || sorters.featured);
+      const pages = Math.max(1, Math.ceil(visible.length / PER_PAGE));
+      page = Math.min(page, pages);
+      const shown = new Set(visible.slice((page - 1) * PER_PAGE, page * PER_PAGE));
+      cards.forEach((c) => (c.hidden = !shown.has(c)));
+      visible.forEach((c) => grid.appendChild(c));
+      countEl.textContent = String(visible.length);
+      countWord.textContent = word(visible.length);
+      empty.hidden = visible.length > 0;
+      pager.innerHTML = '';
+      if (pages > 1 && view === 'grid') {
+        for (let i = 1; i <= pages; i++) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = String(i);
+          b.classList.toggle('is-active', i === page);
+          b.addEventListener('click', () => {
+            page = i;
+            render();
+            root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+          pager.appendChild(b);
+        }
+      }
+      if (view === 'map') drawMap();
+    };
+
+    // карта: OpenStreetMap через Leaflet, грузится только при открытии
+    let map: any = null;
+    let layer: any = null;
+    const loadLeaflet = () =>
+      new Promise<any>((resolve) => {
+        const w = window as any;
+        if (w.L) return resolve(w.L);
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+        document.head.appendChild(css);
+        const s = document.createElement('script');
+        s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+        s.onload = () => resolve(w.L);
+        document.head.appendChild(s);
+      });
+    const drawMap = async () => {
+      if (!mapEl) return;
+      const L = await loadLeaflet();
+      if (!map) {
+        map = L.map(mapEl, { scrollWheelZoom: false });
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 18,
+          attribution: '© OpenStreetMap',
+        }).addTo(map);
+      }
+      layer?.remove();
+      layer = L.layerGroup().addTo(map);
+      const pts: [number, number][] = [];
+      for (const c of visible) {
+        const lat = Number(c.dataset.lat), lng = Number(c.dataset.lng);
+        if (!lat || !lng) continue;
+        pts.push([lat, lng]);
+        const href = c.querySelector('h3 a')?.getAttribute('href') || '#';
+        const price = c.querySelector('.card__price')?.textContent || '';
+        L.marker([lat, lng])
+          .addTo(layer)
+          .bindPopup(
+            `<a href="${href}" style="display:block;width:200px;color:inherit;text-decoration:none"><img src="${c.dataset.img}" style="width:100%;height:120px;object-fit:cover;border-radius:8px"><b style="display:block;margin-top:6px">${price}</b>${c.dataset.title}</a>`,
+          );
+      }
+      if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 14 });
+      else map.setView([36.6, -4.5], 9);
+      setTimeout(() => map.invalidateSize(), 50);
+    };
+
+    root.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((b) =>
+      b.addEventListener('click', () => {
+        view = b.dataset.view as 'grid' | 'map';
+        root.querySelectorAll('[data-view]').forEach((x) => x.classList.toggle('is-active', x === b));
+        grid.hidden = view === 'map';
+        if (mapEl) mapEl.hidden = view !== 'map';
+        render();
+      }),
+    );
+
+    sortSel.addEventListener('change', () => {
+      page = 1;
+      render();
+    });
+
+    if (form) {
+      const update = () => {
+        page = 1;
+        const q = criteria();
+        history.replaceState(null, '', q.toString() ? `?${q}` : location.pathname);
+        render();
+      };
+      form.addEventListener('change', update);
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        update();
+      });
+    }
+    render();
+  });
+</script>

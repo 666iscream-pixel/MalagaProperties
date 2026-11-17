@@ -1,0 +1,60 @@
+---
+// Страница района (как страница города в Houzez): описание, все объекты района, соседние районы.
+import Base from '../../layouts/Base.astro';
+import Listing from '../../components/Listing.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { areas } from '../../data/regions';
+import { getProperties, objects } from '../../lib/feed';
+import { url } from '../../data/site';
+
+export function getStaticPaths() {
+  return areas.map((a) => ({ params: { slug: a.slug } }));
+}
+
+const area = areas.find((a) => a.slug === Astro.params.slug)!;
+const all = await getProperties();
+const items = all.filter((p) => p.areaSlug === area.slug);
+const neighbours = area.region.areas.filter((a) => a.slug !== area.slug);
+const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
+---
+
+<Base title={`Купить недвижимость — ${area.name}`} description={`Квартиры и дома в продаже: ${area.name}, регион ${area.region.name}. ${area.lead}`} active="regions">
+  <main class="wrap">
+    <section class="tile hero" style="min-height:min(460px,60svh)">
+      <img class="hero__bg" src={url(area.image)} alt="" />
+      <nav class="crumbs" aria-label="Навигация" style="color:rgba(255,255,255,.8)">
+        <a href={url('/')}>Главная</a> › <a href={url(`/#region-${area.region.slug}`)}>{area.region.name}</a> › <span>{area.name}</span>
+      </nav>
+      <h1>Недвижимость: {area.name}</h1>
+      <p class="hero__lead">{area.lead}</p>
+    </section>
+
+    <section class="tile">
+      <Listing items={items} />
+    </section>
+
+    <section class="tile">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Регион {area.region.name}</p>
+          <h2><span class="hl">Соседние</span> районы</h2>
+        </div>
+        <a class="btn btn--ghost" href={url(`/search/?loc=r:${area.region.slug}`)}>Все объекты региона →</a>
+      </div>
+      <div class="areas areas--row">
+        {
+          neighbours.map((a) => (
+            <a class="area" href={url(`/area/${a.slug}/`)}>
+              <img src={url(a.image)} alt="" loading="lazy" />
+              <span class="area__count">{objects(count(a.slug))}</span>
+              <h3>{a.name}</h3>
+              <span class="area__more">Подробнее →</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <FinalCta title={`Ищете жильё: ${area.name}?`} />
+  </main>
+</Base>

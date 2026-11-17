@@ -1,0 +1,16 @@
+---
+// Сюда попадают и старые ссылки на проданные объекты: предлагаем каталог вместо пустой страницы
+import Base from '../layouts/Base.astro';
+import { url } from '../data/site';
+---
+
+<Base title="Страница не найдена">
+  <main class="wrap">
+    <section class="tile" style="text-align:center;padding:clamp(48px,10vw,120px) var(--pad)">
+      <p class="eyebrow">404</p>
+      <h1 style="font-size:clamp(28px,4vw,48px)">Такой страницы нет — возможно, объект уже <span class="hl">продан</span></h1>
+      <p class="lead" style="margin:16px auto 28px;max-width:560px">Посмотрите похожие предложения в каталоге или напишите нам — подберём альтернативы.</p>
+      <a class="btn" href={url('/search/')}>Открыть каталог</a>
+    </section>
+  </main>
+</Base>

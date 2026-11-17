@@ -1,0 +1,312 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import PropertyCard from '../../components/PropertyCard.astro';
+import { getProperties, formatPrice, similarTo } from '../../lib/feed';
+import { site, url, wa, tg, tel } from '../../data/site';
+
+export async function getStaticPaths() {
+  const all = await getProperties();
+  return all.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const all = await getProperties();
+const similar = similarTo(p, all, 3);
+const place = [p.subarea, p.areaName, p.regionName].filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
+const msg = `Здравствуйте! Интересует объект ${p.ref}: ${p.title}, ${formatPrice(p.price)}.`;
+const pageUrl = new URL(url(`/property/${p.slug}/`), Astro.site ?? 'http://localhost').href;
+
+const overview = [
+  { icon: 'bed', value: p.beds === 0 ? 'Студия' : p.beds, label: 'спальни' },
+  { icon: 'bath', value: p.baths, label: 'ванные' },
+  { icon: 'area', value: `${p.built} м²`, label: 'площадь' },
+  p.plot ? { icon: 'plot', value: `${p.plot} м²`, label: 'участок' } : null,
+  p.terrace ? { icon: 'terrace', value: `${p.terrace} м²`, label: 'терраса' } : null,
+  p.year ? { icon: 'calendar', value: p.year, label: 'год постройки' } : null,
+].filter(Boolean) as { icon: string; value: string | number; label: string }[];
+
+const details = [
+  ['Номер объекта', p.ref],
+  ['Цена', formatPrice(p.price)],
+  ['Тип', p.type],
+  ['Район', place],
+  ['Площадь', `${p.built} м²`],
+  p.plot ? ['Участок', `${p.plot} м²`] : null,
+  p.terrace ? ['Терраса', `${p.terrace} м²`] : null,
+  ['Спальни', p.beds],
+  ['Ванные', p.baths],
+  p.orientation ? ['Ориентация', p.orientation] : null,
+  p.pool ? ['Бассейн', p.pool] : null,
+  p.garden ? ['Сад', p.garden] : null,
+  p.garage ? ['Парковка', p.garage] : null,
+  p.year ? ['Год постройки', p.year] : null,
+  p.community ? ['Расходы на комьюнити', `${formatPrice(p.community)} / мес`] : null,
+  p.ibi ? ['Налог IBI', `${formatPrice(p.ibi)} / год`] : null,
+].filter(Boolean) as [string, string | number][];
+---
+
+<Base title={`${p.title} — ${formatPrice(p.price)}`} description={`${p.type}, ${place}: ${p.beds} спальни, ${p.built} м². ${formatPrice(p.price)}. Номер ${p.ref}.`}>
+  <main class="wrap">
+    <section class="tile" style="padding-bottom:calc(var(--pad) * .7)">
+      <nav class="crumbs" aria-label="Навигация">
+        <a href={url('/')}>Главная</a> ›
+        {p.regionSlug && <a href={url(`/#region-${p.regionSlug}`)}>{p.regionName}</a>}
+        {p.areaSlug && <> › <a href={url(`/area/${p.areaSlug}/`)}>{p.areaName}</a></>}
+        › <span>{p.ref}</span>
+      </nav>
+      <div class="gallery" data-gallery={JSON.stringify(p.images)}>
+        {
+          p.images.slice(0, 5).map((src, i) => (
+            <button type="button" data-open={i} aria-label={`Фото ${i + 1}`}>
+              <img src={src} alt={i === 0 ? p.title : ''} loading={i === 0 ? 'eager' : 'lazy'} />
+              {i === Math.min(4, p.images.length - 1) && <span class="gallery__all">Все фото ({p.images.length})</span>}
+            </button>
+          ))
+        }
+      </div>
+      <div class="prop-head" style="margin-top:24px">
+        <div>
+          <div class="badges" style="position:static;margin-bottom:10px">
+            {p.isExclusive && <span class="badge">Эксклюзив</span>}
+            {p.isNew && <span class="badge badge--dark">Новое</span>}
+            {p.isLuxury && <span class="badge badge--dark">Люкс</span>}
+          </div>
+          <h1>{p.title}</h1>
+          <p class="prop-head__place"><Icon name="pin" class="inline" /> {place} · № {p.ref}</p>
+        </div>
+        <div class="prop-head__aside">
+          <p class="prop-head__price">{formatPrice(p.price)}</p>
+          <p class="muted" style="font-size:14px">{Math.round(p.price / p.built).toLocaleString('ru-RU')} € за м²</p>
+          <a class="btn" href="#request" style="margin-top:12px">Записаться на просмотр</a>
+          <div class="prop-head__actions">
+            <button class="round" type="button" data-fav={p.ref} title="В избранное" aria-label="В избранное"><Icon name="heart" /></button>
+            <button class="round" type="button" data-compare={p.ref} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
+            <button class="round" type="button" data-share={pageUrl} title="Поделиться" aria-label="Поделиться"><Icon name="share" /></button>
+            <button class="round" type="button" onclick="window.print()" title="Распечатать" aria-label="Распечатать"><Icon name="print" /></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="prop">
+      <div class="prop__main">
+        <section class="tile">
+          <h2 style="font-size:24px;margin-bottom:18px">Коротко об объекте</h2>
+          <ul class="overview">
+            {
+              overview.map((o) => (
+                <li>
+                  <Icon name={o.icon} />
+                  <strong>{o.value}</strong>
+                  <span>{o.label}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+
+        <section class="tile">
+          <h2 style="font-size:24px;margin-bottom:14px">Описание</h2>
+          <p style="font-size:17px;line-height:1.7">{p.description}</p>
+          {
+            (p.tour || p.video || p.files.length > 0) && (
+              <div class="section-foot">
+                {p.tour && (
+                  <a class="btn btn--ghost" href={p.tour} target="_blank" rel="noopener">
+                    <Icon name="tour" />
+                    Виртуальный тур
+                  </a>
+                )}
+                {p.video && (
+                  <a class="btn btn--ghost" href={p.video} target="_blank" rel="noopener">
+                    ▶ Видео
+                  </a>
+                )}
+                {p.files.map((f) => (
+                  <a class="btn btn--ghost" href={f.url} target="_blank" rel="noopener">
+                    {f.name}
+                  </a>
+                ))}
+              </div>
+            )
+          }
+        </section>
+
+        <section class="tile">
+          <h2 style="font-size:24px;margin-bottom:8px">Характеристики</h2>
+          <dl class="details">
+            {
+              details.map(([k, v]) => (
+                <div>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))
+            }
+          </dl>
+          {
+            p.features.length > 0 && (
+              <>
+                <h3 style="margin:28px 0 14px">Особенности</h3>
+                <ul class="chips">
+                  {p.features.map((f) => (
+                    <li>{f}</li>
+                  ))}
+                </ul>
+              </>
+            )
+          }
+        </section>
+
+        {
+          p.lat && p.lng && (
+            <section class="tile">
+              <h2 style="font-size:24px;margin-bottom:6px">Расположение</h2>
+              <p class="muted" style="margin-bottom:16px">{place}. Точный адрес сообщим при записи на просмотр.</p>
+              <iframe
+                class="prop-map"
+                src={`https://maps.google.com/maps?q=${p.lat},${p.lng}&z=14&output=embed&hl=ru`}
+                title="Карта"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              />
+            </section>
+          )
+        }
+      </div>
+
+      <aside class="prop__side">
+        <section class="tile" id="request">
+          <h2 style="font-size:22px">Узнать подробнее</h2>
+          <p class="muted" style="margin:8px 0 16px;font-size:14px">Ответим в течение часа и запишем на просмотр — лично или по видеосвязи.</p>
+          <form class="form" data-lead data-ref={p.ref} data-title={p.title}>
+            <input name="name" required placeholder="Ваше имя" autocomplete="name" />
+            <input name="phone" required type="tel" placeholder="Телефон или WhatsApp" autocomplete="tel" />
+            <textarea name="message">{`Здравствуйте! Интересует объект ${p.ref}. Хочу узнать подробнее и записаться на просмотр.`}</textarea>
+            <button class="btn" type="submit">Отправить заявку</button>
+            <p class="form__note">Прототип: заявка откроется в WhatsApp. На рабочем сайте она сразу попадёт в CRM Inmobalia.</p>
+          </form>
+          <div class="contact-row" style="margin-top:10px">
+            <a class="btn btn--wa btn--sm" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+            <a class="btn btn--ghost btn--sm" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
+          </div>
+          <a class="btn btn--ghost btn--sm" href={tel} style="width:100%;margin-top:8px"><Icon name="phone" />{site.phone}</a>
+        </section>
+
+        <section class="tile" id="mortgage">
+          <h2 style="font-size:22px;margin-bottom:14px">Ипотечный калькулятор</h2>
+          <form class="calc" data-calc>
+            <label>Стоимость, €<input name="price" type="number" min="0" step="1000" value={p.price} /></label>
+            <div class="calc__grid">
+              <label>Первый взнос, %<input name="down" type="number" min="0" max="100" step="5" value="30" /></label>
+              <label>Ставка, % годовых<input name="rate" type="number" min="0" step="0.1" value="3.5" /></label>
+            </div>
+            <label>Срок, лет<input name="years" type="number" min="1" max="40" value="25" /></label>
+            <div class="calc__result">
+              <span class="muted" style="font-size:13px">Ежемесячный платёж</span>
+              <strong data-out="monthly">—</strong>
+              <dl>
+                <div><dt>Первый взнос</dt><dd data-out="down">—</dd></div>
+                <div><dt>Сумма кредита</dt><dd data-out="loan">—</dd></div>
+                <div><dt>Переплата</dt><dd data-out="interest">—</dd></div>
+              </dl>
+            </div>
+            <p class="form__note">Расчёт примерный. Налоги и расходы на оформление сделки не включены — посчитаем их под конкретный объект.</p>
+          </form>
+        </section>
+      </aside>
+    </div>
+
+    <section class="tile">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Похожие объекты</p>
+          <h2><span class="hl">Посмотрите</span> также</h2>
+        </div>
+        {p.areaSlug && <a class="btn btn--ghost" href={url(`/area/${p.areaSlug}/`)}>Все объекты: {p.areaName} →</a>}
+      </div>
+      <div class="cards">
+        {similar.map((s) => <PropertyCard p={s} />)}
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" data-lightbox hidden role="dialog" aria-label="Фотографии">
+    <img alt="" />
+    <button class="lightbox__btn lightbox__close" type="button" data-lb="close" aria-label="Закрыть">×</button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-lb="-1" aria-label="Назад">‹</button>
+    <button class="lightbox__btn lightbox__next" type="button" data-lb="1" aria-label="Вперёд">›</button>
+    <span class="lightbox__count"></span>
+  </div>
+</Base>
+
+<script>
+  // галерея на весь экран
+  const gallery = document.querySelector<HTMLElement>('[data-gallery]');
+  const lb = document.querySelector<HTMLElement>('[data-lightbox]');
+  if (gallery && lb) {
+    const imgs: string[] = JSON.parse(gallery.dataset.gallery || '[]');
+    const img = lb.querySelector('img')!;
+    const count = lb.querySelector('.lightbox__count')!;
+    let i = 0;
+    const show = (n: number) => {
+      i = (n + imgs.length) % imgs.length;
+      img.src = imgs[i];
+      count.textContent = `${i + 1} / ${imgs.length}`;
+    };
+    gallery.querySelectorAll<HTMLElement>('[data-open]').forEach((b) =>
+      b.addEventListener('click', () => {
+        show(Number(b.dataset.open) === Math.min(4, imgs.length - 1) && imgs.length > 5 ? 4 : Number(b.dataset.open));
+        lb.hidden = false;
+      }),
+    );
+    lb.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      const act = t.closest<HTMLElement>('[data-lb]')?.dataset.lb;
+      if (act === 'close' || t === lb) lb.hidden = true;
+      else if (act) show(i + Number(act));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') lb.hidden = true;
+      if (e.key === 'ArrowRight') show(i + 1);
+      if (e.key === 'ArrowLeft') show(i - 1);
+    });
+  }
+
+  // ипотечный калькулятор (аннуитет)
+  const calc = document.querySelector<HTMLFormElement>('[data-calc]');
+  if (calc) {
+    const eur = (n: number) => `${new Intl.NumberFormat('ru-RU').format(Math.round(n))} €`;
+    const out = (k: string, v: string) => {
+      const el = calc.querySelector(`[data-out="${k}"]`);
+      if (el) el.textContent = v;
+    };
+    const run = () => {
+      const f = new FormData(calc);
+      const price = Number(f.get('price')) || 0;
+      const down = price * (Number(f.get('down')) || 0) / 100;
+      const loan = Math.max(0, price - down);
+      const r = (Number(f.get('rate')) || 0) / 100 / 12;
+      const n = (Number(f.get('years')) || 1) * 12;
+      const monthly = r ? (loan * r) / (1 - Math.pow(1 + r, -n)) : loan / n;
+      out('monthly', eur(monthly));
+      out('down', eur(down));
+      out('loan', eur(loan));
+      out('interest', eur(monthly * n - loan));
+    };
+    calc.addEventListener('input', run);
+    calc.addEventListener('submit', (e) => e.preventDefault());
+    run();
+  }
+
+  // заявка: в прототипе открывается WhatsApp с заполненным текстом
+  const lead = document.querySelector<HTMLFormElement>('[data-lead]');
+  lead?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = new FormData(lead);
+    const text = `${f.get('message')}\n\nИмя: ${f.get('name')}\nТелефон: ${f.get('phone')}\nОбъект: ${lead.dataset.ref} — ${lead.dataset.title}\n${location.href}`;
+    window.open(`https://wa.me/34633123856?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  });
+</script>

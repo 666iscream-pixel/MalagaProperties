@@ -1,0 +1,144 @@
+---
+// Поиск как в Houzez: локация, тип, спальни, бюджет + «Ещё фильтры».
+// Форма отправляет параметры на /search/; на странице поиска фильтрует список сразу.
+import Icon from './Icon.astro';
+import { regions } from '../data/regions';
+import { url } from '../data/site';
+
+interface Props {
+  flat?: boolean;
+  open?: boolean;
+}
+const { flat = false, open = false } = Astro.props;
+
+const types = [
+  ['Apartment', 'Квартира'],
+  ['Penthouse', 'Пентхаус'],
+  ['Ground Floor Apartment', 'Квартира на первом этаже'],
+  ['Studio', 'Студия'],
+  ['Town House', 'Таунхаус'],
+  ['Villa', 'Вилла'],
+];
+const prices = [200000, 300000, 400000, 500000, 750000, 1000000, 1500000, 2000000, 3000000];
+const fmt = (n: number) => (n >= 1000000 ? `${n / 1000000} млн €` : `${n / 1000} тыс. €`);
+const extras = [
+  ['sea', 'Вид на море'],
+  ['beach', 'Рядом с пляжем'],
+  ['pool', 'Бассейн'],
+  ['garden', 'Сад'],
+  ['garage', 'Гараж'],
+  ['new', 'Новый объект'],
+];
+---
+
+<form class:list={['search', { 'search--flat': flat }]} action={url('/search/')} method="get" data-search>
+  <label class="field">
+    <span>Где</span>
+    <select name="loc">
+      <option value="">Все регионы</option>
+      {
+        regions.map((r) => (
+          <optgroup label={r.name}>
+            <option value={`r:${r.slug}`}>Весь регион {r.name}</option>
+            {r.areas.map((a) => (
+              <option value={`a:${a.slug}`}>{a.name}</option>
+            ))}
+          </optgroup>
+        ))
+      }
+    </select>
+  </label>
+  <label class="field">
+    <span>Тип</span>
+    <select name="type">
+      <option value="">Любой</option>
+      {types.map(([v, l]) => <option value={v}>{l}</option>)}
+    </select>
+  </label>
+  <label class="field">
+    <span>Спальни</span>
+    <select name="beds">
+      <option value="">Любое число</option>
+      {[1, 2, 3, 4, 5].map((n) => <option value={n}>от {n}</option>)}
+    </select>
+  </label>
+  <label class="field">
+    <span>Бюджет до</span>
+    <select name="max">
+      <option value="">Любой</option>
+      {prices.map((p) => <option value={p}>{fmt(p)}</option>)}
+    </select>
+  </label>
+  <button class="btn" type="submit"><Icon name="search" />Найти</button>
+
+  <button class="search__toggle" type="button" data-more-toggle aria-expanded={open ? 'true' : 'false'}>
+    {open ? 'Скрыть фильтры' : 'Ещё фильтры'}
+  </button>
+  <div class="search__more" data-more hidden={!open}>
+    <label class="field">
+      <span>Бюджет от</span>
+      <select name="min">
+        <option value="">Любой</option>
+        {prices.map((p) => <option value={p}>{fmt(p)}</option>)}
+      </select>
+    </label>
+    <label class="field">
+      <span>Ванные</span>
+      <select name="baths">
+        <option value="">Любое число</option>
+        {[1, 2, 3, 4].map((n) => <option value={n}>от {n}</option>)}
+      </select>
+    </label>
+    <label class="field">
+      <span>Площадь от, м²</span>
+      <input name="m2" type="number" min="0" step="10" inputmode="numeric" placeholder="Например, 80" />
+    </label>
+    <label class="field">
+      <span>Номер объекта</span>
+      <input name="ref" type="text" placeholder="MC-1001" />
+    </label>
+    <div class="checks">
+      {
+        extras.map(([v, l]) => (
+          <label class="check">
+            <input type="checkbox" name="f" value={v} />
+            {l}
+          </label>
+        ))
+      }
+    </div>
+  </div>
+</form>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-search]').forEach((form) => {
+    const params = new URLSearchParams(location.search);
+    // на странице поиска форма заполняется из адреса
+    if (location.pathname.includes('/search')) {
+      for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+        if (!el.name) continue;
+        if (el.type === 'checkbox') el.checked = params.getAll(el.name).includes(el.value);
+        else if (params.has(el.name)) el.value = params.get(el.name) || '';
+      }
+      const more = form.querySelector<HTMLElement>('[data-more]');
+      if (more && ['min', 'baths', 'm2', 'ref', 'f'].some((k) => params.get(k))) more.hidden = false;
+    }
+    const toggle = form.querySelector<HTMLButtonElement>('[data-more-toggle]');
+    const more = form.querySelector<HTMLElement>('[data-more]');
+    toggle?.addEventListener('click', () => {
+      if (!more) return;
+      more.hidden = !more.hidden;
+      toggle.textContent = more.hidden ? 'Ещё фильтры' : 'Скрыть фильтры';
+      toggle.setAttribute('aria-expanded', String(!more.hidden));
+    });
+    // пустые поля не попадают в адрес
+    form.addEventListener('submit', () => {
+      for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+        if (el.name && el.type !== 'checkbox' && !el.value) el.disabled = true;
+      }
+      setTimeout(() => {
+        for (const el of Array.from(form.elements) as HTMLInputElement[]) el.disabled = false;
+      });
+    });
+  });
+</script>

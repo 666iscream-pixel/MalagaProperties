@@ -1,0 +1,64 @@
+---
+import Icon from './Icon.astro';
+import { formatPrice, type Property } from '../lib/feed';
+import { url } from '../data/site';
+
+interface Props {
+  p: Property;
+}
+const { p } = Astro.props;
+const beds = p.beds === 0 ? null : `${p.beds} сп.`;
+---
+
+<article
+  class="card"
+  data-card
+  data-ref={p.ref}
+  data-region={p.regionSlug ?? ''}
+  data-area={p.areaSlug ?? ''}
+  data-type={p.category}
+  data-type-key={p.typeKey}
+  data-beds={p.beds}
+  data-baths={p.baths}
+  data-built={p.built}
+  data-price={p.price}
+  data-date={p.created}
+  data-featured={p.isFeatured || p.isExclusive ? '1' : '0'}
+  data-features={p.features.join('|')}
+  data-pool={p.pool ? '1' : '0'}
+  data-garden={p.garden ? '1' : '0'}
+  data-garage={p.garage ? '1' : '0'}
+  data-lat={p.lat ?? ''}
+  data-lng={p.lng ?? ''}
+  data-title={p.title}
+  data-img={p.images[0]}
+>
+  <div class="card__photo">
+    <img src={p.images[0]} alt={p.title} loading="lazy" decoding="async" />
+    <div class="badges">
+      {p.isExclusive && <span class="badge">Эксклюзив</span>}
+      {p.isNew && <span class="badge badge--light">Новое</span>}
+      {p.isLuxury && <span class="badge badge--dark">Люкс</span>}
+    </div>
+    <div class="card__tools">
+      <button class="round" type="button" data-fav={p.ref} aria-label="В избранное" title="В избранное">
+        <Icon name="heart" />
+      </button>
+      <button class="round" type="button" data-compare={p.ref} aria-label="Сравнить" title="Сравнить">
+        <Icon name="compare" />
+      </button>
+    </div>
+    <span class="badge badge--dark card__photos">{p.images.length} фото</span>
+  </div>
+  <div class="card__body">
+    <p class="card__place">{p.areaName}{p.regionName && p.regionName !== p.areaName ? ` · ${p.regionName}` : ''}</p>
+    <h3><a href={url(`/property/${p.slug}/`)}>{p.title}</a></h3>
+    <p class="card__specs">
+      <span>{p.type}</span>
+      {beds && <span>{beds}</span>}
+      <span>{p.baths} ванн.</span>
+      <span>{p.built} м²</span>
+    </p>
+    <p class="card__price">{formatPrice(p.price)}</p>
+  </div>
+</article>

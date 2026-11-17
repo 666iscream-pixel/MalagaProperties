@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { posts } from '../../data/blog';
+import { url } from '../../data/site';
+---
+
+<Base title="Блог о покупке недвижимости в Испании" active="blog">
+  <main class="wrap">
+    <section class="tile">
+      <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Блог</span></nav>
+      <h1 style="font-size:clamp(28px,3.4vw,44px)"><span class="hl">Блог</span> о покупке недвижимости</h1>
+      <p class="lead" style="margin:10px 0 28px">Документы, налоги, ипотека и районы Коста-дель-Соль — простыми словами.</p>
+      <div class="cards">
+        {
+          posts.map((p) => (
+            <a class="post" href={url(`/blog/${p.slug}/`)}>
+              <img src={url(p.image)} alt="" loading="lazy" />
+              <div class="post__body">
+                <p class="post__meta">
+                  {new Date(p.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })} · {p.minutes} мин
+                </p>
+                <h3>{p.title}</h3>
+                <p>{p.excerpt}</p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+    <FinalCta />
+  </main>
+</Base>

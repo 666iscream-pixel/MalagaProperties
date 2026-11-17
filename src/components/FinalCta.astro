@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import { tel, tg, wa } from '../data/site';
+
+interface Props {
+  title?: string;
+  text?: string;
+}
+const {
+  title = 'Расскажите, что вы ищете',
+  text = 'Опишите бюджет, район и тип жилья — подберём объекты из базы 1000 агентств и пришлём подборку в мессенджер.',
+} = Astro.props;
+const msg = 'Здравствуйте! Хочу купить недвижимость. Бюджет: … Район: …';
+---
+
+<section class="tile tile--accent cta" id="contact-cta">
+  <div>
+    <h2>{title}</h2>
+    <p>{text}</p>
+  </div>
+  <div class="cta__actions">
+    <a class="btn btn--light" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+    <a class="btn btn--light" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
+    <a class="btn btn--light" href={tel}><Icon name="phone" />Позвонить</a>
+  </div>
+</section>

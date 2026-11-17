@@ -1,0 +1,3228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<properties>
+  <property>
+    <reference>MC-1001</reference>
+    <client_ref_num>MC-1001</client_ref_num>
+    <dt_create_date>2026-08-06</dt_create_date>
+    <dt_last_updated>2026-11-09 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="100">Málaga</cityname>
+    <subarea id="700">Centro</subarea>
+    <postcode>29529</postcode>
+    <community>120.0</community>
+    <ibi>2354.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>44.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>59.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1984</dt_construction_year>
+    <selling_price_eur>220000</selling_price_eur>
+    <selling_price currency="eur">220000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1001_1.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1001_2.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1001_3.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1001_4.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1001_5.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1001_6.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1001_7.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1001_8.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1001_9.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1001_10.jpg</image>
+    </images>
+    <latitude>36.719132</latitude>
+    <longitude>-4.421181</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="78">Close to sea / beach</option>
+      <option type="27">Brand new</option>
+      <option type="29">Barbeque</option>
+      <option type="101">Close to shops</option>
+      <option type="6">Air conditioning</option>
+      <option type="79">Close to golf</option>
+      <option type="41">Sea view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Centro, Málaga</short_description>
+      <long_description lang="en">Studio for sale in Centro, Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Centro, Málaga</short_description>
+      <long_description lang="es">Estudio en venta en Centro, Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Centro, Málaga</short_description>
+      <long_description lang="ru">Студия 44 м² в районе Centro, Málaga: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, новый объект, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1002</reference>
+    <client_ref_num>MC-1002</client_ref_num>
+    <dt_create_date>2026-09-12</dt_create_date>
+    <dt_last_updated>2026-11-01 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="100">Málaga</cityname>
+    <subarea id="700">Centro</subarea>
+    <postcode>29354</postcode>
+    <community>220.0</community>
+    <ibi>1773.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>46.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>42.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2013</dt_construction_year>
+    <selling_price_eur>180000</selling_price_eur>
+    <selling_price currency="eur">180000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1002_1.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1002_2.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1002_3.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1002_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1002_5.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1002_6.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1002_7.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1002_8.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1002_9.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1002_10.jpg</image>
+    </images>
+    <latitude>36.71727</latitude>
+    <longitude>-4.409129</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="79">Close to golf</option>
+      <option type="41">Sea view</option>
+      <option type="25">Double glazing</option>
+      <option type="12">Lift</option>
+      <option type="29">Barbeque</option>
+      <option type="104">Close to schools</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Centro, Málaga</short_description>
+      <long_description lang="en">Studio for sale in Centro, Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Centro, Málaga</short_description>
+      <long_description lang="es">Estudio en venta en Centro, Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Centro, Málaga</short_description>
+      <long_description lang="ru">Студия 46 м² в районе Centro, Málaga: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, вид на море, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1003</reference>
+    <client_ref_num>MC-1003</client_ref_num>
+    <dt_create_date>2026-06-24</dt_create_date>
+    <dt_last_updated>2026-11-16 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="100">Málaga</cityname>
+    <subarea id="700">Centro</subarea>
+    <postcode>29512</postcode>
+    <community>150.0</community>
+    <ibi>1903.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>80.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>33.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1978</dt_construction_year>
+    <selling_price_eur>320000</selling_price_eur>
+    <selling_price currency="eur">320000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1003_1.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1003_2.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1003_3.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1003_4.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1003_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1003_6.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1003_7.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1003_8.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1003_9.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1003_10.jpg</image>
+    </images>
+    <latitude>36.727803</latitude>
+    <longitude>-4.411232</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="29">Barbeque</option>
+      <option type="104">Close to schools</option>
+      <option type="43">Mountain view</option>
+      <option type="6">Air conditioning</option>
+      <option type="25">Double glazing</option>
+      <option type="14">Storage room</option>
+      <option type="64">Panoramic view</option>
+      <option type="9">Fully furnished</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Centro, Málaga</short_description>
+      <long_description lang="en">Apartment for sale in Centro, Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Centro, Málaga</short_description>
+      <long_description lang="es">Apartamento en venta en Centro, Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Centro, Málaga</short_description>
+      <long_description lang="ru">Квартира 80 м² в районе Centro, Málaga: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, панорамный вид, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1004</reference>
+    <client_ref_num>MC-1004</client_ref_num>
+    <dt_create_date>2026-09-08</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="101">Torremolinos</cityname>
+    <subarea id="701">La Carihuela</subarea>
+    <postcode>29323</postcode>
+    <community>90.0</community>
+    <ibi>2278.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>122.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>32.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1996</dt_construction_year>
+    <selling_price_eur>430000</selling_price_eur>
+    <selling_price currency="eur">430000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1004_1.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1004_2.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1004_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1004_4.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1004_5.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1004_6.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1004_7.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1004_8.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1004_9.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1004_10.jpg</image>
+    </images>
+    <latitude>36.619012</latitude>
+    <longitude>-4.501228</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="64">Panoramic view</option>
+      <option type="6">Air conditioning</option>
+      <option type="41">Sea view</option>
+      <option type="14">Storage room</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in La Carihuela, Torremolinos</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in La Carihuela, Torremolinos. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en La Carihuela, Torremolinos</short_description>
+      <long_description lang="es">Planta baja en venta en La Carihuela, Torremolinos. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, La Carihuela, Torremolinos</short_description>
+      <long_description lang="ru">Квартира на первом этаже 122 м² в районе La Carihuela, Torremolinos: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1005</reference>
+    <client_ref_num>MC-1005</client_ref_num>
+    <dt_create_date>2026-10-05</dt_create_date>
+    <dt_last_updated>2026-11-16 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="101">Torremolinos</cityname>
+    <subarea id="701">La Carihuela</subarea>
+    <postcode>29108</postcode>
+    <community>150.0</community>
+    <ibi>1681.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>49.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>35.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2017</dt_construction_year>
+    <selling_price_eur>180000</selling_price_eur>
+    <selling_price currency="eur">180000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1005_1.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1005_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1005_3.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1005_4.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1005_5.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1005_6.jpg</image>
+    </images>
+    <latitude>36.623294</latitude>
+    <longitude>-4.484907</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="104">Close to schools</option>
+      <option type="6">Air conditioning</option>
+      <option type="29">Barbeque</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in La Carihuela, Torremolinos</short_description>
+      <long_description lang="en">Studio for sale in La Carihuela, Torremolinos. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en La Carihuela, Torremolinos</short_description>
+      <long_description lang="es">Estudio en venta en La Carihuela, Torremolinos. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, La Carihuela, Torremolinos</short_description>
+      <long_description lang="ru">Студия 49 м² в районе La Carihuela, Torremolinos: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1006</reference>
+    <client_ref_num>MC-1006</client_ref_num>
+    <dt_create_date>2026-06-24</dt_create_date>
+    <dt_last_updated>2026-11-02 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="101">Torremolinos</cityname>
+    <subarea id="701">La Carihuela</subarea>
+    <postcode>29455</postcode>
+    <community>220.0</community>
+    <ibi>2006.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>70.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>8.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2021</dt_construction_year>
+    <selling_price_eur>250000</selling_price_eur>
+    <selling_price currency="eur">250000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1006_1.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1006_2.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1006_3.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1006_4.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1006_5.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1006_6.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1006_7.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1006_8.jpg</image>
+    </images>
+    <latitude>36.630769</latitude>
+    <longitude>-4.490045</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="64">Panoramic view</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="14">Storage room</option>
+      <option type="43">Mountain view</option>
+      <option type="27">Brand new</option>
+      <option type="101">Close to shops</option>
+      <option type="12">Lift</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in La Carihuela, Torremolinos</short_description>
+      <long_description lang="en">Apartment for sale in La Carihuela, Torremolinos. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en La Carihuela, Torremolinos</short_description>
+      <long_description lang="es">Apartamento en venta en La Carihuela, Torremolinos. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, La Carihuela, Torremolinos</short_description>
+      <long_description lang="ru">Квартира 70 м² в районе La Carihuela, Torremolinos: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, рядом с пляжем, вид на горы. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1007</reference>
+    <client_ref_num>MC-1007</client_ref_num>
+    <dt_create_date>2026-10-05</dt_create_date>
+    <dt_last_updated>2026-11-10 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="102">Benalmádena</cityname>
+    <subarea id="702">Benalmádena Costa</subarea>
+    <postcode>29635</postcode>
+    <community>220.0</community>
+    <ibi>931.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>146.0</mts_build>
+    <mts_plot>1445.0</mts_plot>
+    <mts_terrace>26.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2001</dt_construction_year>
+    <selling_price_eur>440000</selling_price_eur>
+    <selling_price currency="eur">440000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1007_1.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1007_2.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1007_3.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1007_4.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1007_5.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1007_6.jpg</image>
+    </images>
+    <latitude>36.605573</latitude>
+    <longitude>-4.518989</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="12">Lift</option>
+      <option type="29">Barbeque</option>
+      <option type="6">Air conditioning</option>
+      <option type="14">Storage room</option>
+      <option type="63">Pool view</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="en">Town House for sale in Benalmádena Costa, Benalmádena. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="es">Adosado en venta en Benalmádena Costa, Benalmádena. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="ru">Таунхаус 146 м² в районе Benalmádena Costa, Benalmádena: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1008</reference>
+    <client_ref_num>MC-1008</client_ref_num>
+    <dt_create_date>2026-06-21</dt_create_date>
+    <dt_last_updated>2026-11-04 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="102">Benalmádena</cityname>
+    <subarea id="702">Benalmádena Costa</subarea>
+    <postcode>29627</postcode>
+    <community>150.0</community>
+    <ibi>1298.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>194.0</mts_build>
+    <mts_plot>444.0</mts_plot>
+    <mts_terrace>45.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1995</dt_construction_year>
+    <selling_price_eur>580000</selling_price_eur>
+    <selling_price currency="eur">580000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1008_1.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1008_2.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1008_3.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1008_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1008_5.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1008_6.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1008_7.jpg</image>
+    </images>
+    <latitude>36.609022</latitude>
+    <longitude>-4.51638</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="25">Double glazing</option>
+      <option type="43">Mountain view</option>
+      <option type="14">Storage room</option>
+      <option type="29">Barbeque</option>
+      <option type="27">Brand new</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="en">Town House for sale in Benalmádena Costa, Benalmádena. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="es">Adosado en venta en Benalmádena Costa, Benalmádena. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="ru">Таунхаус 194 м² в районе Benalmádena Costa, Benalmádena: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1009</reference>
+    <client_ref_num>MC-1009</client_ref_num>
+    <dt_create_date>2026-08-27</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="102">Benalmádena</cityname>
+    <subarea id="702">Benalmádena Costa</subarea>
+    <postcode>29762</postcode>
+    <community>90.0</community>
+    <ibi>1593.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>87.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>12.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2002</dt_construction_year>
+    <selling_price_eur>290000</selling_price_eur>
+    <selling_price currency="eur">290000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1009_1.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1009_2.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1009_3.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1009_4.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1009_5.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1009_6.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1009_7.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1009_8.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1009_9.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1009_10.jpg</image>
+    </images>
+    <latitude>36.607393</latitude>
+    <longitude>-4.509686</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="101">Close to shops</option>
+      <option type="64">Panoramic view</option>
+      <option type="29">Barbeque</option>
+      <option type="27">Brand new</option>
+      <option type="14">Storage room</option>
+      <option type="43">Mountain view</option>
+      <option type="104">Close to schools</option>
+      <option type="12">Lift</option>
+      <option type="79">Close to golf</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in Benalmádena Costa, Benalmádena. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="es">Planta baja en venta en Benalmádena Costa, Benalmádena. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, Benalmádena Costa, Benalmádena</short_description>
+      <long_description lang="ru">Квартира на первом этаже 87 м² в районе Benalmádena Costa, Benalmádena: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, новый объект, вид на горы. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1010</reference>
+    <client_ref_num>MC-1010</client_ref_num>
+    <dt_create_date>2026-11-03</dt_create_date>
+    <dt_last_updated>2026-11-05 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="103">Fuengirola</cityname>
+    <subarea id="703">Los Boliches</subarea>
+    <postcode>29511</postcode>
+    <community>150.0</community>
+    <ibi>2290.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>151.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>38.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>2006</dt_construction_year>
+    <selling_price_eur>710000</selling_price_eur>
+    <selling_price currency="eur">710000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1010_1.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1010_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1010_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1010_4.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1010_5.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1010_6.jpg</image>
+    </images>
+    <latitude>36.530187</latitude>
+    <longitude>-4.609913</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="104">Close to schools</option>
+      <option type="63">Pool view</option>
+      <option type="64">Panoramic view</option>
+      <option type="29">Barbeque</option>
+      <option type="12">Lift</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in Los Boliches, Fuengirola</short_description>
+      <long_description lang="en">Penthouse for sale in Los Boliches, Fuengirola. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en Los Boliches, Fuengirola</short_description>
+      <long_description lang="es">Ático en venta en Los Boliches, Fuengirola. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, Los Boliches, Fuengirola</short_description>
+      <long_description lang="ru">Пентхаус 151 м² в районе Los Boliches, Fuengirola: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, рядом с пляжем, панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1011</reference>
+    <client_ref_num>MC-1011</client_ref_num>
+    <dt_create_date>2026-08-28</dt_create_date>
+    <dt_last_updated>2026-11-09 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="103">Fuengirola</cityname>
+    <subarea id="703">Los Boliches</subarea>
+    <postcode>29676</postcode>
+    <community>60.0</community>
+    <ibi>427.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>111.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>76.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1993</dt_construction_year>
+    <selling_price_eur>350000</selling_price_eur>
+    <selling_price currency="eur">350000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1011_1.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1011_2.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1011_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1011_4.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1011_5.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1011_6.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1011_7.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1011_8.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1011_9.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1011_10.jpg</image>
+    </images>
+    <latitude>36.538515</latitude>
+    <longitude>-4.615614</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="91">Excellent condition</option>
+      <option type="64">Panoramic view</option>
+      <option type="41">Sea view</option>
+      <option type="9">Fully furnished</option>
+      <option type="43">Mountain view</option>
+      <option type="79">Close to golf</option>
+      <option type="6">Air conditioning</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Los Boliches, Fuengirola</short_description>
+      <long_description lang="en">Apartment for sale in Los Boliches, Fuengirola. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Los Boliches, Fuengirola</short_description>
+      <long_description lang="es">Apartamento en venta en Los Boliches, Fuengirola. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Los Boliches, Fuengirola</short_description>
+      <long_description lang="ru">Квартира 111 м² в районе Los Boliches, Fuengirola: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, вид на море, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1012</reference>
+    <client_ref_num>MC-1012</client_ref_num>
+    <dt_create_date>2026-06-02</dt_create_date>
+    <dt_last_updated>2026-11-13 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="103">Fuengirola</cityname>
+    <subarea id="703">Los Boliches</subarea>
+    <postcode>29764</postcode>
+    <community>90.0</community>
+    <ibi>2112.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>208.0</mts_build>
+    <mts_plot>849.0</mts_plot>
+    <mts_terrace>10.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1989</dt_construction_year>
+    <selling_price_eur>660000</selling_price_eur>
+    <selling_price currency="eur">660000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1012_1.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1012_2.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1012_3.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1012_4.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1012_5.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1012_6.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1012_7.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1012_8.jpg</image>
+    </images>
+    <latitude>36.528199</latitude>
+    <longitude>-4.637044</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="12">Lift</option>
+      <option type="43">Mountain view</option>
+      <option type="79">Close to golf</option>
+      <option type="6">Air conditioning</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Los Boliches, Fuengirola</short_description>
+      <long_description lang="en">Town House for sale in Los Boliches, Fuengirola. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Los Boliches, Fuengirola</short_description>
+      <long_description lang="es">Adosado en venta en Los Boliches, Fuengirola. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Los Boliches, Fuengirola</short_description>
+      <long_description lang="ru">Таунхаус 208 м² в районе Los Boliches, Fuengirola: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1013</reference>
+    <client_ref_num>MC-1013</client_ref_num>
+    <dt_create_date>2026-11-15</dt_create_date>
+    <dt_last_updated>2026-11-10 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="104">Rincón de la Victoria</cityname>
+    <subarea id="704">La Cala del Moral</subarea>
+    <postcode>29782</postcode>
+    <community>90.0</community>
+    <ibi>590.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>192.0</mts_build>
+    <mts_plot>959.0</mts_plot>
+    <mts_terrace>12.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2001</dt_construction_year>
+    <selling_price_eur>470000</selling_price_eur>
+    <selling_price currency="eur">470000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1013_1.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1013_2.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1013_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1013_4.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1013_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1013_6.jpg</image>
+    </images>
+    <latitude>36.716443</latitude>
+    <longitude>-4.280597</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="9">Fully furnished</option>
+      <option type="64">Panoramic view</option>
+      <option type="12">Lift</option>
+      <option type="14">Storage room</option>
+      <option type="101">Close to shops</option>
+      <option type="29">Barbeque</option>
+      <option type="63">Pool view</option>
+      <option type="25">Double glazing</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="en">Town House for sale in La Cala del Moral, Rincón de la Victoria. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="es">Adosado en venta en La Cala del Moral, Rincón de la Victoria. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="ru">Таунхаус 192 м² в районе La Cala del Moral, Rincón de la Victoria: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью, панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1014</reference>
+    <client_ref_num>MC-1014</client_ref_num>
+    <dt_create_date>2026-07-20</dt_create_date>
+    <dt_last_updated>2026-11-04 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="104">Rincón de la Victoria</cityname>
+    <subarea id="704">La Cala del Moral</subarea>
+    <postcode>29550</postcode>
+    <community>150.0</community>
+    <ibi>1796.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>130.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>14.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1991</dt_construction_year>
+    <selling_price_eur>500000</selling_price_eur>
+    <selling_price currency="eur">500000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1014_1.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1014_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1014_3.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1014_4.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1014_5.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1014_6.jpg</image>
+    </images>
+    <latitude>36.713972</latitude>
+    <longitude>-4.291525</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="14">Storage room</option>
+      <option type="27">Brand new</option>
+      <option type="6">Air conditioning</option>
+      <option type="79">Close to golf</option>
+      <option type="9">Fully furnished</option>
+      <option type="91">Excellent condition</option>
+      <option type="63">Pool view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="en">Penthouse for sale in La Cala del Moral, Rincón de la Victoria. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="es">Ático en venta en La Cala del Moral, Rincón de la Victoria. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="ru">Пентхаус 130 м² в районе La Cala del Moral, Rincón de la Victoria: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, новый объект, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1015</reference>
+    <client_ref_num>MC-1015</client_ref_num>
+    <dt_create_date>2026-08-19</dt_create_date>
+    <dt_last_updated>2026-11-15 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="104">Rincón de la Victoria</cityname>
+    <subarea id="704">La Cala del Moral</subarea>
+    <postcode>29240</postcode>
+    <community>150.0</community>
+    <ibi>2378.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>100.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>64.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1999</dt_construction_year>
+    <selling_price_eur>320000</selling_price_eur>
+    <selling_price currency="eur">320000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1015_1.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1015_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1015_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1015_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1015_5.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1015_6.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1015_7.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1015_8.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1015_9.jpg</image>
+    </images>
+    <latitude>36.7083</latitude>
+    <longitude>-4.286269</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="91">Excellent condition</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="14">Storage room</option>
+      <option type="25">Double glazing</option>
+      <option type="104">Close to schools</option>
+      <option type="29">Barbeque</option>
+      <option type="43">Mountain view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in La Cala del Moral, Rincón de la Victoria. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="es">Planta baja en venta en La Cala del Moral, Rincón de la Victoria. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, La Cala del Moral, Rincón de la Victoria</short_description>
+      <long_description lang="ru">Квартира на первом этаже 100 м² в районе La Cala del Moral, Rincón de la Victoria: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, вид на горы. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1016</reference>
+    <client_ref_num>MC-1016</client_ref_num>
+    <dt_create_date>2026-08-17</dt_create_date>
+    <dt_last_updated>2026-11-09 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="105">Marbella</cityname>
+    <subarea id="705">Golden Mile</subarea>
+    <postcode>29563</postcode>
+    <community>120.0</community>
+    <ibi>962.0</ibi>
+    <tr_orientation>North/East</tr_orientation>
+    <mts_build>121.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>35.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1982</dt_construction_year>
+    <selling_price_eur>1260000</selling_price_eur>
+    <selling_price currency="eur">1260000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1016_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1016_2.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1016_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1016_4.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1016_5.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1016_6.jpg</image>
+    </images>
+    <latitude>36.503136</latitude>
+    <longitude>-4.892251</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="104">Close to schools</option>
+      <option type="25">Double glazing</option>
+      <option type="14">Storage room</option>
+      <option type="91">Excellent condition</option>
+      <option type="27">Brand new</option>
+      <option type="12">Lift</option>
+      <option type="101">Close to shops</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in Golden Mile, Marbella</short_description>
+      <long_description lang="en">Penthouse for sale in Golden Mile, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en Golden Mile, Marbella</short_description>
+      <long_description lang="es">Ático en venta en Golden Mile, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, Golden Mile, Marbella</short_description>
+      <long_description lang="ru">Пентхаус 121 м² в районе Golden Mile, Marbella: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1017</reference>
+    <client_ref_num>MC-1017</client_ref_num>
+    <dt_create_date>2026-06-01</dt_create_date>
+    <dt_last_updated>2026-11-03 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="105">Marbella</cityname>
+    <subarea id="705">Golden Mile</subarea>
+    <postcode>29491</postcode>
+    <community>300.0</community>
+    <ibi>439.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>497.0</mts_build>
+    <mts_plot>886.0</mts_plot>
+    <mts_terrace>31.0</mts_terrace>
+    <nr_bedrooms>6</nr_bedrooms>
+    <nr_bathrooms>5</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1995</dt_construction_year>
+    <selling_price_eur>5590000</selling_price_eur>
+    <selling_price currency="eur">5590000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1017_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1017_2.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1017_3.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1017_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1017_5.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1017_6.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1017_7.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1017_8.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1017_9.jpg</image>
+    </images>
+    <latitude>36.511704</latitude>
+    <longitude>-4.884677</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="12">Lift</option>
+      <option type="6">Air conditioning</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="27">Brand new</option>
+      <option type="41">Sea view</option>
+      <option type="14">Storage room</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in Golden Mile, Marbella</short_description>
+      <long_description lang="en">Villa for sale in Golden Mile, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en Golden Mile, Marbella</short_description>
+      <long_description lang="es">Villa en venta en Golden Mile, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, Golden Mile, Marbella</short_description>
+      <long_description lang="ru">Вилла 497 м² в районе Golden Mile, Marbella: 6 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, новый объект, вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1018</reference>
+    <client_ref_num>MC-1018</client_ref_num>
+    <dt_create_date>2026-08-26</dt_create_date>
+    <dt_last_updated>2026-11-04 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="105">Marbella</cityname>
+    <subarea id="705">Golden Mile</subarea>
+    <postcode>29189</postcode>
+    <community>120.0</community>
+    <ibi>942.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>94.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>68.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1988</dt_construction_year>
+    <selling_price_eur>880000</selling_price_eur>
+    <selling_price currency="eur">880000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1018_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1018_2.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1018_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1018_4.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1018_5.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1018_6.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1018_7.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1018_8.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1018_9.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1018_10.jpg</image>
+    </images>
+    <latitude>36.512059</latitude>
+    <longitude>-4.88332</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="9">Fully furnished</option>
+      <option type="6">Air conditioning</option>
+      <option type="63">Pool view</option>
+      <option type="79">Close to golf</option>
+      <option type="104">Close to schools</option>
+      <option type="25">Double glazing</option>
+      <option type="29">Barbeque</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in Golden Mile, Marbella</short_description>
+      <long_description lang="en">Penthouse for sale in Golden Mile, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en Golden Mile, Marbella</short_description>
+      <long_description lang="es">Ático en venta en Golden Mile, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, Golden Mile, Marbella</short_description>
+      <long_description lang="ru">Пентхаус 94 м² в районе Golden Mile, Marbella: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью, рядом с гольф-полем, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1019</reference>
+    <client_ref_num>MC-1019</client_ref_num>
+    <dt_create_date>2026-09-26</dt_create_date>
+    <dt_last_updated>2026-11-01 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="105">Marbella</cityname>
+    <subarea id="705">Golden Mile</subarea>
+    <postcode>29444</postcode>
+    <community>60.0</community>
+    <ibi>1166.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>43.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>15.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2015</dt_construction_year>
+    <selling_price_eur>460000</selling_price_eur>
+    <selling_price currency="eur">460000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1019_1.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1019_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1019_3.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1019_4.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1019_5.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1019_6.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1019_7.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1019_8.jpg</image>
+    </images>
+    <latitude>36.504037</latitude>
+    <longitude>-4.882599</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="43">Mountain view</option>
+      <option type="101">Close to shops</option>
+      <option type="27">Brand new</option>
+      <option type="91">Excellent condition</option>
+      <option type="79">Close to golf</option>
+      <option type="9">Fully furnished</option>
+      <option type="64">Panoramic view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Golden Mile, Marbella</short_description>
+      <long_description lang="en">Studio for sale in Golden Mile, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Golden Mile, Marbella</short_description>
+      <long_description lang="es">Estudio en venta en Golden Mile, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Golden Mile, Marbella</short_description>
+      <long_description lang="ru">Студия 43 м² в районе Golden Mile, Marbella: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, новый объект, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1020</reference>
+    <client_ref_num>MC-1020</client_ref_num>
+    <dt_create_date>2026-08-19</dt_create_date>
+    <dt_last_updated>2026-11-02 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="106">Marbella</cityname>
+    <subarea id="706">Puerto Banús</subarea>
+    <postcode>29112</postcode>
+    <community>300.0</community>
+    <ibi>1213.0</ibi>
+    <tr_orientation>North/East</tr_orientation>
+    <mts_build>339.0</mts_build>
+    <mts_plot>571.0</mts_plot>
+    <mts_terrace>65.0</mts_terrace>
+    <nr_bedrooms>5</nr_bedrooms>
+    <nr_bathrooms>5</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2024</dt_construction_year>
+    <selling_price_eur>4170000</selling_price_eur>
+    <selling_price currency="eur">4170000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1020_1.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1020_2.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1020_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1020_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1020_5.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1020_6.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1020_7.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1020_8.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1020_9.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1020_10.jpg</image>
+    </images>
+    <latitude>36.475906</latitude>
+    <longitude>-4.955341</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="27">Brand new</option>
+      <option type="14">Storage room</option>
+      <option type="25">Double glazing</option>
+      <option type="29">Barbeque</option>
+      <option type="101">Close to shops</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in Puerto Banús, Marbella</short_description>
+      <long_description lang="en">Villa for sale in Puerto Banús, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en Puerto Banús, Marbella</short_description>
+      <long_description lang="es">Villa en venta en Puerto Banús, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, Puerto Banús, Marbella</short_description>
+      <long_description lang="ru">Вилла 339 м² в районе Puerto Banús, Marbella: 5 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1021</reference>
+    <client_ref_num>MC-1021</client_ref_num>
+    <dt_create_date>2026-10-23</dt_create_date>
+    <dt_last_updated>2026-11-06 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="106">Marbella</cityname>
+    <subarea id="706">Puerto Banús</subarea>
+    <postcode>29214</postcode>
+    <community>90.0</community>
+    <ibi>677.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>109.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>33.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1993</dt_construction_year>
+    <selling_price_eur>1230000</selling_price_eur>
+    <selling_price currency="eur">1230000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1021_1.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1021_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1021_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1021_4.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1021_5.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1021_6.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1021_7.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1021_8.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1021_9.jpg</image>
+    </images>
+    <latitude>36.491267</latitude>
+    <longitude>-4.958064</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="6">Air conditioning</option>
+      <option type="101">Close to shops</option>
+      <option type="104">Close to schools</option>
+      <option type="64">Panoramic view</option>
+      <option type="9">Fully furnished</option>
+      <option type="14">Storage room</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in Puerto Banús, Marbella</short_description>
+      <long_description lang="en">Penthouse for sale in Puerto Banús, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en Puerto Banús, Marbella</short_description>
+      <long_description lang="es">Ático en venta en Puerto Banús, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, Puerto Banús, Marbella</short_description>
+      <long_description lang="ru">Пентхаус 109 м² в районе Puerto Banús, Marbella: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, панорамный вид, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1022</reference>
+    <client_ref_num>MC-1022</client_ref_num>
+    <dt_create_date>2026-10-20</dt_create_date>
+    <dt_last_updated>2026-11-07 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="106">Marbella</cityname>
+    <subarea id="706">Puerto Banús</subarea>
+    <postcode>29374</postcode>
+    <community>300.0</community>
+    <ibi>1180.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>84.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>41.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1994</dt_construction_year>
+    <selling_price_eur>710000</selling_price_eur>
+    <selling_price currency="eur">710000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1022_1.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1022_2.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1022_3.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1022_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1022_5.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1022_6.jpg</image>
+    </images>
+    <latitude>36.488909</latitude>
+    <longitude>-4.939742</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="101">Close to shops</option>
+      <option type="12">Lift</option>
+      <option type="6">Air conditioning</option>
+      <option type="91">Excellent condition</option>
+      <option type="64">Panoramic view</option>
+      <option type="29">Barbeque</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in Puerto Banús, Marbella</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in Puerto Banús, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en Puerto Banús, Marbella</short_description>
+      <long_description lang="es">Planta baja en venta en Puerto Banús, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, Puerto Banús, Marbella</short_description>
+      <long_description lang="ru">Квартира на первом этаже 84 м² в районе Puerto Banús, Marbella: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1023</reference>
+    <client_ref_num>MC-1023</client_ref_num>
+    <dt_create_date>2026-09-21</dt_create_date>
+    <dt_last_updated>2026-11-11 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="106">Marbella</cityname>
+    <subarea id="706">Puerto Banús</subarea>
+    <postcode>29640</postcode>
+    <community>120.0</community>
+    <ibi>1506.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>151.0</mts_build>
+    <mts_plot>1060.0</mts_plot>
+    <mts_terrace>59.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1988</dt_construction_year>
+    <selling_price_eur>1180000</selling_price_eur>
+    <selling_price currency="eur">1180000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1023_1.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1023_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1023_3.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1023_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1023_5.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1023_6.jpg</image>
+    </images>
+    <latitude>36.48396</latitude>
+    <longitude>-4.963108</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="14">Storage room</option>
+      <option type="41">Sea view</option>
+      <option type="64">Panoramic view</option>
+      <option type="63">Pool view</option>
+      <option type="25">Double glazing</option>
+      <option type="27">Brand new</option>
+      <option type="91">Excellent condition</option>
+      <option type="43">Mountain view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Puerto Banús, Marbella</short_description>
+      <long_description lang="en">Town House for sale in Puerto Banús, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Puerto Banús, Marbella</short_description>
+      <long_description lang="es">Adosado en venta en Puerto Banús, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Puerto Banús, Marbella</short_description>
+      <long_description lang="ru">Таунхаус 151 м² в районе Puerto Banús, Marbella: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, панорамный вид, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1024</reference>
+    <client_ref_num>MC-1024</client_ref_num>
+    <dt_create_date>2026-11-02</dt_create_date>
+    <dt_last_updated>2026-11-08 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="107">Estepona</cityname>
+    <subarea id="707">New Golden Mile</subarea>
+    <postcode>29122</postcode>
+    <community>90.0</community>
+    <ibi>1711.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>360.0</mts_build>
+    <mts_plot>1484.0</mts_plot>
+    <mts_terrace>19.0</mts_terrace>
+    <nr_bedrooms>6</nr_bedrooms>
+    <nr_bathrooms>5</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1997</dt_construction_year>
+    <selling_price_eur>2410000</selling_price_eur>
+    <selling_price currency="eur">2410000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1024_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1024_2.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1024_3.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1024_4.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1024_5.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1024_6.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1024_7.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1024_8.jpg</image>
+    </images>
+    <latitude>36.414932</latitude>
+    <longitude>-5.13681</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="43">Mountain view</option>
+      <option type="12">Lift</option>
+      <option type="41">Sea view</option>
+      <option type="9">Fully furnished</option>
+      <option type="14">Storage room</option>
+      <option type="79">Close to golf</option>
+      <option type="6">Air conditioning</option>
+      <option type="101">Close to shops</option>
+      <option type="63">Pool view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in New Golden Mile, Estepona</short_description>
+      <long_description lang="en">Villa for sale in New Golden Mile, Estepona. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en New Golden Mile, Estepona</short_description>
+      <long_description lang="es">Villa en venta en New Golden Mile, Estepona. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, New Golden Mile, Estepona</short_description>
+      <long_description lang="ru">Вилла 360 м² в районе New Golden Mile, Estepona: 6 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, вид на море, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1025</reference>
+    <client_ref_num>MC-1025</client_ref_num>
+    <dt_create_date>2026-06-01</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="107">Estepona</cityname>
+    <subarea id="707">New Golden Mile</subarea>
+    <postcode>29796</postcode>
+    <community>120.0</community>
+    <ibi>1222.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>381.0</mts_build>
+    <mts_plot>461.0</mts_plot>
+    <mts_terrace>29.0</mts_terrace>
+    <nr_bedrooms>5</nr_bedrooms>
+    <nr_bathrooms>5</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1990</dt_construction_year>
+    <selling_price_eur>2240000</selling_price_eur>
+    <selling_price currency="eur">2240000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1025_1.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1025_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1025_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1025_4.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1025_5.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1025_6.jpg</image>
+    </images>
+    <latitude>36.428607</latitude>
+    <longitude>-5.133942</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="78">Close to sea / beach</option>
+      <option type="9">Fully furnished</option>
+      <option type="43">Mountain view</option>
+      <option type="79">Close to golf</option>
+      <option type="27">Brand new</option>
+      <option type="64">Panoramic view</option>
+      <option type="29">Barbeque</option>
+      <option type="6">Air conditioning</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in New Golden Mile, Estepona</short_description>
+      <long_description lang="en">Villa for sale in New Golden Mile, Estepona. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en New Golden Mile, Estepona</short_description>
+      <long_description lang="es">Villa en venta en New Golden Mile, Estepona. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, New Golden Mile, Estepona</short_description>
+      <long_description lang="ru">Вилла 381 м² в районе New Golden Mile, Estepona: 5 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, с мебелью, вид на горы. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1026</reference>
+    <client_ref_num>MC-1026</client_ref_num>
+    <dt_create_date>2026-07-28</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="107">Estepona</cityname>
+    <subarea id="707">New Golden Mile</subarea>
+    <postcode>29444</postcode>
+    <community>90.0</community>
+    <ibi>1632.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>71.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>43.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>2003</dt_construction_year>
+    <selling_price_eur>370000</selling_price_eur>
+    <selling_price currency="eur">370000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1026_1.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1026_2.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1026_3.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1026_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1026_5.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1026_6.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1026_7.jpg</image>
+    </images>
+    <latitude>36.429894</latitude>
+    <longitude>-5.137832</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="29">Barbeque</option>
+      <option type="63">Pool view</option>
+      <option type="91">Excellent condition</option>
+      <option type="27">Brand new</option>
+      <option type="9">Fully furnished</option>
+      <option type="14">Storage room</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="25">Double glazing</option>
+      <option type="43">Mountain view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in New Golden Mile, Estepona</short_description>
+      <long_description lang="en">Apartment for sale in New Golden Mile, Estepona. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en New Golden Mile, Estepona</short_description>
+      <long_description lang="es">Apartamento en venta en New Golden Mile, Estepona. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, New Golden Mile, Estepona</short_description>
+      <long_description lang="ru">Квартира 71 м² в районе New Golden Mile, Estepona: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект, с мебелью, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1027</reference>
+    <client_ref_num>MC-1027</client_ref_num>
+    <dt_create_date>2026-06-28</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="107">Estepona</cityname>
+    <subarea id="707">New Golden Mile</subarea>
+    <postcode>29262</postcode>
+    <community>120.0</community>
+    <ibi>1740.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>110.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>47.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1991</dt_construction_year>
+    <selling_price_eur>850000</selling_price_eur>
+    <selling_price currency="eur">850000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1027_1.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1027_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1027_3.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1027_4.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1027_5.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1027_6.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1027_7.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1027_8.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1027_9.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1027_10.jpg</image>
+    </images>
+    <latitude>36.414487</latitude>
+    <longitude>-5.143884</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="12">Lift</option>
+      <option type="79">Close to golf</option>
+      <option type="27">Brand new</option>
+      <option type="104">Close to schools</option>
+      <option type="101">Close to shops</option>
+      <option type="29">Barbeque</option>
+      <option type="63">Pool view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in New Golden Mile, Estepona</short_description>
+      <long_description lang="en">Penthouse for sale in New Golden Mile, Estepona. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en New Golden Mile, Estepona</short_description>
+      <long_description lang="es">Ático en venta en New Golden Mile, Estepona. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, New Golden Mile, Estepona</short_description>
+      <long_description lang="ru">Пентхаус 110 м² в районе New Golden Mile, Estepona: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1028</reference>
+    <client_ref_num>MC-1028</client_ref_num>
+    <dt_create_date>2026-06-10</dt_create_date>
+    <dt_last_updated>2026-11-13 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="108">Marbella</cityname>
+    <subarea id="708">San Pedro de Alcántara</subarea>
+    <postcode>29215</postcode>
+    <community>220.0</community>
+    <ibi>2185.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>191.0</mts_build>
+    <mts_plot>489.0</mts_plot>
+    <mts_terrace>75.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1998</dt_construction_year>
+    <selling_price_eur>940000</selling_price_eur>
+    <selling_price currency="eur">940000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1028_1.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1028_2.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1028_3.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1028_4.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1028_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1028_6.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1028_7.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1028_8.jpg</image>
+    </images>
+    <latitude>36.483125</latitude>
+    <longitude>-4.983908</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="79">Close to golf</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="91">Excellent condition</option>
+      <option type="6">Air conditioning</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="en">Town House for sale in San Pedro de Alcántara, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="es">Adosado en venta en San Pedro de Alcántara, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="ru">Таунхаус 191 м² в районе San Pedro de Alcántara, Marbella: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1029</reference>
+    <client_ref_num>MC-1029</client_ref_num>
+    <dt_create_date>2026-06-03</dt_create_date>
+    <dt_last_updated>2026-11-11 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="108">Marbella</cityname>
+    <subarea id="708">San Pedro de Alcántara</subarea>
+    <postcode>29532</postcode>
+    <community>220.0</community>
+    <ibi>1123.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>146.0</mts_build>
+    <mts_plot>726.0</mts_plot>
+    <mts_terrace>56.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2004</dt_construction_year>
+    <selling_price_eur>690000</selling_price_eur>
+    <selling_price currency="eur">690000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1029_1.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1029_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1029_3.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1029_4.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1029_5.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1029_6.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1029_7.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1029_8.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1029_9.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1029_10.jpg</image>
+    </images>
+    <latitude>36.481556</latitude>
+    <longitude>-5.006623</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="104">Close to schools</option>
+      <option type="64">Panoramic view</option>
+      <option type="27">Brand new</option>
+      <option type="29">Barbeque</option>
+      <option type="25">Double glazing</option>
+      <option type="6">Air conditioning</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="en">Town House for sale in San Pedro de Alcántara, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="es">Adosado en venta en San Pedro de Alcántara, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="ru">Таунхаус 146 м² в районе San Pedro de Alcántara, Marbella: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1030</reference>
+    <client_ref_num>MC-1030</client_ref_num>
+    <dt_create_date>2026-09-09</dt_create_date>
+    <dt_last_updated>2026-11-07 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="108">Marbella</cityname>
+    <subarea id="708">San Pedro de Alcántara</subarea>
+    <postcode>29310</postcode>
+    <community>220.0</community>
+    <ibi>1198.0</ibi>
+    <tr_orientation>North/East</tr_orientation>
+    <mts_build>108.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>73.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1985</dt_construction_year>
+    <selling_price_eur>640000</selling_price_eur>
+    <selling_price currency="eur">640000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1030_1.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1030_2.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1030_3.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1030_4.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1030_5.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1030_6.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1030_7.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1030_8.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1030_9.jpg</image>
+    </images>
+    <latitude>36.489366</latitude>
+    <longitude>-4.99973</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="27">Brand new</option>
+      <option type="64">Panoramic view</option>
+      <option type="104">Close to schools</option>
+      <option type="14">Storage room</option>
+      <option type="41">Sea view</option>
+      <option type="63">Pool view</option>
+      <option type="9">Fully furnished</option>
+      <option type="101">Close to shops</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="en">Apartment for sale in San Pedro de Alcántara, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="es">Apartamento en venta en San Pedro de Alcántara, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="ru">Квартира 108 м² в районе San Pedro de Alcántara, Marbella: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект, панорамный вид, вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1031</reference>
+    <client_ref_num>MC-1031</client_ref_num>
+    <dt_create_date>2026-09-28</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="108">Marbella</cityname>
+    <subarea id="708">San Pedro de Alcántara</subarea>
+    <postcode>29484</postcode>
+    <community>120.0</community>
+    <ibi>387.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>88.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>24.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1980</dt_construction_year>
+    <selling_price_eur>510000</selling_price_eur>
+    <selling_price currency="eur">510000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1031_1.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1031_2.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1031_3.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1031_4.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1031_5.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1031_6.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1031_7.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1031_8.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1031_9.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1031_10.jpg</image>
+    </images>
+    <latitude>36.495345</latitude>
+    <longitude>-4.98926</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="27">Brand new</option>
+      <option type="43">Mountain view</option>
+      <option type="41">Sea view</option>
+      <option type="9">Fully furnished</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in San Pedro de Alcántara, Marbella. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="es">Planta baja en venta en San Pedro de Alcántara, Marbella. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, San Pedro de Alcántara, Marbella</short_description>
+      <long_description lang="ru">Квартира на первом этаже 88 м² в районе San Pedro de Alcántara, Marbella: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект, вид на горы, вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1032</reference>
+    <client_ref_num>MC-1032</client_ref_num>
+    <dt_create_date>2026-08-19</dt_create_date>
+    <dt_last_updated>2026-11-16 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="109">Benahavís</cityname>
+    <subarea id="709">La Quinta</subarea>
+    <postcode>29151</postcode>
+    <community>60.0</community>
+    <ibi>673.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>161.0</mts_build>
+    <mts_plot>1142.0</mts_plot>
+    <mts_terrace>67.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1994</dt_construction_year>
+    <selling_price_eur>1150000</selling_price_eur>
+    <selling_price currency="eur">1150000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1032_1.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1032_2.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1032_3.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1032_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1032_5.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1032_6.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1032_7.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1032_8.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1032_9.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1032_10.jpg</image>
+    </images>
+    <latitude>36.534351</latitude>
+    <longitude>-5.052943</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="43">Mountain view</option>
+      <option type="29">Barbeque</option>
+      <option type="27">Brand new</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in La Quinta, Benahavís</short_description>
+      <long_description lang="en">Town House for sale in La Quinta, Benahavís. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en La Quinta, Benahavís</short_description>
+      <long_description lang="es">Adosado en venta en La Quinta, Benahavís. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, La Quinta, Benahavís</short_description>
+      <long_description lang="ru">Таунхаус 161 м² в районе La Quinta, Benahavís: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, новый объект, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1033</reference>
+    <client_ref_num>MC-1033</client_ref_num>
+    <dt_create_date>2026-10-01</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="109">Benahavís</cityname>
+    <subarea id="709">La Quinta</subarea>
+    <postcode>29334</postcode>
+    <community>120.0</community>
+    <ibi>1364.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>269.0</mts_build>
+    <mts_plot>1023.0</mts_plot>
+    <mts_terrace>73.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1995</dt_construction_year>
+    <selling_price_eur>2460000</selling_price_eur>
+    <selling_price currency="eur">2460000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1033_1.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1033_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1033_3.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1033_4.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1033_5.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1033_6.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1033_7.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1033_8.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1033_9.jpg</image>
+    </images>
+    <latitude>36.533214</latitude>
+    <longitude>-5.043073</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="104">Close to schools</option>
+      <option type="27">Brand new</option>
+      <option type="64">Panoramic view</option>
+      <option type="101">Close to shops</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in La Quinta, Benahavís</short_description>
+      <long_description lang="en">Villa for sale in La Quinta, Benahavís. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en La Quinta, Benahavís</short_description>
+      <long_description lang="es">Villa en venta en La Quinta, Benahavís. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, La Quinta, Benahavís</short_description>
+      <long_description lang="ru">Вилла 269 м² в районе La Quinta, Benahavís: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект, панорамный вид, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1034</reference>
+    <client_ref_num>MC-1034</client_ref_num>
+    <dt_create_date>2026-08-18</dt_create_date>
+    <dt_last_updated>2026-11-08 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="109">Benahavís</cityname>
+    <subarea id="709">La Quinta</subarea>
+    <postcode>29726</postcode>
+    <community>120.0</community>
+    <ibi>695.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>65.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>74.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1976</dt_construction_year>
+    <selling_price_eur>600000</selling_price_eur>
+    <selling_price currency="eur">600000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1034_1.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1034_2.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1034_3.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1034_4.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1034_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1034_6.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1034_7.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1034_8.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1034_9.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1034_10.jpg</image>
+    </images>
+    <latitude>36.516468</latitude>
+    <longitude>-5.034895</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="101">Close to shops</option>
+      <option type="104">Close to schools</option>
+      <option type="12">Lift</option>
+      <option type="9">Fully furnished</option>
+      <option type="27">Brand new</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in La Quinta, Benahavís</short_description>
+      <long_description lang="en">Apartment for sale in La Quinta, Benahavís. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en La Quinta, Benahavís</short_description>
+      <long_description lang="es">Apartamento en venta en La Quinta, Benahavís. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, La Quinta, Benahavís</short_description>
+      <long_description lang="ru">Квартира 65 м² в районе La Quinta, Benahavís: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, с мебелью, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1035</reference>
+    <client_ref_num>MC-1035</client_ref_num>
+    <dt_create_date>2026-06-10</dt_create_date>
+    <dt_last_updated>2026-11-08 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>1</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="5">Villa</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="109">Benahavís</cityname>
+    <subarea id="709">La Quinta</subarea>
+    <postcode>29638</postcode>
+    <community>120.0</community>
+    <ibi>1803.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>444.0</mts_build>
+    <mts_plot>1162.0</mts_plot>
+    <mts_terrace>61.0</mts_terrace>
+    <nr_bedrooms>6</nr_bedrooms>
+    <nr_bathrooms>5</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2014</dt_construction_year>
+    <selling_price_eur>4380000</selling_price_eur>
+    <selling_price currency="eur">4380000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1035_1.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1035_2.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1035_3.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1035_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1035_5.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1035_6.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1035_7.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1035_8.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1035_9.jpg</image>
+    </images>
+    <latitude>36.513802</latitude>
+    <longitude>-5.044044</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="25">Double glazing</option>
+      <option type="41">Sea view</option>
+      <option type="29">Barbeque</option>
+      <option type="101">Close to shops</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="14">Storage room</option>
+      <option type="63">Pool view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Villa for sale in La Quinta, Benahavís</short_description>
+      <long_description lang="en">Villa for sale in La Quinta, Benahavís. Sample text for the prototype.</long_description>
+      <short_description lang="es">Villa en venta en La Quinta, Benahavís</short_description>
+      <long_description lang="es">Villa en venta en La Quinta, Benahavís. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Вилла в продаже, La Quinta, Benahavís</short_description>
+      <long_description lang="ru">Вилла 444 м² в районе La Quinta, Benahavís: 6 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+  <property>
+    <reference>MC-1036</reference>
+    <client_ref_num>MC-1036</client_ref_num>
+    <dt_create_date>2026-06-04</dt_create_date>
+    <dt_last_updated>2026-11-06 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="110">Nerja</cityname>
+    <subarea id="710">Burriana</subarea>
+    <postcode>29521</postcode>
+    <community>150.0</community>
+    <ibi>1841.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>81.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>10.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2018</dt_construction_year>
+    <selling_price_eur>340000</selling_price_eur>
+    <selling_price currency="eur">340000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1036_1.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1036_2.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1036_3.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1036_4.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1036_5.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1036_6.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1036_7.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1036_8.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1036_9.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1036_10.jpg</image>
+    </images>
+    <latitude>36.749985</latitude>
+    <longitude>-3.867688</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="63">Pool view</option>
+      <option type="104">Close to schools</option>
+      <option type="91">Excellent condition</option>
+      <option type="6">Air conditioning</option>
+      <option type="25">Double glazing</option>
+      <option type="29">Barbeque</option>
+      <option type="64">Panoramic view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Burriana, Nerja</short_description>
+      <long_description lang="en">Apartment for sale in Burriana, Nerja. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Burriana, Nerja</short_description>
+      <long_description lang="es">Apartamento en venta en Burriana, Nerja. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Burriana, Nerja</short_description>
+      <long_description lang="ru">Квартира 81 м² в районе Burriana, Nerja: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1037</reference>
+    <client_ref_num>MC-1037</client_ref_num>
+    <dt_create_date>2026-07-04</dt_create_date>
+    <dt_last_updated>2026-11-09 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="110">Nerja</cityname>
+    <subarea id="710">Burriana</subarea>
+    <postcode>29138</postcode>
+    <community>150.0</community>
+    <ibi>2464.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>147.0</mts_build>
+    <mts_plot>455.0</mts_plot>
+    <mts_terrace>28.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2000</dt_construction_year>
+    <selling_price_eur>540000</selling_price_eur>
+    <selling_price currency="eur">540000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1037_1.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1037_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1037_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1037_4.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1037_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1037_6.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1037_7.jpg</image>
+    </images>
+    <latitude>36.761468</latitude>
+    <longitude>-3.881731</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="79">Close to golf</option>
+      <option type="25">Double glazing</option>
+      <option type="63">Pool view</option>
+      <option type="104">Close to schools</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Burriana, Nerja</short_description>
+      <long_description lang="en">Town House for sale in Burriana, Nerja. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Burriana, Nerja</short_description>
+      <long_description lang="es">Adosado en venta en Burriana, Nerja. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Burriana, Nerja</short_description>
+      <long_description lang="ru">Таунхаус 147 м² в районе Burriana, Nerja: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1038</reference>
+    <client_ref_num>MC-1038</client_ref_num>
+    <dt_create_date>2026-07-20</dt_create_date>
+    <dt_last_updated>2026-11-03 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="2">Penthouse</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="110">Nerja</cityname>
+    <subarea id="710">Burriana</subarea>
+    <postcode>29721</postcode>
+    <community>220.0</community>
+    <ibi>1561.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>166.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>60.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2011</dt_construction_year>
+    <selling_price_eur>760000</selling_price_eur>
+    <selling_price currency="eur">760000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1038_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1038_2.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1038_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1038_4.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1038_5.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1038_6.jpg</image>
+    </images>
+    <latitude>36.767094</latitude>
+    <longitude>-3.874083</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="64">Panoramic view</option>
+      <option type="9">Fully furnished</option>
+      <option type="6">Air conditioning</option>
+      <option type="12">Lift</option>
+      <option type="43">Mountain view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Penthouse for sale in Burriana, Nerja</short_description>
+      <long_description lang="en">Penthouse for sale in Burriana, Nerja. Sample text for the prototype.</long_description>
+      <short_description lang="es">Ático en venta en Burriana, Nerja</short_description>
+      <long_description lang="es">Ático en venta en Burriana, Nerja. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Пентхаус в продаже, Burriana, Nerja</short_description>
+      <long_description lang="ru">Пентхаус 166 м² в районе Burriana, Nerja: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, панорамный вид, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1039</reference>
+    <client_ref_num>MC-1039</client_ref_num>
+    <dt_create_date>2026-07-26</dt_create_date>
+    <dt_last_updated>2026-11-06 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="111">Frigiliana</cityname>
+    <subarea id="711">Pueblo</subarea>
+    <postcode>29291</postcode>
+    <community>150.0</community>
+    <ibi>1708.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>47.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>10.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>1997</dt_construction_year>
+    <selling_price_eur>140000</selling_price_eur>
+    <selling_price currency="eur">140000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1039_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1039_2.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1039_3.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1039_4.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1039_5.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1039_6.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1039_7.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1039_8.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1039_9.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1039_10.jpg</image>
+    </images>
+    <latitude>36.801954</latitude>
+    <longitude>-3.887515</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="78">Close to sea / beach</option>
+      <option type="63">Pool view</option>
+      <option type="101">Close to shops</option>
+      <option type="29">Barbeque</option>
+      <option type="12">Lift</option>
+      <option type="91">Excellent condition</option>
+      <option type="9">Fully furnished</option>
+      <option type="27">Brand new</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Pueblo, Frigiliana</short_description>
+      <long_description lang="en">Studio for sale in Pueblo, Frigiliana. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Pueblo, Frigiliana</short_description>
+      <long_description lang="es">Estudio en venta en Pueblo, Frigiliana. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Pueblo, Frigiliana</short_description>
+      <long_description lang="ru">Студия 47 м² в районе Pueblo, Frigiliana: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, с мебелью, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1040</reference>
+    <client_ref_num>MC-1040</client_ref_num>
+    <dt_create_date>2026-08-25</dt_create_date>
+    <dt_last_updated>2026-11-10 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="111">Frigiliana</cityname>
+    <subarea id="711">Pueblo</subarea>
+    <postcode>29281</postcode>
+    <community>300.0</community>
+    <ibi>925.0</ibi>
+    <tr_orientation>South</tr_orientation>
+    <mts_build>57.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>44.0</mts_terrace>
+    <nr_bedrooms>2</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2021</dt_construction_year>
+    <selling_price_eur>170000</selling_price_eur>
+    <selling_price currency="eur">170000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1040_1.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1040_2.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1040_3.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1040_4.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1040_5.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1040_6.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1040_7.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1040_8.jpg</image>
+    </images>
+    <latitude>36.799408</latitude>
+    <longitude>-3.902576</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="63">Pool view</option>
+      <option type="14">Storage room</option>
+      <option type="29">Barbeque</option>
+      <option type="104">Close to schools</option>
+      <option type="6">Air conditioning</option>
+      <option type="43">Mountain view</option>
+      <option type="101">Close to shops</option>
+      <option type="79">Close to golf</option>
+      <option type="12">Lift</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Pueblo, Frigiliana</short_description>
+      <long_description lang="en">Apartment for sale in Pueblo, Frigiliana. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Pueblo, Frigiliana</short_description>
+      <long_description lang="es">Apartamento en venta en Pueblo, Frigiliana. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Pueblo, Frigiliana</short_description>
+      <long_description lang="ru">Квартира 57 м² в районе Pueblo, Frigiliana: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на горы, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1041</reference>
+    <client_ref_num>MC-1041</client_ref_num>
+    <dt_create_date>2026-11-25</dt_create_date>
+    <dt_last_updated>2026-11-09 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="111">Frigiliana</cityname>
+    <subarea id="711">Pueblo</subarea>
+    <postcode>29233</postcode>
+    <community>120.0</community>
+    <ibi>2325.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>67.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>35.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1975</dt_construction_year>
+    <selling_price_eur>210000</selling_price_eur>
+    <selling_price currency="eur">210000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1041_1.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1041_2.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1041_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1041_4.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1041_5.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1041_6.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1041_7.jpg</image>
+    </images>
+    <latitude>36.800625</latitude>
+    <longitude>-3.900185</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="101">Close to shops</option>
+      <option type="27">Brand new</option>
+      <option type="25">Double glazing</option>
+      <option type="6">Air conditioning</option>
+      <option type="79">Close to golf</option>
+      <option type="41">Sea view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in Pueblo, Frigiliana</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in Pueblo, Frigiliana. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en Pueblo, Frigiliana</short_description>
+      <long_description lang="es">Planta baja en venta en Pueblo, Frigiliana. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, Pueblo, Frigiliana</short_description>
+      <long_description lang="ru">Квартира на первом этаже 67 м² в районе Pueblo, Frigiliana: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: новый объект, рядом с гольф-полем, вид на море. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1042</reference>
+    <client_ref_num>MC-1042</client_ref_num>
+    <dt_create_date>2026-09-13</dt_create_date>
+    <dt_last_updated>2026-11-12 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="112">Torrox</cityname>
+    <subarea id="712">Torrox Costa</subarea>
+    <postcode>29352</postcode>
+    <community>60.0</community>
+    <ibi>321.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>101.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>39.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1996</dt_construction_year>
+    <selling_price_eur>290000</selling_price_eur>
+    <selling_price currency="eur">290000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1042_1.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1042_2.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1042_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1042_4.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1042_5.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1042_6.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1042_7.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1042_8.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1042_9.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1042_10.jpg</image>
+    </images>
+    <latitude>36.723404</latitude>
+    <longitude>-3.961649</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="78">Close to sea / beach</option>
+      <option type="41">Sea view</option>
+      <option type="79">Close to golf</option>
+      <option type="64">Panoramic view</option>
+      <option type="29">Barbeque</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in Torrox Costa, Torrox</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in Torrox Costa, Torrox. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en Torrox Costa, Torrox</short_description>
+      <long_description lang="es">Planta baja en venta en Torrox Costa, Torrox. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, Torrox Costa, Torrox</short_description>
+      <long_description lang="ru">Квартира на первом этаже 101 м² в районе Torrox Costa, Torrox: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, вид на море, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1043</reference>
+    <client_ref_num>MC-1043</client_ref_num>
+    <dt_create_date>2026-10-28</dt_create_date>
+    <dt_last_updated>2026-11-14 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="112">Torrox</cityname>
+    <subarea id="712">Torrox Costa</subarea>
+    <postcode>29333</postcode>
+    <community>300.0</community>
+    <ibi>1107.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>99.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>17.0</mts_terrace>
+    <nr_bedrooms>1</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2014</dt_construction_year>
+    <selling_price_eur>300000</selling_price_eur>
+    <selling_price currency="eur">300000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1043_1.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1043_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1043_3.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1043_4.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1043_5.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1043_6.jpg</image>
+    </images>
+    <latitude>36.732725</latitude>
+    <longitude>-3.944023</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="6">Air conditioning</option>
+      <option type="104">Close to schools</option>
+      <option type="25">Double glazing</option>
+      <option type="9">Fully furnished</option>
+      <option type="14">Storage room</option>
+      <option type="101">Close to shops</option>
+      <option type="63">Pool view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Torrox Costa, Torrox</short_description>
+      <long_description lang="en">Apartment for sale in Torrox Costa, Torrox. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Torrox Costa, Torrox</short_description>
+      <long_description lang="es">Apartamento en venta en Torrox Costa, Torrox. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Torrox Costa, Torrox</short_description>
+      <long_description lang="ru">Квартира 99 м² в районе Torrox Costa, Torrox: 1 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1044</reference>
+    <client_ref_num>MC-1044</client_ref_num>
+    <dt_create_date>2026-09-16</dt_create_date>
+    <dt_last_updated>2026-11-07 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="1">Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="112">Torrox</cityname>
+    <subarea id="712">Torrox Costa</subarea>
+    <postcode>29194</postcode>
+    <community>300.0</community>
+    <ibi>1688.0</ibi>
+    <tr_orientation>East</tr_orientation>
+    <mts_build>65.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>62.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>2024</dt_construction_year>
+    <selling_price_eur>190000</selling_price_eur>
+    <selling_price currency="eur">190000</selling_price>
+    <images>
+      <image url="/img/props/ext-40.jpg">MC-1044_1.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1044_2.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1044_3.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1044_4.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1044_5.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1044_6.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1044_7.jpg</image>
+    </images>
+    <latitude>36.720926</latitude>
+    <longitude>-3.942122</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="64">Panoramic view</option>
+      <option type="63">Pool view</option>
+      <option type="104">Close to schools</option>
+      <option type="27">Brand new</option>
+      <option type="14">Storage room</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="9">Fully furnished</option>
+      <option type="43">Mountain view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Apartment for sale in Torrox Costa, Torrox</short_description>
+      <long_description lang="en">Apartment for sale in Torrox Costa, Torrox. Sample text for the prototype.</long_description>
+      <short_description lang="es">Apartamento en venta en Torrox Costa, Torrox</short_description>
+      <long_description lang="es">Apartamento en venta en Torrox Costa, Torrox. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира в продаже, Torrox Costa, Torrox</short_description>
+      <long_description lang="ru">Квартира 65 м² в районе Torrox Costa, Torrox: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид, новый объект, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1045</reference>
+    <client_ref_num>MC-1045</client_ref_num>
+    <dt_create_date>2026-10-15</dt_create_date>
+    <dt_last_updated>2026-11-01 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="3">Ground Floor Apartment</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="113">Vélez-Málaga</cityname>
+    <subarea id="713">Torre del Mar</subarea>
+    <postcode>29186</postcode>
+    <community>150.0</community>
+    <ibi>1873.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>111.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>33.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1985</dt_construction_year>
+    <selling_price_eur>320000</selling_price_eur>
+    <selling_price currency="eur">320000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg">MC-1045_1.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1045_2.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1045_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1045_4.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1045_5.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1045_6.jpg</image>
+    </images>
+    <latitude>36.745685</latitude>
+    <longitude>-4.102092</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="79">Close to golf</option>
+      <option type="91">Excellent condition</option>
+      <option type="101">Close to shops</option>
+      <option type="12">Lift</option>
+      <option type="64">Panoramic view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Ground Floor Apartment for sale in Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="en">Ground Floor Apartment for sale in Torre del Mar, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Planta baja en venta en Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="es">Planta baja en venta en Torre del Mar, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Квартира на первом этаже в продаже, Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="ru">Квартира на первом этаже 111 м² в районе Torre del Mar, Vélez-Málaga: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1046</reference>
+    <client_ref_num>MC-1046</client_ref_num>
+    <dt_create_date>2026-09-18</dt_create_date>
+    <dt_last_updated>2026-11-10 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>1</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="113">Vélez-Málaga</cityname>
+    <subarea id="713">Torre del Mar</subarea>
+    <postcode>29689</postcode>
+    <community>90.0</community>
+    <ibi>306.0</ibi>
+    <tr_orientation>South/East</tr_orientation>
+    <mts_build>184.0</mts_build>
+    <mts_plot>558.0</mts_plot>
+    <mts_terrace>23.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>3</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>2014</dt_construction_year>
+    <selling_price_eur>410000</selling_price_eur>
+    <selling_price currency="eur">410000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg">MC-1046_1.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1046_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1046_3.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1046_4.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1046_5.jpg</image>
+      <image url="/img/props/int-11.jpg">MC-1046_6.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1046_7.jpg</image>
+    </images>
+    <latitude>36.731647</latitude>
+    <longitude>-4.085761</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="104">Close to schools</option>
+      <option type="64">Panoramic view</option>
+      <option type="14">Storage room</option>
+      <option type="63">Pool view</option>
+      <option type="91">Excellent condition</option>
+      <option type="29">Barbeque</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="en">Town House for sale in Torre del Mar, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="es">Adosado en venta en Torre del Mar, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="ru">Таунхаус 184 м² в районе Torre del Mar, Vélez-Málaga: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1047</reference>
+    <client_ref_num>MC-1047</client_ref_num>
+    <dt_create_date>2026-07-06</dt_create_date>
+    <dt_last_updated>2026-11-15 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="113">Vélez-Málaga</cityname>
+    <subarea id="713">Torre del Mar</subarea>
+    <postcode>29611</postcode>
+    <community>90.0</community>
+    <ibi>384.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>36.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>65.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="0">None</tr_garage>
+    <tr_garden id="2">Communal</tr_garden>
+    <tr_pool id="4">Communal</tr_pool>
+    <dt_construction_year>2020</dt_construction_year>
+    <selling_price_eur>110000</selling_price_eur>
+    <selling_price currency="eur">110000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg">MC-1047_1.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1047_2.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1047_3.jpg</image>
+      <image url="/img/props/int-26.jpg">MC-1047_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1047_5.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1047_6.jpg</image>
+      <image url="/img/props/int-46.jpg">MC-1047_7.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1047_8.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1047_9.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1047_10.jpg</image>
+    </images>
+    <latitude>36.751461</latitude>
+    <longitude>-4.091149</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="14">Storage room</option>
+      <option type="9">Fully furnished</option>
+      <option type="43">Mountain view</option>
+      <option type="27">Brand new</option>
+      <option type="79">Close to golf</option>
+      <option type="25">Double glazing</option>
+      <option type="104">Close to schools</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="en">Studio for sale in Torre del Mar, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="es">Estudio en venta en Torre del Mar, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Torre del Mar, Vélez-Málaga</short_description>
+      <long_description lang="ru">Студия 36 м² в районе Torre del Mar, Vélez-Málaga: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью, вид на горы, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1048</reference>
+    <client_ref_num>MC-1048</client_ref_num>
+    <dt_create_date>2026-06-13</dt_create_date>
+    <dt_last_updated>2026-11-05 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>1</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="114">Vélez-Málaga</cityname>
+    <subarea id="714">Centro</subarea>
+    <postcode>29648</postcode>
+    <community>90.0</community>
+    <ibi>1740.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>138.0</mts_build>
+    <mts_plot>1262.0</mts_plot>
+    <mts_terrace>60.0</mts_terrace>
+    <nr_bedrooms>3</nr_bedrooms>
+    <nr_bathrooms>2</nr_bathrooms>
+    <tr_garage id="1">Private</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="3">Private</tr_pool>
+    <dt_construction_year>1986</dt_construction_year>
+    <selling_price_eur>340000</selling_price_eur>
+    <selling_price currency="eur">340000</selling_price>
+    <images>
+      <image url="https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg">MC-1048_1.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1048_2.jpg</image>
+      <image url="/img/props/int-05.jpg">MC-1048_3.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1048_4.jpg</image>
+      <image url="/img/props/int-23.jpg">MC-1048_5.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1048_6.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1048_7.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1048_8.jpg</image>
+      <image url="/img/props/int-27.jpg">MC-1048_9.jpg</image>
+    </images>
+    <latitude>36.788912</latitude>
+    <longitude>-4.09525</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="41">Sea view</option>
+      <option type="91">Excellent condition</option>
+      <option type="101">Close to shops</option>
+      <option type="63">Pool view</option>
+      <option type="78">Close to sea / beach</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Centro, Vélez-Málaga</short_description>
+      <long_description lang="en">Town House for sale in Centro, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Centro, Vélez-Málaga</short_description>
+      <long_description lang="es">Adosado en venta en Centro, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Centro, Vélez-Málaga</short_description>
+      <long_description lang="ru">Таунхаус 138 м² в районе Centro, Vélez-Málaga: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1049</reference>
+    <client_ref_num>MC-1049</client_ref_num>
+    <dt_create_date>2026-08-06</dt_create_date>
+    <dt_last_updated>2026-11-07 10:00:00</dt_last_updated>
+    <is_new_property>1</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="6">Studio</propertytype>
+    <propertycategory>Apartments</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="114">Vélez-Málaga</cityname>
+    <subarea id="714">Centro</subarea>
+    <postcode>29412</postcode>
+    <community>300.0</community>
+    <ibi>1707.0</ibi>
+    <tr_orientation>South/West</tr_orientation>
+    <mts_build>48.0</mts_build>
+    <mts_plot>0.0</mts_plot>
+    <mts_terrace>14.0</mts_terrace>
+    <nr_bedrooms>0</nr_bedrooms>
+    <nr_bathrooms>1</nr_bathrooms>
+    <tr_garage id="6">Carport</tr_garage>
+    <tr_garden id="0">None</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1989</dt_construction_year>
+    <selling_price_eur>110000</selling_price_eur>
+    <selling_price currency="eur">110000</selling_price>
+    <images>
+      <image url="/img/props/ext-00.jpg">MC-1049_1.jpg</image>
+      <image url="/img/props/int-07.jpg">MC-1049_2.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1049_3.jpg</image>
+      <image url="/img/props/int-12.jpg">MC-1049_4.jpg</image>
+      <image url="/img/props/int-10.jpg">MC-1049_5.jpg</image>
+      <image url="/img/props/int-19.jpg">MC-1049_6.jpg</image>
+    </images>
+    <latitude>36.777468</latitude>
+    <longitude>-4.11253</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="9">Fully furnished</option>
+      <option type="27">Brand new</option>
+      <option type="79">Close to golf</option>
+      <option type="78">Close to sea / beach</option>
+      <option type="101">Close to shops</option>
+      <option type="29">Barbeque</option>
+      <option type="64">Panoramic view</option>
+      <option type="63">Pool view</option>
+      <option type="14">Storage room</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Studio for sale in Centro, Vélez-Málaga</short_description>
+      <long_description lang="en">Studio for sale in Centro, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Estudio en venta en Centro, Vélez-Málaga</short_description>
+      <long_description lang="es">Estudio en venta en Centro, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Студия в продаже, Centro, Vélez-Málaga</short_description>
+      <long_description lang="ru">Студия 48 м² в районе Centro, Vélez-Málaga: студия, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью, новый объект, рядом с гольф-полем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+  </property>
+  <property>
+    <reference>MC-1050</reference>
+    <client_ref_num>MC-1050</client_ref_num>
+    <dt_create_date>2026-06-28</dt_create_date>
+    <dt_last_updated>2026-11-06 10:00:00</dt_last_updated>
+    <is_new_property>0</is_new_property>
+    <is_exclusive>0</is_exclusive>
+    <is_featured>0</is_featured>
+    <is_luxury>0</is_luxury>
+    <is_for_sale>1</is_for_sale>
+    <is_sold>0</is_sold>
+    <is_for_rent>0</is_for_rent>
+    <propertytype id="4">Town House</propertytype>
+    <propertycategory>Houses</propertycategory>
+    <country id="6">Spain</country>
+    <province id="7">Malaga</province>
+    <cityname id="114">Vélez-Málaga</cityname>
+    <subarea id="714">Centro</subarea>
+    <postcode>29686</postcode>
+    <community>60.0</community>
+    <ibi>312.0</ibi>
+    <tr_orientation>West</tr_orientation>
+    <mts_build>132.0</mts_build>
+    <mts_plot>389.0</mts_plot>
+    <mts_terrace>78.0</mts_terrace>
+    <nr_bedrooms>4</nr_bedrooms>
+    <nr_bathrooms>4</nr_bathrooms>
+    <tr_garage id="2">Communal</tr_garage>
+    <tr_garden id="3">Private</tr_garden>
+    <tr_pool id="0">None</tr_pool>
+    <dt_construction_year>1981</dt_construction_year>
+    <selling_price_eur>260000</selling_price_eur>
+    <selling_price currency="eur">260000</selling_price>
+    <images>
+      <image url="/img/props/ext-38.jpg">MC-1050_1.jpg</image>
+      <image url="/img/props/int-24.jpg">MC-1050_2.jpg</image>
+      <image url="/img/props/int-20.jpg">MC-1050_3.jpg</image>
+      <image url="/img/props/int-04.jpg">MC-1050_4.jpg</image>
+      <image url="/img/props/int-06.jpg">MC-1050_5.jpg</image>
+      <image url="/img/props/int-22.jpg">MC-1050_6.jpg</image>
+    </images>
+    <latitude>36.792439</latitude>
+    <longitude>-4.108238</longitude>
+    <agency_id>10</agency_id>
+    <options>
+      <option type="79">Close to golf</option>
+      <option type="41">Sea view</option>
+      <option type="27">Brand new</option>
+      <option type="6">Air conditioning</option>
+      <option type="43">Mountain view</option>
+      <option type="104">Close to schools</option>
+      <option type="64">Panoramic view</option>
+    </options>
+    <descriptions>
+      <short_description lang="en">Town House for sale in Centro, Vélez-Málaga</short_description>
+      <long_description lang="en">Town House for sale in Centro, Vélez-Málaga. Sample text for the prototype.</long_description>
+      <short_description lang="es">Adosado en venta en Centro, Vélez-Málaga</short_description>
+      <long_description lang="es">Adosado en venta en Centro, Vélez-Málaga. Texto de ejemplo.</long_description>
+      <short_description lang="ru">Таунхаус в продаже, Centro, Vélez-Málaga</short_description>
+      <long_description lang="ru">Таунхаус 132 м² в районе Centro, Vélez-Málaga: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, вид на море, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
+    </descriptions>
+    <links>
+      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
+    </links>
+  </property>
+</properties>

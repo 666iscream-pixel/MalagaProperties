@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchForm from '../components/SearchForm.astro';
+import Listing from '../components/Listing.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { getProperties } from '../lib/feed';
+import { url } from '../data/site';
+
+const all = await getProperties();
+---
+
+<Base title="Купить недвижимость на Коста-дель-Соль: каталог" active="search">
+  <main class="wrap">
+    <section class="tile">
+      <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Каталог</span></nav>
+      <h1 style="font-size:clamp(28px,3.4vw,44px)"><span class="hl">Каталог</span> недвижимости</h1>
+      <p class="lead" style="margin:10px 0 22px">Квартиры, пентхаусы, таунхаусы и виллы в Малаге, Марбелье и Нерхе. Список обновляется из CRM автоматически.</p>
+      <SearchForm flat />
+    </section>
+    <section class="tile">
+      <Listing items={all} live />
+    </section>
+    <FinalCta />
+  </main>
+</Base>

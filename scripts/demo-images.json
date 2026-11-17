@@ -1,0 +1,30 @@
+{
+ "exterior": [
+  "/img/props/ext-00.jpg",
+  "/img/props/ext-38.jpg",
+  "/img/props/ext-40.jpg"
+ ],
+ "interior": [
+  "/img/props/int-04.jpg",
+  "/img/props/int-05.jpg",
+  "/img/props/int-06.jpg",
+  "/img/props/int-07.jpg",
+  "/img/props/int-10.jpg",
+  "/img/props/int-11.jpg",
+  "/img/props/int-12.jpg",
+  "/img/props/int-19.jpg",
+  "/img/props/int-20.jpg",
+  "/img/props/int-22.jpg",
+  "/img/props/int-23.jpg",
+  "/img/props/int-24.jpg",
+  "/img/props/int-26.jpg",
+  "/img/props/int-27.jpg",
+  "/img/props/int-46.jpg"
+ ],
+ "inmobalia": [
+  "https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBEEAJkX1N6ZX3Qc1C~W7II8Va~D3yCdMNhaAXr9GgfCyyDOy9vRXKluFbrfek-.jpg",
+  "https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYQ_4jiy2DVogEsu_5heY6ZJVzSM5FC7cZBd58anxNGE5_vP7YVGquBQ--.jpg",
+  "https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYFzdQGxucXr~O3HYJ8lVaQLwl8hFFBYCQVoxnFZOHIiGQAt_s7xtD6g--.jpg",
+  "https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVz~HWxt~mGgYekxX9nCAxh0ZipZlAjNxEM6s1ur~IyRqGLRZ571XViBBpxYYEWBt6GKfFRuhDxAIYbc3aC1Biy~d7H~wcXkPlVYMN_DWFii~gOg4Jw--.jpg"
+ ]
+}

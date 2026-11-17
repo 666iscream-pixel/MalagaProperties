@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { posts } from '../../data/blog';
+import { url } from '../../data/site';
+
+export function getStaticPaths() {
+  return posts.map((p) => ({ params: { slug: p.slug }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+---
+
+<Base title={post.title} description={post.excerpt} active="blog">
+  <main class="wrap">
+    <section class="tile">
+      <article class="article">
+        <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <a href={url('/blog/')}>Блог</a></nav>
+        <p class="post__meta">{new Date(post.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })} · {post.minutes} мин чтения</p>
+        <h1 style="font-size:clamp(28px,3.6vw,46px);margin-top:10px">{post.title}</h1>
+        <img src={url(post.image)} alt="" />
+        {post.body.map((p) => <p>{p}</p>)}
+      </article>
+    </section>
+    <section class="tile">
+      <h2 style="margin-bottom:24px"><span class="hl">Читайте</span> также</h2>
+      <div class="cards">
+        {
+          more.map((p) => (
+            <a class="post" href={url(`/blog/${p.slug}/`)}>
+              <img src={url(p.image)} alt="" loading="lazy" />
+              <div class="post__body">
+                <h3>{p.title}</h3>
+                <p>{p.excerpt}</p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+    <FinalCta />
+  </main>
+</Base>
