@@ -1,63 +1,68 @@
 ---
-// Отзывы: один крупный отзыв со стрелками и точками + плитка «Ещё больше отзывов» (как на лендинге)
-import Icon from './Icon.astro';
+// Отзывы: крупная цитата по центру, под ней ряд фото клиентов — нажатие переключает отзыв
 import { reviews } from '../data/reviews';
 import { site, url } from '../data/site';
+
+const list = reviews.slice(0, 8);
 ---
 
-<div class="duo duo--reviews" id="reviews">
-  <section class="tile">
-    <p class="eyebrow">Отзывы</p>
-    <div class="slider" data-slider>
-      <button class="arrow slider__arrow slider__arrow--prev" type="button" data-slide="-1" aria-label="Предыдущий отзыв">‹</button>
-      <div class="slider__track">
-        {
-          reviews.map((r) => (
-            <figure class="quote">
-              <blockquote>{r.quote}</blockquote>
-              <figcaption>
-                <img src={url(r.avatar)} alt="" width="72" height="72" loading="lazy" />
-                <span>
-                  {r.author}
-                  <a href={r.link} target="_blank" rel="noopener">
-                    Отзыв в Instagram
-                  </a>
-                </span>
-              </figcaption>
-            </figure>
-          ))
-        }
-      </div>
-      <button class="arrow slider__arrow slider__arrow--next" type="button" data-slide="1" aria-label="Следующий отзыв">›</button>
-      <div class="dots" aria-hidden="true">
-        {reviews.map((_, i) => <span class:list={['dot', { 'is-active': i === 0 }]} />)}
-      </div>
-    </div>
-  </section>
-  <aside class="tile tile--accent more">
-    <p class="more__rating">5,0 <span aria-hidden="true">★★★★★</span></p>
-    <p class="more__note">106 отзывов в Google Maps</p>
-    <h3>Ещё больше отзывов</h3>
-    <p>Отзывы наших клиентов собраны в Instagram и в Google Maps.</p>
-    <div class="more__links">
-      <a class="more__btn" href={site.instagram} target="_blank" rel="noopener"><Icon name="instagram" />Instagram</a>
-      <a class="more__btn" href={site.googleReviews} target="_blank" rel="noopener"><Icon name="pin" />Google Maps</a>
-    </div>
-  </aside>
-</div>
+<section class="tile testimonials" id="reviews">
+  <p class="eyebrow">Отзывы</p>
+  <h2><span class="hl">Нам</span> доверяют</h2>
+
+  <div class="testimonials__stage">
+    {
+      list.map((r, i) => (
+        <figure class="testimonial" data-t={i} hidden={i !== 0}>
+          <blockquote>{r.quote}</blockquote>
+          <figcaption>
+            <b>{r.author}</b>
+            <a href={r.link} target="_blank" rel="noopener">
+              Отзыв в Instagram
+            </a>
+          </figcaption>
+        </figure>
+      ))
+    }
+  </div>
+
+  <div class="testimonials__people" role="tablist" aria-label="Выберите отзыв">
+    {
+      list.map((r, i) => (
+        <button
+          type="button"
+          role="tab"
+          class:list={['person', { 'is-active': i === 0 }]}
+          data-t-btn={i}
+          aria-selected={i === 0 ? 'true' : 'false'}
+          aria-label={r.author}
+          title={r.author}
+        >
+          <img src={url(r.avatar)} alt="" width="64" height="64" loading="lazy" />
+        </button>
+      ))
+    }
+  </div>
+
+  <p class="testimonials__more">
+    <a class="link" href={site.instagram} target="_blank" rel="noopener">Все отзывы в Instagram →</a>
+  </p>
+</section>
 
 <script>
-  document.querySelectorAll<HTMLElement>('[data-slider]').forEach((slider) => {
-    const track = slider.querySelector<HTMLElement>('.slider__track')!;
-    const dots = slider.querySelectorAll<HTMLElement>('.dot');
-    const count = track.children.length;
-    const current = () => Math.round(track.scrollLeft / track.clientWidth);
-    slider.querySelectorAll<HTMLButtonElement>('[data-slide]').forEach((b) =>
+  document.querySelectorAll<HTMLElement>('.testimonials').forEach((box) => {
+    const items = box.querySelectorAll<HTMLElement>('[data-t]');
+    const btns = box.querySelectorAll<HTMLButtonElement>('[data-t-btn]');
+    btns.forEach((b) =>
       b.addEventListener('click', () => {
-        const next = (current() + Number(b.dataset.slide) + count) % count;
-        track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' });
+        const i = b.dataset.tBtn;
+        items.forEach((it) => (it.hidden = it.dataset.t !== i));
+        btns.forEach((x) => {
+          const on = x === b;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-selected', String(on));
+        });
       }),
     );
-    track.addEventListener('scroll', () => dots.forEach((d, i) => d.classList.toggle('is-active', i === current())), { passive: true });
   });
 </script>

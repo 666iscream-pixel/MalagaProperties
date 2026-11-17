@@ -1142,162 +1142,107 @@ main.wrap {
   font-size: 15px;
 }
 
-/* Отзывы: крупный слайдер + плитка со ссылками */
-.duo {
+/* Отзывы: крупная цитата по центру и ряд фото клиентов */
+.testimonials {
+  text-align: center;
+}
+
+.testimonials__stage {
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: var(--gap);
-}
-
-.slider {
-  position: relative;
-  padding: 0 68px;
-}
-
-.slider__track {
-  display: flex;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-}
-
-.slider__track::-webkit-scrollbar {
-  display: none;
-}
-
-.quote {
-  flex: 0 0 100%;
-  margin: 0;
-  scroll-snap-align: start;
-}
-
-.quote blockquote {
-  margin: 0;
-  font-size: clamp(17px, min(1.6vw, 2.8svh), 22px);
-  line-height: 1.45;
-  letter-spacing: -0.01em;
-}
-
-.quote figcaption {
-  display: flex;
+  max-width: 860px;
+  min-height: 230px;
+  margin: clamp(20px, 3vw, 36px) auto 0;
   align-items: center;
-  gap: 14px;
-  margin-top: 24px;
-  font-weight: 700;
 }
 
-.quote figcaption img {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  object-fit: cover;
+.testimonial {
+  margin: 0;
+  animation: t-in 0.35s ease;
 }
 
-.quote figcaption span {
+.testimonial blockquote {
+  position: relative;
+  margin: 0;
+  padding-top: 44px;
+  font-size: clamp(17px, 1.6vw, 21px);
+  line-height: 1.55;
+}
+
+.testimonial blockquote::before {
+  content: '“';
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  color: var(--accent);
+  font-size: 96px;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateX(-50%);
+}
+
+.testimonial figcaption {
   display: grid;
   gap: 2px;
+  margin-top: 20px;
 }
 
-.quote figcaption a {
+.testimonial figcaption b {
+  font-size: 17px;
+}
+
+.testimonial figcaption a {
   color: var(--accent);
   font-size: 14px;
   font-weight: 600;
 }
 
-.slider__arrow {
-  position: absolute;
-  top: calc(50% - 24px);
-  z-index: 1;
-  transform: translateY(-50%);
+@keyframes t-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
 }
 
-.slider__arrow--prev {
-  left: 0;
-}
-
-.slider__arrow--next {
-  right: 0;
-}
-
-.dots {
+.testimonials__people {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
-  margin-top: 26px;
+  gap: 12px;
+  margin-top: clamp(22px, 3vw, 34px);
 }
 
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--line);
+.person {
+  padding: 3px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  opacity: 0.55;
   transition:
-    width 0.25s,
-    background 0.25s;
+    opacity 0.2s,
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
-.dot.is-active {
-  width: 28px;
-  background: var(--text);
+.person img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
-.more {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.person:hover {
+  opacity: 0.9;
 }
 
-.more__rating {
-  font-size: 44px;
-  font-weight: 800;
-  line-height: 1;
+.person.is-active {
+  opacity: 1;
+  box-shadow: 0 0 0 3px var(--accent);
+  transform: scale(1.08);
 }
 
-.more__rating span {
-  color: #ffd25c;
-  font-size: 22px;
-  letter-spacing: 2px;
-  vertical-align: middle;
-}
-
-.more__note {
-  margin-top: 6px;
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 14px;
-}
-
-.more h3 {
-  margin-top: 28px;
-  font-size: clamp(22px, 2vw, 28px);
-  font-weight: 800;
-}
-
-.more > p:not([class]) {
-  margin-top: 10px;
-  color: rgba(255, 255, 255, 0.88);
-}
-
-.more__links {
-  display: grid;
-  gap: 10px;
-  align-self: stretch;
-  margin-top: 24px;
-}
-
-.more__btn {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 13px 18px;
-  border-radius: 999px;
-  background: #fff;
-  color: var(--text);
-  font-weight: 600;
-  transition: transform 0.2s;
-}
-
-.more__btn:hover {
-  transform: translateX(4px);
+.testimonials__more {
+  margin-top: 22px;
 }
 
 /* О нас */
@@ -2193,7 +2138,6 @@ main.wrap {
   .video-tile,
   .about,
   .process,
-  .duo,
   .final,
   .calc {
     grid-template-columns: 1fr;
@@ -2230,14 +2174,6 @@ main.wrap {
 
 /* Телефоны */
 @media (max-width: 720px) {
-  .slider {
-    padding: 0;
-  }
-
-  .slider__arrow {
-    display: none;
-  }
-
   .nav__inner {
     height: 76px;
   }
