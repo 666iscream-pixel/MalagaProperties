@@ -89,7 +89,6 @@ def describe(t_ru, beds, m2, sub_area, city, opts):
     ]
     if extras:
         lines.append('Особенности: ' + ', '.join(extras) + '.')
-    lines.append('Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.')
     return ' '.join(lines)
 
 
