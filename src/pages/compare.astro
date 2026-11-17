@@ -1,6 +1,7 @@
 ---
 // Страница сравнения (как в Houzez): объекты колонками, характеристики строками
 import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
 import { url } from '../data/site';
 ---
 
@@ -16,6 +17,7 @@ import { url } from '../data/site';
         <label class="check" data-diff-wrap hidden><input type="checkbox" data-diff />Только различия</label>
       </div>
       <div class="compare" data-compare-table></div>
+      <div hidden data-cmp-icons><Icon name="expand" /><Icon name="heart" /><Icon name="photo" /></div>
       <div class="empty" data-compare-empty hidden>
         <h3>Нечего сравнивать</h3>
         <p class="muted" style="margin:8px 0 18px">Нажмите значок сравнения на карточке объекта — он появится в панели справа.</p>
@@ -27,7 +29,7 @@ import { url } from '../data/site';
 
 <script>
   type Item = {
-    ref: string; href: string; title: string; img: string; price: number; priceText: string; type: string; place: string;
+    ref: string; href: string; title: string; img: string; images: string[]; desc: string; price: number; priceText: string; type: string; place: string;
     beds: number; baths: number; built: number; plot: number; terrace: number; year: number | null;
     pool: string; garden: string; garage: string; features: string[]; community: number;
   };
@@ -36,6 +38,35 @@ import { url } from '../data/site';
     try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch { return []; }
   };
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  const icon = (name: string) => document.querySelector(`[data-cmp-icons] .icon--${name}`)?.outerHTML ?? '';
+  // шапка колонки — мини-карточка: те же атрибуты, что у карточки каталога, поэтому работают
+  // общие обработчики листания фото, быстрого просмотра и избранного из Base.astro
+  const headCell = (p: Item) => {
+    const pics = p.images?.length ? p.images : [p.img];
+    const data = {
+      ref: p.ref, href: p.href, title: p.title, img: pics[0], images: JSON.stringify(pics), 'price-text': p.priceText,
+      'type-label': p.type, place: p.place, desc: p.desc, beds: p.beds, baths: p.baths, built: p.built, plot: p.plot,
+      'garage-label': p.garage, year: p.year ?? '',
+    };
+    const attrs = Object.entries(data).map(([k, v]) => `data-${k}="${esc(v)}"`).join(' ');
+    const nav = pics.length > 1
+      ? `<button class="card__nav card__nav--prev" type="button" data-card-step="-1" aria-label="Предыдущее фото">‹</button><button class="card__nav card__nav--next" type="button" data-card-step="1" aria-label="Следующее фото">›</button>`
+      : '';
+    return `<td><div class="cmp-card" data-card ${attrs}>
+      <div class="card__photo">
+        <img src="${esc(pics[0])}" alt="${esc(p.title)}">
+        ${nav}
+        <span class="badge badge--dark card__photos">${icon('photo')}<span data-card-count>${pics.length}</span></span>
+        <div class="card__tools">
+          <button class="round" type="button" data-quick aria-label="Быстрый просмотр" title="Развернуть">${icon('expand')}</button>
+          <button class="round" type="button" data-fav="${esc(p.ref)}" aria-label="В избранное" title="В избранное">${icon('heart')}</button>
+        </div>
+      </div>
+      <a class="cmp-card__title" href="${esc(p.href)}">${esc(p.title)}</a>
+      <button class="cmp-card__remove" type="button" data-compare="${esc(p.ref)}">Убрать из сравнения</button>
+    </div></td>`;
+  };
 
   const rows: [string, (p: Item) => string][] = [
     ['Цена', (p) => p.priceText],
@@ -73,12 +104,7 @@ import { url } from '../data/site';
           table.innerHTML = '';
           return;
         }
-        const head = `<tr><th></th>${items
-          .map(
-            (p) =>
-              `<td><a href="${esc(p.href)}"><img src="${esc(p.img)}" alt=""><b style="display:block;margin-top:8px">${esc(p.title)}</b></a><button class="link" type="button" data-compare="${esc(p.ref)}" style="border:0;background:none;padding:6px 0;cursor:pointer">Убрать</button></td>`,
-          )
-          .join('')}</tr>`;
+        const head = `<tr><th></th>${items.map(headCell).join('')}</tr>`;
         const body = rows
           .map(([label, fn]) => {
             const vals = items.map(fn);
@@ -87,6 +113,7 @@ import { url } from '../data/site';
           })
           .join('');
         table.innerHTML = `<table>${head}${body}</table>`;
+        document.dispatchEvent(new Event('mc:sync')); // подсветить сердечки уже добавленных в избранное
       };
 
       document.addEventListener('mc:store', render);

@@ -1,4 +1,4 @@
-// Лёгкий список объектов для страницы «Избранное и сравнение» (она собирается в браузере)
+// Лёгкий список объектов для страниц, которые собираются в браузере (сравнение, избранное)
 import { getProperties, formatPrice } from '../../lib/feed';
 
 export async function GET() {
@@ -8,6 +8,8 @@ export async function GET() {
     href: `${base}/property/${p.slug}/`,
     title: p.title,
     img: p.images[0],
+    images: p.images.slice(0, 12),
+    desc: p.description.length > 220 ? `${p.description.slice(0, p.description.lastIndexOf(' ', 220))}…` : p.description,
     price: p.price,
     priceText: formatPrice(p.price),
     type: p.type,

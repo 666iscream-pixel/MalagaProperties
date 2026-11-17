@@ -236,71 +236,6 @@ main.wrap {
   margin-top: 12px;
 }
 
-/* Служебная полоса над шапкой */
-.topbar {
-  background: #0d1b21;
-  color: rgba(255, 255, 255, 0.82);
-  font-size: 13px;
-}
-
-.topbar__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  height: 40px;
-}
-
-.topbar__contacts,
-.topbar__side,
-.topbar__socials {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
-
-.topbar__socials {
-  gap: 14px;
-}
-
-.topbar a,
-.topbar__addr {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.topbar a:hover {
-  color: #fff;
-}
-
-.topbar .icon {
-  width: 16px;
-  height: 16px;
-}
-
-.langs {
-  display: flex;
-  gap: 2px;
-}
-
-.langs__item {
-  padding: 3px 8px;
-  border-radius: 6px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-
-.langs__item.is-active {
-  background: var(--accent);
-  color: #fff;
-}
-
-.langs__item.is-soon {
-  opacity: 0.45;
-  cursor: help;
-}
-
 /* Шапка: белая, активный пункт подчёркнут */
 .nav {
   position: sticky;
@@ -362,6 +297,31 @@ main.wrap {
 .nav__links a.is-active::after,
 .nav__links a:hover::after {
   transform: scaleX(1);
+}
+
+/* узкие ноутбуки: пункты меню плотнее, чтобы телефон, иконки и кнопка помещались в одну строку */
+@media (max-width: 1400px) {
+  .nav__links {
+    gap: 0;
+    font-size: 14px;
+  }
+
+  .nav__links a {
+    padding: 0 8px;
+  }
+
+  .nav__links a::after {
+    right: 8px;
+    left: 8px;
+  }
+
+  .nav__side {
+    gap: 6px;
+  }
+
+  .nav__cta {
+    padding-inline: 16px;
+  }
 }
 
 .nav__links .nav__rent {
@@ -427,10 +387,47 @@ main.wrap {
   display: none;
 }
 
-/* переключатель языка в шапке — только на телефоне (на компьютере он в верхней полосе) */
+/* телефон в шапке: номер на широких экранах, на остальных — значок */
+.nav__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.nav__phone .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+}
+
+.nav__phone:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 1500px) {
+  .nav__phone {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+
+  .nav__phone span {
+    display: none;
+  }
+}
+
+/* переключатель языка в шапке */
 .mlang {
   position: relative;
-  display: none;
 }
 
 .mlang__btn {
@@ -2734,12 +2731,53 @@ select.search__input {
   font-weight: 600;
 }
 
-.compare img {
-  width: 100%;
-  max-width: 260px;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+.cmp-card {
+  display: grid;
+  gap: 8px;
+  max-width: 280px;
+}
+
+.cmp-card .card__photo {
   border-radius: 14px;
+}
+
+.cmp-card:hover .card__nav {
+  opacity: 1;
+}
+
+.cmp-card .round {
+  width: 34px;
+  height: 34px;
+}
+
+.cmp-card__title {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.cmp-card__title:hover {
+  color: var(--accent);
+}
+
+.cmp-card__remove {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.cmp-card__remove:hover {
+  color: var(--text);
+}
+
+/* у кнопки «Убрать» тот же атрибут, что у значка сравнения, — подсветку значка ей не нужно */
+.cmp-card__remove.is-on {
+  background: none;
+  color: var(--muted);
 }
 
 /* Панель сравнения справа (как в Houzez): язычок у края и выезжающий список */
@@ -3013,8 +3051,7 @@ select.search__input {
 
 /* Планшеты */
 @media (max-width: 1180px) {
-  .nav__links,
-  .topbar__addr {
+  .nav__links {
     display: none;
   }
 
@@ -3128,10 +3165,6 @@ select.search__input {
 
 /* Телефоны */
 @media (max-width: 720px) {
-  .topbar {
-    display: none;
-  }
-
   .nav__inner {
     height: 68px;
   }
@@ -3148,8 +3181,8 @@ select.search__input {
     display: none;
   }
 
-  .mlang {
-    display: block;
+  .nav__phone {
+    display: none;
   }
 
   .nav__side {

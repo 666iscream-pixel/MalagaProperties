@@ -75,33 +75,6 @@ const org = {
     <slot name="head" />
   </head>
   <body data-base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-    <div class="topbar">
-      <div class="wrap topbar__inner">
-        <div class="topbar__contacts">
-          <a href={tel}><Icon name="phone" />{site.phone}</a>
-          <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
-          <span class="topbar__addr"><Icon name="pin" />Málaga, Pl. de la Solidaridad 12</span>
-        </div>
-        <div class="topbar__side">
-          <div class="topbar__socials">
-            <a href={site.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icon name="instagram" /></a>
-            <a href={site.tiktok} target="_blank" rel="noopener" aria-label="TikTok"><Icon name="tiktok" /></a>
-            <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook"><Icon name="facebook" /></a>
-          </div>
-          <div class="langs" role="group" aria-label="Язык сайта">
-            {
-              langs.map((l) =>
-                l.on ? (
-                  <span class="langs__item is-active" aria-current="true">{l.code}</span>
-                ) : (
-                  <span class="langs__item is-soon" title="Скоро">{l.code}</span>
-                ),
-              )
-            }
-          </div>
-        </div>
-      </div>
-    </div>
     <header class="nav">
       <div class="wrap nav__inner">
         <a class="brand" href={url('/')} aria-label="Malaga Community — на главную">
@@ -112,6 +85,10 @@ const org = {
           <a class="nav__rent" href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
         </nav>
         <div class="nav__side">
+          <a class="nav__phone" href={tel} aria-label={`Позвонить: ${site.phone}`} title={site.phone}>
+            <Icon name="phone" />
+            <span>{site.phone}</span>
+          </a>
           <a class="nav__icon" href={url('/favorites/')} aria-label="Избранное" title="Избранное">
             <Icon name="heart" />
             <span class="nav__count" data-fav-count hidden>0</span>
@@ -521,7 +498,7 @@ const org = {
           $<HTMLAnchorElement>('[data-qv-wa]').href = `https://wa.me/34633123856?text=${encodeURIComponent(`Здравствуйте! Интересует объект ${d.ref}: ${d.title}, ${d.priceText}.`)}`;
           $('[data-qv-fav]').dataset.fav = d.ref;
           sync();
-          show(0);
+          show(Number(d.idx || 0)); // с того фото, которое листали в карточке
           qv.hidden = false;
           document.body.style.overflow = 'hidden';
           $('[data-qv-close]').focus();
