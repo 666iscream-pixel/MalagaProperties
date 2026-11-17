@@ -1,6 +1,8 @@
 ---
 // Форма заявки с email. Отправка пока не подключена (решение клиента);
 // позже — письмо на почту агентства и во «входящие заявки» Inmobalia по их спецификации.
+import Icon from './Icon.astro';
+
 interface Props {
   name?: string;
   ref?: string;
@@ -29,6 +31,16 @@ const {
     <input name="phone" type="tel" placeholder="Телефон / WhatsApp" autocomplete="tel" />
   </div>
   <textarea name="message" placeholder="Какой объект ищете: район, бюджет, сроки">{message}</textarea>
+  <div class="attach" data-attach>
+    <label class="attach__btn">
+      <Icon name="clip" />
+      <span>Прикрепить фото или документы</span>
+      <input type="file" name="files" multiple accept="image/*,.pdf,.doc,.docx,.xls,.xlsx" data-attach-input />
+    </label>
+    <span class="attach__hint">до 5 файлов, всего до 20 МБ</span>
+    <ul class="attach__list" data-attach-list></ul>
+    <p class="attach__error" data-attach-error hidden></p>
+  </div>
   <label class="form__consent">
     <input type="checkbox" name="consent" required />
     <span>Согласен на обработку персональных данных для ответа на заявку</span>
@@ -38,6 +50,61 @@ const {
 </form>
 
 <script>
+  // вложения: список выбранных файлов с удалением, лимиты по числу и размеру
+  const MAX_FILES = 5;
+  const MAX_BYTES = 20 * 1024 * 1024;
+  const size = (b: number) => (b > 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)} МБ` : `${Math.max(1, Math.round(b / 1024))} КБ`);
+  document.querySelectorAll<HTMLElement>('[data-attach]').forEach((box) => {
+    const input = box.querySelector<HTMLInputElement>('[data-attach-input]')!;
+    const list = box.querySelector<HTMLElement>('[data-attach-list]')!;
+    const error = box.querySelector<HTMLElement>('[data-attach-error]')!;
+    let files: File[] = [];
+    const render = () => {
+      const dt = new DataTransfer();
+      files.forEach((f) => dt.items.add(f));
+      input.files = dt.files;
+      list.innerHTML = '';
+      files.forEach((f, i) => {
+        const li = document.createElement('li');
+        const name = document.createElement('span');
+        name.textContent = f.name;
+        const meta = document.createElement('small');
+        meta.textContent = size(f.size);
+        const rm = document.createElement('button');
+        rm.type = 'button';
+        rm.textContent = '×';
+        rm.setAttribute('aria-label', `Убрать ${f.name}`);
+        rm.addEventListener('click', () => {
+          files.splice(i, 1);
+          render();
+        });
+        li.append(name, meta, rm);
+        list.appendChild(li);
+      });
+    };
+    input.addEventListener('change', () => {
+      const added = Array.from(input.files || []);
+      let next = [...files, ...added.filter((f) => !files.some((x) => x.name === f.name && x.size === f.size))];
+      const problems: string[] = [];
+      if (next.length > MAX_FILES) {
+        next = next.slice(0, MAX_FILES);
+        problems.push(`Можно прикрепить не больше ${MAX_FILES} файлов.`);
+      }
+      while (next.reduce((s, f) => s + f.size, 0) > MAX_BYTES) {
+        next.pop();
+        if (!problems.includes('size')) problems.push('Общий размер файлов — не больше 20 МБ.');
+      }
+      files = next;
+      error.textContent = problems.join(' ');
+      error.hidden = problems.length === 0;
+      render();
+    });
+    box.closest('form')?.addEventListener('reset', () => {
+      files = [];
+      render();
+    });
+  });
+
   // прототип: заявка никуда не уходит, только показываем, как будет выглядеть ответ
   document.querySelectorAll<HTMLFormElement>('[data-lead-form]').forEach((form) => {
     const page = form.querySelector<HTMLInputElement>('[data-page]');
