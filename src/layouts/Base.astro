@@ -189,6 +189,36 @@ const org = {
       <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
       <button type="button" data-cmp-toggle><Icon name="compare" />Сравнение<span class="nav__count" data-cmp-mob hidden>0</span></button>
     </nav>
+    <div class="qv" data-qv hidden role="dialog" aria-modal="true" aria-label="Быстрый просмотр объекта">
+      <div class="qv__box">
+        <div class="qv__bar">
+          <img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" />
+          <div class="qv__bar-actions">
+            <button class="qv__icon" type="button" data-qv-fav aria-label="В избранное"><Icon name="heart" /></button>
+            <button class="qv__icon" type="button" data-qv-close aria-label="Закрыть"><Icon name="close" /></button>
+          </div>
+        </div>
+        <div class="qv__body">
+          <div class="qv__gallery">
+            <img data-qv-img alt="" />
+            <button class="qv__nav qv__nav--prev" type="button" data-qv-step="-1" aria-label="Предыдущее фото">‹</button>
+            <button class="qv__nav qv__nav--next" type="button" data-qv-step="1" aria-label="Следующее фото">›</button>
+            <span class="qv__count" data-qv-count></span>
+          </div>
+          <div class="qv__info">
+            <p class="qv__type" data-qv-type></p>
+            <h2 data-qv-title></h2>
+            <p class="card__place"><Icon name="pin" /><span data-qv-place></span></p>
+            <p class="qv__price" data-qv-price></p>
+            <p class="qv__desc" data-qv-desc></p>
+            <ul class="qv__facts" data-qv-facts></ul>
+            <div hidden data-qv-icons><Icon name="bed" /><Icon name="bath" /><Icon name="area" /><Icon name="plot" /><Icon name="car" /><Icon name="calendar" /></div>
+            <a class="btn qv__go" data-qv-href href="#">Подробнее об объекте</a>
+            <a class="btn btn--ghost qv__go" data-qv-wa href="#" target="_blank" rel="noopener"><Icon name="wa" />Написать в WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
     <aside class="cmp" data-cmp hidden aria-label="Сравнение объектов">
       <div class="cmp__panel">
         <div class="cmp__head">
@@ -235,6 +265,7 @@ const org = {
         const fav = read(KEY.fav);
         const cmp = read(KEY.compare);
         document.querySelectorAll<HTMLElement>('[data-fav]').forEach((b) => {
+          if (!b.dataset.fav) return;
           const on = fav.includes(b.dataset.fav!);
           b.classList.toggle('is-on', on);
           b.setAttribute('aria-pressed', String(on));
@@ -372,6 +403,81 @@ const org = {
       document.addEventListener('mc:sync', sync);
       window.addEventListener('storage', sync);
       sync();
+
+      // быстрый просмотр объекта (кнопка «развернуть» на карточке)
+      const qv = document.querySelector<HTMLElement>('[data-qv]');
+      if (qv) {
+        const $ = <T extends HTMLElement>(sel: string) => qv.querySelector<T>(sel)!;
+        const icon = (name: string) => qv.querySelector(`[data-qv-icons] .icon--${name}`)?.outerHTML ?? '';
+        let pics: string[] = [];
+        let idx = 0;
+        const show = (n: number) => {
+          if (!pics.length) return;
+          idx = (n + pics.length) % pics.length;
+          $<HTMLImageElement>('[data-qv-img]').src = pics[idx];
+          $('[data-qv-count]').textContent = `${idx + 1} / ${pics.length}`;
+        };
+        const close = () => {
+          qv.hidden = true;
+          document.body.style.overflow = '';
+        };
+        document.addEventListener('click', (e) => {
+          const btn = (e.target as HTMLElement).closest<HTMLElement>('[data-quick]');
+          if (!btn) return;
+          e.preventDefault();
+          const d = btn.closest<HTMLElement>('[data-card]')?.dataset;
+          if (!d) return;
+          try {
+            pics = JSON.parse(d.images || '[]');
+          } catch {
+            pics = [d.img || ''];
+          }
+          $('[data-qv-type]').textContent = d.typeLabel || '';
+          $('[data-qv-title]').textContent = d.title || '';
+          $('[data-qv-place]').textContent = d.place || '';
+          $('[data-qv-price]').textContent = d.priceText || '';
+          $('[data-qv-desc]').textContent = d.desc || '';
+          const facts: [string, string, string][] = [];
+          if (Number(d.beds) > 0) facts.push(['bed', d.beds!, 'спальни']);
+          facts.push(['bath', d.baths || '', 'ванные']);
+          facts.push(['area', `${d.built} м²`, 'площадь']);
+          if (Number(d.plot) > 0) facts.push(['plot', `${d.plot} м²`, 'участок']);
+          if (d.garageLabel) facts.push(['car', d.garageLabel, 'парковка']);
+          if (d.year) facts.push(['calendar', d.year, 'год постройки']);
+          const ul = $('[data-qv-facts]');
+          ul.innerHTML = '';
+          for (const [ic, val, label] of facts) {
+            const li = document.createElement('li');
+            li.innerHTML = icon(ic);
+            const b = document.createElement('b');
+            b.textContent = val;
+            const s = document.createElement('span');
+            s.textContent = label;
+            li.append(b, s);
+            ul.appendChild(li);
+          }
+          $<HTMLAnchorElement>('[data-qv-href]').href = d.href || '#';
+          $<HTMLAnchorElement>('[data-qv-wa]').href = `https://wa.me/34633123856?text=${encodeURIComponent(`Здравствуйте! Интересует объект ${d.ref}: ${d.title}, ${d.priceText}.`)}`;
+          $('[data-qv-fav]').dataset.fav = d.ref;
+          sync();
+          show(0);
+          qv.hidden = false;
+          document.body.style.overflow = 'hidden';
+          $('[data-qv-close]').focus();
+        });
+        qv.addEventListener('click', (e) => {
+          const t = e.target as HTMLElement;
+          if (t === qv || t.closest('[data-qv-close]')) close();
+          const step = t.closest<HTMLElement>('[data-qv-step]');
+          if (step) show(idx + Number(step.dataset.qvStep));
+        });
+        document.addEventListener('keydown', (e) => {
+          if (qv.hidden) return;
+          if (e.key === 'Escape') close();
+          if (e.key === 'ArrowRight') show(idx + 1);
+          if (e.key === 'ArrowLeft') show(idx - 1);
+        });
+      }
 
       // меню на планшетах и телефонах
       const burger = document.querySelector('[data-burger]');

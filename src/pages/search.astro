@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import SearchForm from '../components/SearchForm.astro';
 import Listing from '../components/Listing.astro';
+import CatalogSidebar from '../components/CatalogSidebar.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { getProperties } from '../lib/feed';
 import { url } from '../data/site';
@@ -17,9 +18,12 @@ const all = await getProperties();
       <p class="lead" style="margin:10px 0 22px">Квартиры, пентхаусы, таунхаусы и виллы в Малаге, Марбелье и Нерхе.</p>
       <SearchForm extras />
     </section>
-    <section class="tile">
-      <Listing items={all} live />
-    </section>
+    <div class="catalog">
+      <CatalogSidebar all={all} />
+      <section class="tile catalog__main">
+        <Listing items={all} live />
+      </section>
+    </div>
     <FinalCta />
   </main>
 </Base>

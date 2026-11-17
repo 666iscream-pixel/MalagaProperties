@@ -2,6 +2,7 @@
 // Список объектов: фильтры из адреса и формы, сортировка, страницы по 12, вид «список / карта».
 // Все карточки есть в HTML (их видит Google); скрипт только скрывает и пересортировывает их.
 import PropertyCard from './PropertyCard.astro';
+import Icon from './Icon.astro';
 import type { Property } from '../lib/feed';
 
 interface Props {
@@ -23,21 +24,27 @@ const { items, live = false, map = true } = Astro.props;
         <option value="price-desc">Цена по убыванию</option>
         <option value="m2-desc">Площадь по убыванию</option>
       </select>
-      {
-        map && (
-          <div class="seg" role="tablist" aria-label="Вид">
-            <button type="button" class="is-active" data-view="grid">
-              Список
+      <div class="seg" role="tablist" aria-label="Вид">
+        <button type="button" class="is-active" data-view="list" title="Список">
+          <Icon name="list" />
+          <span>Список</span>
+        </button>
+        <button type="button" data-view="grid" title="Сетка">
+          <Icon name="grid" />
+          <span>Сетка</span>
+        </button>
+        {
+          map && (
+            <button type="button" data-view="map" title="Карта">
+              <Icon name="map" />
+              <span>Карта</span>
             </button>
-            <button type="button" data-view="map">
-              Карта
-            </button>
-          </div>
-        )
-      }
+          )
+        }
+      </div>
     </div>
   </div>
-  <div class="cards" data-grid>
+  <div class="cards is-list" data-grid>
     {items.map((p) => <PropertyCard p={p} />)}
   </div>
   {map && <div class="map" data-map hidden />}
@@ -69,7 +76,12 @@ const { items, live = false, map = true } = Astro.props;
     const live = root.dataset.live === '1';
     const form = live ? document.querySelector<HTMLFormElement>('[data-search]') : null;
     let page = 1;
-    let view: 'grid' | 'map' = 'grid';
+    // вид: список (по умолчанию, как в шаблоне), сетка или карта; выбор запоминается
+    let view: 'list' | 'grid' | 'map' = 'list';
+    try {
+      const saved = localStorage.getItem('mc-view');
+      if (saved === 'grid' || saved === 'list') view = saved;
+    } catch {}
     let visible: HTMLElement[] = cards;
 
     const criteria = () => {
@@ -133,7 +145,7 @@ const { items, live = false, map = true } = Astro.props;
       countWord.textContent = word(visible.length);
       empty.hidden = visible.length > 0;
       pager.innerHTML = '';
-      if (pages > 1 && view === 'grid') {
+      if (pages > 1 && view !== 'map') {
         for (let i = 1; i <= pages; i++) {
           const b = document.createElement('button');
           b.type = 'button';
@@ -197,15 +209,25 @@ const { items, live = false, map = true } = Astro.props;
       setTimeout(() => map.invalidateSize(), 50);
     };
 
+    const applyView = () => {
+      root.querySelectorAll<HTMLElement>('[data-view]').forEach((x) => x.classList.toggle('is-active', x.dataset.view === view));
+      grid.classList.toggle('is-list', view === 'list');
+      grid.hidden = view === 'map';
+      if (mapEl) mapEl.hidden = view !== 'map';
+    };
     root.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((b) =>
       b.addEventListener('click', () => {
-        view = b.dataset.view as 'grid' | 'map';
-        root.querySelectorAll('[data-view]').forEach((x) => x.classList.toggle('is-active', x === b));
-        grid.hidden = view === 'map';
-        if (mapEl) mapEl.hidden = view !== 'map';
+        view = b.dataset.view as 'list' | 'grid' | 'map';
+        if (view !== 'map') {
+          try {
+            localStorage.setItem('mc-view', view);
+          } catch {}
+        }
+        applyView();
         render();
       }),
     );
+    applyView();
 
     sortSel.addEventListener('change', () => {
       page = 1;

@@ -44,6 +44,12 @@ import { url } from '../data/site';
   const heart = '<svg class="icon icon--heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9Z"/></svg>';
   const cmpIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M17 4v16M4 8l3-4 3 4M14 16l3 4 3-4"/></svg>';
 
+  const pin = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>';
+  const bed = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V7M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="1.8"/></svg>';
+  const bath = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3ZM6 12V6a2 2 0 0 1 3.6-1.2M7 19l-1 2M17 19l1 2"/></svg>';
+  const area = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+
+  // та же карточка, что в каталоге (сетка)
   const card = (p: Item) => `
     <article class="card">
       <div class="card__photo">
@@ -54,10 +60,11 @@ import { url } from '../data/site';
         </div>
       </div>
       <div class="card__body">
-        <p class="card__place">${esc(p.place)}</p>
+        <p class="card__price">${esc(p.priceText)}<small>${p.built ? Math.round(p.price / p.built).toLocaleString('ru-RU') + ' € / м²' : ''}</small></p>
         <h3><a href="${esc(p.href)}">${esc(p.title)}</a></h3>
-        <p class="card__specs"><span>${esc(p.type)}</span><span>${p.beds === 0 ? 'Студия' : p.beds + ' сп.'}</span><span>${p.built} м²</span></p>
-        <p class="card__price">${esc(p.priceText)}</p>
+        <p class="card__place">${pin}${esc(p.place)}</p>
+        <ul class="facts-row">${p.beds > 0 ? `<li>${bed}${p.beds}</li>` : ''}<li>${bath}${p.baths}</li><li>${area}${p.built} м²</li></ul>
+        <div class="card__foot"><span class="card__type">${esc(p.type)}</span><a class="btn btn--sm card__more" href="${esc(p.href)}">Подробнее</a></div>
       </div>
     </article>`;
 

@@ -1,7 +1,8 @@
 ---
-// Страница района (как страница города в Houzez): описание, все объекты района, соседние районы.
+// Страница района (как страница города в Houzez): слева район и навигация, справа объекты списком
 import Base from '../../layouts/Base.astro';
 import Listing from '../../components/Listing.astro';
+import CatalogSidebar from '../../components/CatalogSidebar.astro';
 import FinalCta from '../../components/FinalCta.astro';
 import { areas } from '../../data/regions';
 import { getProperties, objects } from '../../lib/feed';
@@ -14,46 +15,31 @@ export function getStaticPaths() {
 const area = areas.find((a) => a.slug === Astro.params.slug)!;
 const all = await getProperties();
 const items = all.filter((p) => p.areaSlug === area.slug);
-const neighbours = area.region.areas.filter((a) => a.slug !== area.slug);
-const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
 ---
 
-<Base title={`Купить недвижимость — ${area.name}`} description={`Квартиры и дома в продаже: ${area.name}, регион ${area.region.name}. ${area.lead}`} active="regions">
+<Base
+  title={`Купить недвижимость — ${area.name}`}
+  description={`Квартиры и дома в продаже: ${area.name}, регион ${area.region.name}. ${area.lead}`}
+  active="regions"
+  image={url(area.image)}
+>
   <main class="wrap">
-    <section class="tile hero" style="min-height:min(460px,60svh)">
-      <img class="hero__bg" src={url(area.image)} alt="" />
-      <nav class="crumbs" aria-label="Навигация" style="color:rgba(255,255,255,.8)">
-        <a href={url('/')}>Главная</a> › <a href={url(`/#region-${area.region.slug}`)}>{area.region.name}</a> › <span>{area.name}</span>
+    <section class="tile page-head">
+      <nav class="crumbs" aria-label="Навигация">
+        <a href={url('/')}>Главная</a> › <a href={url(`/search/?region=${area.region.slug}`)}>{area.region.name}</a> › <span>{area.name}</span>
       </nav>
-      <h1>Недвижимость: {area.name}</h1>
-      <p class="hero__lead">{area.lead}</p>
-    </section>
-
-    <section class="tile">
-      <Listing items={items} />
-    </section>
-
-    <section class="tile">
-      <div class="head">
-        <div>
-          <p class="eyebrow">Регион {area.region.name}</p>
-          <h2><span class="hl">Соседние</span> районы</h2>
-        </div>
-        <a class="btn btn--ghost" href={url(`/search/?region=${area.region.slug}`)}>Все объекты региона →</a>
-      </div>
-      <div class="areas areas--row">
-        {
-          neighbours.map((a) => (
-            <a class="area" href={url(`/area/${a.slug}/`)}>
-              <img src={url(a.image)} alt="" loading="lazy" />
-              <span class="area__count">{objects(count(a.slug))}</span>
-              <h3>{a.name}</h3>
-              <span class="area__more">Подробнее →</span>
-            </a>
-          ))
-        }
+      <div class="page-head__row">
+        <h1>Недвижимость: <span class="hl">{area.name}</span></h1>
+        <p class="muted">{objects(items.length)} в продаже</p>
       </div>
     </section>
+
+    <div class="catalog">
+      <CatalogSidebar all={all} area={area} />
+      <section class="tile catalog__main">
+        <Listing items={items} />
+      </section>
+    </div>
 
     <FinalCta title={`Ищете жильё: ${area.name}?`} />
   </main>

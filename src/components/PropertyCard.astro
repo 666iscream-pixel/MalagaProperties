@@ -1,4 +1,6 @@
 ---
+// Карточка объекта (как в Houzez): фото с кнопками «развернуть / в избранное / сравнить»,
+// значки главных характеристик, цена и «Подробнее». В режиме «Список» становится горизонтальной.
 import Icon from './Icon.astro';
 import { formatPrice, type Property } from '../lib/feed';
 import { url } from '../data/site';
@@ -7,7 +9,10 @@ interface Props {
   p: Property;
 }
 const { p } = Astro.props;
-const beds = p.beds === 0 ? null : `${p.beds} сп.`;
+const href = url(`/property/${p.slug}/`);
+const place = [p.subarea, p.areaName].filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
+const perM2 = p.built ? `${Math.round(p.price / p.built).toLocaleString('ru-RU')} € / м²` : '';
+const short = p.description.length > 220 ? `${p.description.slice(0, p.description.lastIndexOf(' ', 220))}…` : p.description;
 ---
 
 <article
@@ -18,10 +23,15 @@ const beds = p.beds === 0 ? null : `${p.beds} сп.`;
   data-area={p.areaSlug ?? ''}
   data-type={p.category}
   data-type-key={p.typeKey}
+  data-type-label={p.type}
   data-beds={p.beds}
   data-baths={p.baths}
   data-built={p.built}
+  data-plot={p.plot}
+  data-year={p.year ?? ''}
+  data-garage-label={p.garage}
   data-price={p.price}
+  data-price-text={formatPrice(p.price)}
   data-date={p.created}
   data-featured={p.isFeatured || p.isExclusive ? '1' : '0'}
   data-features={p.features.join('|')}
@@ -31,8 +41,12 @@ const beds = p.beds === 0 ? null : `${p.beds} сп.`;
   data-lat={p.lat ?? ''}
   data-lng={p.lng ?? ''}
   data-title={p.title}
-  data-q={[p.ref, p.title, p.areaName, p.regionName, p.city, p.subarea, p.type].join(' ').toLowerCase()}
+  data-place={place}
+  data-desc={short}
+  data-href={href}
   data-img={p.images[0]}
+  data-images={JSON.stringify(p.images.slice(0, 12))}
+  data-q={[p.ref, p.title, p.areaName, p.regionName, p.city, p.subarea, p.type].join(' ').toLowerCase()}
 >
   <div class="card__photo">
     <img src={p.images[0]} alt={p.title} loading="lazy" decoding="async" />
@@ -41,25 +55,42 @@ const beds = p.beds === 0 ? null : `${p.beds} сп.`;
       {p.isNew && <span class="badge badge--light">Новое</span>}
       {p.isLuxury && <span class="badge badge--dark">Люкс</span>}
     </div>
+    <span class="badge badge--dark card__photos"><Icon name="photo" />{p.images.length}</span>
     <div class="card__tools">
+      <button class="round" type="button" data-quick aria-label="Быстрый просмотр" title="Развернуть">
+        <Icon name="expand" />
+      </button>
       <button class="round" type="button" data-fav={p.ref} aria-label="В избранное" title="В избранное">
         <Icon name="heart" />
       </button>
-      <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} data-title={p.title} data-price={formatPrice(p.price)} data-href={url(`/property/${p.slug}/`)} aria-label="Сравнить" title="Сравнить">
+      <button
+        class="round"
+        type="button"
+        data-compare={p.ref}
+        data-img={p.images[0]}
+        data-title={p.title}
+        data-price={formatPrice(p.price)}
+        data-href={href}
+        aria-label="Сравнить"
+        title="Сравнить"
+      >
         <Icon name="compare" />
       </button>
     </div>
-    <span class="badge badge--dark card__photos">{p.images.length} фото</span>
   </div>
   <div class="card__body">
-    <p class="card__place">{p.areaName}{p.regionName && p.regionName !== p.areaName ? ` · ${p.regionName}` : ''}</p>
-    <h3><a href={url(`/property/${p.slug}/`)}>{p.title}</a></h3>
-    <p class="card__specs">
-      <span>{p.type}</span>
-      {beds && <span>{beds}</span>}
-      <span>{p.baths} ванн.</span>
-      <span>{p.built} м²</span>
-    </p>
-    <p class="card__price">{formatPrice(p.price)}</p>
+    <p class="card__price">{formatPrice(p.price)}<small>{perM2}</small></p>
+    <h3><a href={href}>{p.title}</a></h3>
+    <p class="card__place"><Icon name="pin" />{place}{p.regionName && p.regionName !== p.areaName ? ` · ${p.regionName}` : ''}</p>
+    <ul class="facts-row" aria-label="Характеристики">
+      {p.beds > 0 && <li title="Спальни"><Icon name="bed" />{p.beds}</li>}
+      <li title="Ванные"><Icon name="bath" />{p.baths}</li>
+      <li title="Площадь"><Icon name="area" />{p.built} м²</li>
+      {p.plot > 0 && <li title="Участок"><Icon name="plot" />{p.plot} м²</li>}
+    </ul>
+    <div class="card__foot">
+      <span class="card__type">{p.type}</span>
+      <a class="btn btn--sm card__more" href={href} tabindex="-1">Подробнее</a>
+    </div>
   </div>
 </article>

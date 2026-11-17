@@ -1,0 +1,125 @@
+---
+// Боковая колонка каталога (как в Houzez): район, районы с количеством объектов,
+// карусель «Рекомендуемые» и предложение подобрать объект.
+import Icon from './Icon.astro';
+import { regions, type Area } from '../data/regions';
+import { formatPrice, objects, type Property } from '../lib/feed';
+import { url, wa } from '../data/site';
+
+interface Props {
+  all: Property[];
+  area?: Area & { region: (typeof regions)[number] };
+}
+const { all, area } = Astro.props;
+const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
+const regionCount = (slug: string) => all.filter((p) => p.regionSlug === slug).length;
+const scope = area ? all.filter((p) => p.regionSlug === area.region.slug) : all;
+const featured = scope
+  .filter((p) => p.isFeatured || p.isExclusive)
+  .sort((a, b) => b.created.localeCompare(a.created))
+  .slice(0, 5);
+const shownRegions = area ? [area.region] : regions;
+---
+
+<aside class="sidebar">
+  {
+    area && (
+      <section class="side-card side-area">
+        <img src={url(area.image)} alt="" loading="lazy" />
+        <div>
+          <p class="eyebrow">Регион {area.region.name}</p>
+          <h2>{area.name}</h2>
+          <p class="muted">{area.lead}</p>
+          <p class="side-area__count">{objects(count(area.slug))} в продаже</p>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="side-card">
+    <h3>{area ? 'Районы региона' : 'Регионы и районы'}</h3>
+    {
+      shownRegions.map((r) => (
+        <div class="side-list">
+          {!area && (
+            <a class="side-list__region" href={url(`/search/?region=${r.slug}`)}>
+              {r.name}
+              <span>{regionCount(r.slug)}</span>
+            </a>
+          )}
+          <ul>
+            {r.areas.map((a) => (
+              <li>
+                <a href={url(`/area/${a.slug}/`)} class:list={{ 'is-active': area?.slug === a.slug }}>
+                  {a.name}
+                  <span>{count(a.slug)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </section>
+
+  {
+    featured.length > 0 && (
+      <section class="side-card side-featured" data-side-carousel>
+        <div class="side-featured__head">
+          <h3>Рекомендуемые</h3>
+          <div class="side-featured__nav">
+            <button type="button" data-side-step="-1" aria-label="Предыдущий">‹</button>
+            <button type="button" data-side-step="1" aria-label="Следующий">›</button>
+          </div>
+        </div>
+        {featured.map((p, i) => (
+          <a class="side-featured__item" href={url(`/property/${p.slug}/`)} hidden={i !== 0} data-side-item>
+            <span class="side-featured__photo">
+              <img src={p.images[0]} alt="" loading="lazy" />
+              <b>{formatPrice(p.price)}</b>
+            </span>
+            <span class="side-featured__title">{p.title}</span>
+            <span class="facts-row">
+              {p.beds > 0 && (
+                <span>
+                  <Icon name="bed" />
+                  {p.beds}
+                </span>
+              )}
+              <span>
+                <Icon name="bath" />
+                {p.baths}
+              </span>
+              <span>
+                <Icon name="area" />
+                {p.built} м²
+              </span>
+            </span>
+          </a>
+        ))}
+      </section>
+    )
+  }
+
+  <section class="side-card side-cta">
+    <h3>Не нашли подходящий объект?</h3>
+    <p>Расскажите, что ищете, — пришлём подборку под ваш бюджет и район.</p>
+    <a class="btn btn--light" href={wa(`Здравствуйте! Подберите, пожалуйста, объект${area ? ` в районе ${area.name}` : ''}. Бюджет: …`)} target="_blank" rel="noopener">
+      <Icon name="wa" />Подобрать объект
+    </a>
+  </section>
+</aside>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-side-carousel]').forEach((box) => {
+    const items = Array.from(box.querySelectorAll<HTMLElement>('[data-side-item]'));
+    let i = 0;
+    box.querySelectorAll<HTMLButtonElement>('[data-side-step]').forEach((b) =>
+      b.addEventListener('click', () => {
+        items[i].hidden = true;
+        i = (i + Number(b.dataset.sideStep) + items.length) % items.length;
+        items[i].hidden = false;
+      }),
+    );
+  });
+</script>
