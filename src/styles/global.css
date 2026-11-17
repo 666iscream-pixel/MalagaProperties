@@ -387,16 +387,25 @@ main.wrap {
   display: none;
 }
 
-/* телефон в шапке: номер на широких экранах, на остальных — значок */
+/* телефон в шапке: номер виден всегда на компьютере, на телефоне — в нижней панели */
+.phone {
+  position: relative;
+}
+
 .nav__phone {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-right: 6px;
+  height: 44px;
+  padding: 0 14px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
   font-size: 15px;
   font-weight: 700;
   white-space: nowrap;
-  transition: color 0.2s;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
 }
 
 .nav__phone .icon {
@@ -405,22 +414,62 @@ main.wrap {
   color: var(--accent);
 }
 
-.nav__phone:hover {
+.nav__phone:hover,
+.nav__phone[aria-expanded='true'] {
+  border-color: var(--accent);
   color: var(--accent);
 }
 
-@media (max-width: 1500px) {
-  .nav__phone {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    margin-right: 0;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-  }
+.phone__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  display: grid;
+  gap: 2px;
+  width: 270px;
+  padding: 14px 8px 8px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
 
-  .nav__phone span {
+.phone__num {
+  margin-bottom: 6px;
+  padding: 0 10px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.phone__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.phone__item:hover {
+  background: var(--page);
+  color: var(--accent);
+}
+
+.phone__item .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+}
+
+/* ноутбуки поуже: место под номер освобождает кнопка «Подобрать объект» (она есть в первом экране и в WhatsApp) */
+@media (max-width: 1440px) {
+  .nav__cta {
     display: none;
   }
 }
@@ -524,6 +573,13 @@ main.wrap {
   margin-top: 16px;
   color: rgba(255, 255, 255, 0.85);
   font-size: clamp(16px, 1.4vw, 19px);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
 }
 
 /* Поиск (по схеме Houzez): поля без подписей, три строки */
@@ -1781,10 +1837,6 @@ select.search__input {
   opacity: 1;
   box-shadow: 0 0 0 3px var(--accent);
   transform: scale(1.08);
-}
-
-.testimonials__more {
-  margin-top: 22px;
 }
 
 /* О нас */
@@ -3181,7 +3233,7 @@ select.search__input {
     display: none;
   }
 
-  .nav__phone {
+  .phone {
     display: none;
   }
 

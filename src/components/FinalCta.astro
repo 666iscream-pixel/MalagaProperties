@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import LeadForm from './LeadForm.astro';
-import { tel, tg, wa } from '../data/site';
+import { site, tel, tg, wa } from '../data/site';
 
 interface Props {
   title?: string;
@@ -21,7 +21,7 @@ const msg = 'Здравствуйте! Хочу купить недвижимо�
     <div class="cta__actions">
       <a class="btn btn--light" href={wa(msg)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
       <a class="btn btn--light" href={tg(msg)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
-      <a class="btn btn--light" href={tel}><Icon name="phone" />Позвонить</a>
+      <a class="btn btn--light" href={tel}><Icon name="phone" />{site.phone}</a>
     </div>
   </div>
   <div class="final__form">

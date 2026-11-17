@@ -1,7 +1,7 @@
 ---
 // Отзывы: крупная цитата по центру, под ней ряд фото клиентов — нажатие переключает отзыв
 import { reviews } from '../data/reviews';
-import { site, url } from '../data/site';
+import { url } from '../data/site';
 
 const list = reviews.slice(0, 8);
 ---
@@ -17,9 +17,6 @@ const list = reviews.slice(0, 8);
           <blockquote>{r.quote}</blockquote>
           <figcaption>
             <b>{r.author}</b>
-            <a href={r.link} target="_blank" rel="noopener">
-              Отзыв в Instagram
-            </a>
           </figcaption>
         </figure>
       ))
@@ -43,10 +40,6 @@ const list = reviews.slice(0, 8);
       ))
     }
   </div>
-
-  <p class="testimonials__more">
-    <a class="link" href={site.instagram} target="_blank" rel="noopener">Все отзывы в Instagram →</a>
-  </p>
 </section>
 
 <script>

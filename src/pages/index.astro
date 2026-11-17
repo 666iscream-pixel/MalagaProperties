@@ -8,7 +8,7 @@ import Icon from '../components/Icon.astro';
 import { regions } from '../data/regions';
 import { posts } from '../data/blog';
 import { getProperties, objects } from '../lib/feed';
-import { url, wa } from '../data/site';
+import { site, tel, url, wa } from '../data/site';
 
 const all = await getProperties();
 const countIn = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
@@ -35,6 +35,10 @@ const steps = [
       <p class="hero__slogan">Жить в Испании — отличная идея.</p>
       <h1>Недвижимость на <span style="color:var(--accent-light)">Коста-дель-Соль</span></h1>
       <p class="hero__lead">Подберём квартиру, виллу или новостройку в Малаге, Марбелье и Нерхе, проверим документы и проведём сделку до ключей.</p>
+      <div class="hero__actions">
+        <a class="btn" href={wa('Здравствуйте! Помогите подобрать объект.')} target="_blank" rel="noopener"><Icon name="wa" />Подобрать объект</a>
+        <a class="btn btn--light" href={tel}><Icon name="phone" />{site.phone}</a>
+      </div>
     </section>
     <section class="tile searchbar">
       <SearchForm />
