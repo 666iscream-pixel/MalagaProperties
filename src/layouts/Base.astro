@@ -491,6 +491,27 @@ const org = {
         if ((e.target as HTMLElement).closest('a')) drawer.classList.remove('is-open');
       });
 
+      // ленты со стрелками по бокам (блог): листают на одну карточку, на краях стрелка прячется
+      document.querySelectorAll<HTMLElement>('[data-rail-wrap]').forEach((wrap) => {
+        const rail = wrap.querySelector<HTMLElement>('.rail');
+        if (!rail) return;
+        const prev = wrap.querySelector<HTMLElement>('[data-dir="-1"]');
+        const next = wrap.querySelector<HTMLElement>('[data-dir="1"]');
+        const edges = () => {
+          prev?.classList.toggle('is-off', rail.scrollLeft < 8);
+          next?.classList.toggle('is-off', rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8);
+        };
+        wrap.querySelectorAll<HTMLButtonElement>(':scope > [data-dir]').forEach((btn) =>
+          btn.addEventListener('click', () => {
+            const step = (rail.firstElementChild as HTMLElement)?.offsetWidth || 300;
+            rail.scrollBy({ left: Number(btn.dataset.dir) * (step + 16), behavior: 'smooth' });
+          }),
+        );
+        rail.addEventListener('scroll', edges, { passive: true });
+        window.addEventListener('resize', edges);
+        edges();
+      });
+
       // горизонтальные карусели: стрелки в шапке блока листают карусель этого блока
       document.querySelectorAll<HTMLElement>('[data-rail-wrap-controls]').forEach((ctrl) => {
         const rail = ctrl.closest('section')?.querySelector<HTMLElement>('.rail');

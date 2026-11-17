@@ -1227,6 +1227,119 @@ select.search__input {
   text-align: center;
 }
 
+.side-featured__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.side-featured__head h3 {
+  margin: 0;
+}
+
+.side-featured__nav {
+  display: flex;
+  gap: 6px;
+}
+
+.side-featured__nav button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.side-featured__nav button:hover {
+  background: var(--accent-dark);
+}
+
+.side-featured__item {
+  display: grid;
+  gap: 8px;
+  animation: t-in 0.35s ease;
+}
+
+.side-featured__photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.side-featured__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.side-featured__photo b {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  color: #fff;
+  font-size: 18px;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+
+.side-featured__title {
+  font-weight: 600;
+}
+
+.side-featured .facts-row {
+  font-size: 14px;
+}
+
+.side-featured .facts-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.side-featured__dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.side-featured__dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line);
+  transition:
+    width 0.25s,
+    background 0.25s;
+}
+
+.side-featured__dots span.is-active {
+  width: 18px;
+  background: var(--accent);
+}
+
+/* левая колонка тянется на всю высоту списка, а «Рекомендуемые» остаются на виду при прокрутке */
+@media (min-width: 1181px) {
+  .catalog .sidebar {
+    align-self: stretch;
+    align-content: start;
+  }
+
+  .side-featured {
+    position: sticky;
+    top: 100px;
+  }
+}
+
 /* Видео */
 .video-tile {
   display: grid;
@@ -1380,6 +1493,46 @@ select.search__input {
 
 .rail > * {
   scroll-snap-align: start;
+}
+
+/* стрелки по бокам ленты, по центру фото (фото 16:10, карточка до 360px) */
+.rail-arrow {
+  position: absolute;
+  top: calc(min(360px, 82vw) * 0.3125 + 4px);
+  z-index: 3;
+  width: 54px;
+  height: 54px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  font-size: 28px;
+  transform: translateY(-50%);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+
+.rail-arrow:hover {
+  background: #fff;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.rail-arrow--prev {
+  left: -27px;
+}
+
+.rail-arrow--next {
+  right: -27px;
+}
+
+.rail-arrow.is-off {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (hover: none) {
+  .rail-arrow {
+    display: none;
+  }
 }
 
 .rail-arrows {

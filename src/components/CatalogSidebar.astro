@@ -1,8 +1,9 @@
 ---
-// Боковая колонка каталога (как в Houzez): район и районы с количеством объектов.
-// «Рекомендуемые» — отдельным блоком под списком (Recommended.astro).
+// Боковая колонка каталога (как в Houzez): район, районы с количеством объектов
+// и карусель «Рекомендуемые» (стрелки + медленная автосмена, пауза при наведении).
+import Icon from './Icon.astro';
 import { regions, type Area } from '../data/regions';
-import { objects, type Property } from '../lib/feed';
+import { formatPrice, objects, type Property } from '../lib/feed';
 import { url } from '../data/site';
 
 interface Props {
@@ -13,6 +14,12 @@ const { all, area } = Astro.props;
 const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
 const regionCount = (slug: string) => all.filter((p) => p.regionSlug === slug).length;
 const shownRegions = area ? [area.region] : regions;
+// в «Рекомендуемых» — эксклюзивы и рекомендуемые объекты региона (или всего каталога), кроме уже показанных в списке
+const scope = area ? all.filter((p) => p.regionSlug === area.region.slug && p.areaSlug !== area.slug) : all;
+const featured = scope
+  .filter((p) => p.isFeatured || p.isExclusive)
+  .sort((a, b) => b.created.localeCompare(a.created))
+  .slice(0, 6);
 ---
 
 <aside class="sidebar">
@@ -56,4 +63,85 @@ const shownRegions = area ? [area.region] : regions;
     }
   </section>
 
+  {
+    featured.length > 0 && (
+      <section class="side-card side-featured" data-side-carousel>
+        <div class="side-featured__head">
+          <h3>Рекомендуемые</h3>
+          {featured.length > 1 && (
+            <div class="side-featured__nav">
+              <button type="button" data-side-step="-1" aria-label="Предыдущий объект">‹</button>
+              <button type="button" data-side-step="1" aria-label="Следующий объект">›</button>
+            </div>
+          )}
+        </div>
+        {featured.map((p, i) => (
+          <a class="side-featured__item" href={url(`/property/${p.slug}/`)} hidden={i !== 0} data-side-item>
+            <span class="side-featured__photo">
+              <img src={p.images[0]} alt="" loading="lazy" />
+              <b>{formatPrice(p.price)}</b>
+            </span>
+            <span class="side-featured__title">{p.title}</span>
+            <span class="facts-row">
+              {p.beds > 0 && (
+                <span>
+                  <Icon name="bed" />
+                  {p.beds}
+                </span>
+              )}
+              <span>
+                <Icon name="bath" />
+                {p.baths}
+              </span>
+              <span>
+                <Icon name="area" />
+                {p.built} м²
+              </span>
+            </span>
+          </a>
+        ))}
+        {featured.length > 1 && (
+          <div class="side-featured__dots" aria-hidden="true">
+            {featured.map((_, i) => (
+              <span class:list={{ 'is-active': i === 0 }} />
+            ))}
+          </div>
+        )}
+      </section>
+    )
+  }
 </aside>
+
+<script>
+  // карусель «Рекомендуемые»: смена раз в 6,5 с; пауза при наведении, фокусе и после нажатия стрелки
+  document.querySelectorAll<HTMLElement>('[data-side-carousel]').forEach((box) => {
+    const items = Array.from(box.querySelectorAll<HTMLElement>('[data-side-item]'));
+    const dots = Array.from(box.querySelectorAll<HTMLElement>('.side-featured__dots span'));
+    if (items.length < 2) return;
+    let i = 0;
+    let paused = false;
+    let resumeAt = 0;
+    const show = (n: number) => {
+      items[i].hidden = true;
+      dots[i]?.classList.remove('is-active');
+      i = (n + items.length) % items.length;
+      items[i].hidden = false;
+      dots[i]?.classList.add('is-active');
+    };
+    box.querySelectorAll<HTMLButtonElement>('[data-side-step]').forEach((b) =>
+      b.addEventListener('click', () => {
+        show(i + Number(b.dataset.sideStep));
+        resumeAt = Date.now() + 15000; // после ручного переключения не крутим 15 с
+      }),
+    );
+    box.addEventListener('mouseenter', () => (paused = true));
+    box.addEventListener('mouseleave', () => (paused = false));
+    box.addEventListener('focusin', () => (paused = true));
+    box.addEventListener('focusout', () => (paused = false));
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce)
+      setInterval(() => {
+        if (!paused && !document.hidden && Date.now() > resumeAt) show(i + 1);
+      }, 6500);
+  });
+</script>

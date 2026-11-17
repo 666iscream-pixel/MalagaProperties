@@ -134,12 +134,10 @@ const steps = [
           <p class="eyebrow">Блог</p>
           <h2><span class="hl">Полезно</span> перед покупкой</h2>
         </div>
-        <div class="rail-arrows" data-rail-wrap-controls>
-          <button class="arrow" type="button" data-dir="-1" aria-label="Назад">‹</button>
-          <button class="arrow" type="button" data-dir="1" aria-label="Вперёд">›</button>
-        </div>
       </div>
-      <div class="rail-wrap">
+      <div class="rail-wrap" data-rail-wrap>
+        <button class="arrow rail-arrow rail-arrow--prev" type="button" data-dir="-1" aria-label="Назад">‹</button>
+        <button class="arrow rail-arrow rail-arrow--next" type="button" data-dir="1" aria-label="Вперёд">›</button>
         <div class="rail">
           {
             posts.map((p) => (

@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import SearchForm from '../components/SearchForm.astro';
 import Listing from '../components/Listing.astro';
 import CatalogSidebar from '../components/CatalogSidebar.astro';
-import Recommended from '../components/Recommended.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { getProperties } from '../lib/feed';
 import { url } from '../data/site';
@@ -25,7 +24,6 @@ const all = await getProperties();
         <Listing items={all} live />
       </section>
     </div>
-    <Recommended items={all} />
     <FinalCta />
   </main>
 </Base>
