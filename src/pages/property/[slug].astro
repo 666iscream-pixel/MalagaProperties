@@ -49,7 +49,7 @@ const details = [
 
 <Base title={`${p.type}, ${p.areaName} — ${formatPrice(p.price)}`} image={p.images[0]} type="article" description={`${p.type}, ${place}: ${p.beds} спальни, ${p.built} м². ${formatPrice(p.price)}. Номер ${p.ref}.`}>
   <main class="wrap">
-    <section class="tile" style="padding-bottom:calc(var(--pad) * .7)">
+    <section class="tile" style="padding-bottom:calc(var(--pad) * .7);overflow:visible">
       <nav class="crumbs" aria-label="Навигация">
         <a href={url('/')}>Главная</a> ›
         {p.regionSlug && <a href={url(`/#region-${p.regionSlug}`)}>{p.regionName}</a>}
@@ -83,9 +83,17 @@ const details = [
           <div class="prop-head__actions">
             <button class="round" type="button" data-fav={p.ref} title="В избранное" aria-label="В избранное"><Icon name="heart" /></button>
             <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} data-title={p.title} data-price={formatPrice(p.price)} data-href={url(`/property/${p.slug}/`)} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
-            <a class="round" href={`https://wa.me/?text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}: ${pageUrl}`)}`} target="_blank" rel="noopener" title="Отправить в WhatsApp" aria-label="Отправить в WhatsApp"><Icon name="wa" /></a>
-            <a class="round" href={`https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}`)}`} target="_blank" rel="noopener" title="Отправить в Telegram" aria-label="Отправить в Telegram"><Icon name="tg" /></a>
-            <button class="round" type="button" data-share={pageUrl} title="Поделиться или скопировать ссылку" aria-label="Поделиться"><Icon name="share" /></button>
+            <div class="share" data-share-wrap>
+              <button class="round" type="button" data-share-toggle aria-haspopup="true" aria-expanded="false" title="Поделиться" aria-label="Поделиться"><Icon name="share" /></button>
+              <div class="share__menu" data-share-menu hidden>
+                <a href={`https://wa.me/?text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}: ${pageUrl}`)}`} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
+                <a href={`https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}`)}`} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
+                <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}`} target="_blank" rel="noopener"><Icon name="facebook" />Facebook</a>
+                <a href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(p.title)}`} target="_blank" rel="noopener"><Icon name="x" />X (Twitter)</a>
+                <a href={`mailto:?subject=${encodeURIComponent(p.title)}&body=${encodeURIComponent(`${p.title}, ${formatPrice(p.price)}\n${pageUrl}`)}`}><Icon name="mail" />Email</a>
+                <button type="button" data-copy-link={pageUrl}><Icon name="link" /><span>Скопировать ссылку</span></button>
+              </div>
+            </div>
           </div>
         </div>
       </div>

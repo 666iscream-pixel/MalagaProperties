@@ -638,9 +638,6 @@
       <short_description lang="ru">Пентхаус в продаже, Los Boliches, Fuengirola</short_description>
       <long_description lang="ru">Пентхаус 151 м² в районе Los Boliches, Fuengirola: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, рядом с пляжем, панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1011</reference>
@@ -960,9 +957,6 @@
       <short_description lang="ru">Квартира на первом этаже в продаже, La Cala del Moral, Rincón de la Victoria</short_description>
       <long_description lang="ru">Квартира на первом этаже 100 м² в районе La Cala del Moral, Rincón de la Victoria: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с пляжем, вид на горы. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1016</reference>
@@ -1157,9 +1151,6 @@
       <short_description lang="ru">Пентхаус в продаже, Golden Mile, Marbella</short_description>
       <long_description lang="ru">Пентхаус 94 м² в районе Golden Mile, Marbella: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: с мебелью, рядом с гольф-полем, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1019</reference>
@@ -1354,9 +1345,6 @@
       <short_description lang="ru">Пентхаус в продаже, Puerto Banús, Marbella</short_description>
       <long_description lang="ru">Пентхаус 109 м² в районе Puerto Banús, Marbella: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, панорамный вид, с мебелью. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1022</reference>
@@ -1418,9 +1406,6 @@
       <short_description lang="ru">Квартира на первом этаже в продаже, Puerto Banús, Marbella</short_description>
       <long_description lang="ru">Квартира на первом этаже 84 м² в районе Puerto Banús, Marbella: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: панорамный вид. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1023</reference>
@@ -1484,9 +1469,6 @@
       <short_description lang="ru">Таунхаус в продаже, Puerto Banús, Marbella</short_description>
       <long_description lang="ru">Таунхаус 151 м² в районе Puerto Banús, Marbella: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, панорамный вид, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1024</reference>
@@ -1748,9 +1730,6 @@
       <short_description lang="ru">Пентхаус в продаже, New Golden Mile, Estepona</short_description>
       <long_description lang="ru">Пентхаус 110 м² в районе New Golden Mile, Estepona: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1028</reference>
@@ -1812,9 +1791,6 @@
       <short_description lang="ru">Таунхаус в продаже, San Pedro de Alcántara, Marbella</short_description>
       <long_description lang="ru">Таунхаус 191 м² в районе San Pedro de Alcántara, Marbella: 3 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1029</reference>
@@ -2201,9 +2177,6 @@
       <short_description lang="ru">Квартира в продаже, La Quinta, Benahavís</short_description>
       <long_description lang="ru">Квартира 65 м² в районе La Quinta, Benahavís: 2 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, с мебелью, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1035</reference>
@@ -2269,9 +2242,6 @@
       <short_description lang="ru">Вилла в продаже, La Quinta, Benahavís</short_description>
       <long_description lang="ru">Вилла 444 м² в районе La Quinta, Benahavís: 6 спален, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: вид на море, рядом с пляжем. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
   <property>
     <reference>MC-1036</reference>
@@ -3221,8 +3191,5 @@
       <short_description lang="ru">Таунхаус в продаже, Centro, Vélez-Málaga</short_description>
       <long_description lang="ru">Таунхаус 132 м² в районе Centro, Vélez-Málaga: 4 спальни, светлые комнаты и продуманная планировка. Рядом магазины, рестораны и транспорт; до моря и центра несколько минут. Особенности: рядом с гольф-полем, вид на море, новый объект. Пример описания для прототипа — на рабочем сайте здесь будет текст из CRM, переведённый на русский.</long_description>
     </descriptions>
-    <links>
-      <link lang="all" type="virtualtour" url="https://www.inmobalia.com/">Виртуальный тур</link>
-    </links>
   </property>
 </properties>

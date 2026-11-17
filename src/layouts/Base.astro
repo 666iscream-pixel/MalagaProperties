@@ -116,7 +116,7 @@ const org = {
             <Icon name="heart" />
             <span class="nav__count" data-fav-count hidden>0</span>
           </a>
-          <a class="nav__icon" href={url('/compare/')} aria-label="Сравнение" title="Сравнение">
+          <a class="nav__icon" href={url('/compare/')} data-cmp-toggle aria-label="Сравнение" title="Сравнение">
             <Icon name="compare" />
             <span class="nav__count" data-cmp-head hidden>0</span>
           </a>
@@ -180,7 +180,7 @@ const org = {
       </div>
     </footer>
 
-    <a class="sticky-wa" href={wa(hello)} target="_blank" rel="noopener" data-expand aria-label="Написать в WhatsApp">
+    <a class="sticky-wa" href={wa(hello)} target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
       <Icon name="wa" /><span>Написать в WhatsApp</span>
     </a>
     <nav class="mobile-bar" aria-label="Связаться">
@@ -190,9 +190,6 @@ const org = {
       <button type="button" data-cmp-toggle><Icon name="compare" />Сравнение<span class="nav__count" data-cmp-mob hidden>0</span></button>
     </nav>
     <aside class="cmp" data-cmp hidden aria-label="Сравнение объектов">
-      <button class="cmp__tab" type="button" data-cmp-toggle aria-label="Открыть сравнение">
-        <Icon name="compare" /><span data-cmp-count>0</span>
-      </button>
       <div class="cmp__panel">
         <div class="cmp__head">
           <b>Сравнение <span class="muted">(<span data-cmp-count>0</span> из 4)</span></b>
@@ -331,11 +328,16 @@ const org = {
           if (adding) document.querySelector('[data-cmp]')?.classList.add('is-open');
           return;
         }
-        if (t.closest('[data-cmp-toggle]')) {
+        const cmpToggle = t.closest<HTMLElement>('[data-cmp-toggle]');
+        if (cmpToggle) {
+          e.preventDefault();
           document.querySelector('[data-cmp]')?.classList.toggle('is-open');
           sync();
           return;
         }
+        // клик мимо панели сравнения сворачивает её
+        const cmpPanel = document.querySelector('[data-cmp]');
+        if (cmpPanel?.classList.contains('is-open') && !cmpPanel.contains(t)) cmpPanel.classList.remove('is-open');
         if (t.closest('[data-cmp-go].is-disabled')) {
           e.preventDefault();
           return;
@@ -344,35 +346,32 @@ const org = {
           write(KEY.compare, []);
           return;
         }
-        const share = t.closest<HTMLElement>('[data-share]');
-        if (share) {
-          e.preventDefault();
-          const link = share.dataset.share || location.href;
-          if (navigator.share) navigator.share({ title: document.title, url: link }).catch(() => {});
-          else
-            navigator.clipboard?.writeText(link).then(() => {
-              share.setAttribute('data-copied', '');
-              setTimeout(() => share.removeAttribute('data-copied'), 1600);
-            });
+        // меню «Поделиться»: открыть/закрыть, копирование ссылки
+        const shareToggle = t.closest<HTMLElement>('[data-share-toggle]');
+        document.querySelectorAll<HTMLElement>('[data-share-menu]').forEach((m) => {
+          if (!shareToggle || !m.closest('[data-share-wrap]')?.contains(shareToggle)) m.hidden = true;
+        });
+        if (shareToggle) {
+          const menu = shareToggle.closest('[data-share-wrap]')?.querySelector<HTMLElement>('[data-share-menu]');
+          if (menu) {
+            menu.hidden = !menu.hidden;
+            shareToggle.setAttribute('aria-expanded', String(!menu.hidden));
+          }
+          return;
+        }
+        const copy = t.closest<HTMLElement>('[data-copy-link]');
+        if (copy) {
+          const label = copy.querySelector('span');
+          navigator.clipboard?.writeText(copy.dataset.copyLink || location.href).then(() => {
+            if (label) label.textContent = 'Ссылка скопирована';
+            setTimeout(() => label && (label.textContent = 'Скопировать ссылку'), 1800);
+          });
         }
       });
       document.addEventListener('mc:store', sync);
       document.addEventListener('mc:sync', sync);
       window.addEventListener('storage', sync);
       sync();
-
-      // кнопка WhatsApp на компьютере: первое нажатие раскрывает, второе открывает чат
-      const expand = document.querySelector<HTMLElement>('[data-expand]');
-      if (expand) {
-        let timer = 0;
-        expand.addEventListener('click', (e) => {
-          if (expand.classList.contains('is-open')) return;
-          e.preventDefault();
-          expand.classList.add('is-open');
-          clearTimeout(timer);
-          timer = window.setTimeout(() => expand.classList.remove('is-open'), 5000);
-        });
-      }
 
       // меню на планшетах и телефонах
       const burger = document.querySelector('[data-burger]');

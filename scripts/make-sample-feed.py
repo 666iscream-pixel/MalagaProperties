@@ -161,9 +161,7 @@ def main():
             # русский текст на рабочем сайте появится через автоперевод; здесь — сразу, для превью
             sub(d, 'short_description', f'{t_ru} в продаже, {sub_area}, {city}', lang='ru')
             sub(d, 'long_description', describe(t_ru, beds, m2, sub_area, city, [x[0] for x in opts]), lang='ru')
-            if random.random() < 0.3:
-                links = sub(p, 'links')
-                sub(links, 'link', 'Виртуальный тур', lang='all', type='virtualtour', url='https://www.inmobalia.com/')
+            random.random()  # раньше здесь добавлялся выдуманный виртуальный тур; вызов оставлен, чтобы данные не менялись
     ET.indent(root)
     out = ROOT / 'data' / 'sample-feed.xml'
     ET.ElementTree(root).write(out, encoding='utf-8', xml_declaration=True)
