@@ -3,7 +3,7 @@ import '@fontsource-variable/montserrat';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import { regions } from '../data/regions';
-import { site, url, wa, tg, tel } from '../data/site';
+import { site, url, wa, tel } from '../data/site';
 
 interface Props {
   title: string;
@@ -85,19 +85,10 @@ const org = {
           <a class="nav__rent" href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
         </nav>
         <div class="nav__side">
-          <div class="phone" data-phone>
-            <a class="nav__phone" href={tel} data-phone-toggle aria-haspopup="true" aria-expanded="false">
-              <Icon name="phone" />
-              <span>{site.phone}</span>
-            </a>
-            <div class="phone__menu" data-phone-menu hidden>
-              <p class="phone__num">{site.phone}</p>
-              <button class="phone__item" type="button" data-phone-copy><Icon name="link" /><span>Скопировать номер</span></button>
-              <a class="phone__item" href={tel}><Icon name="phone" />Позвонить</a>
-              <a class="phone__item" href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
-              <a class="phone__item" href={tg(hello)} target="_blank" rel="noopener"><Icon name="tg" />Telegram</a>
-            </div>
-          </div>
+          <a class="nav__phone" href={tel} aria-label={`Позвонить: ${site.phone}`}>
+            <Icon name="phone" />
+            <span>{site.phone}</span>
+          </a>
           <a class="nav__icon" href={url('/favorites/')} aria-label="Избранное" title="Избранное">
             <Icon name="heart" />
             <span class="nav__count" data-fav-count hidden>0</span>
@@ -523,32 +514,6 @@ const org = {
           if (e.key === 'Escape') close();
           if (e.key === 'ArrowRight') show(idx + 1);
           if (e.key === 'ArrowLeft') show(idx - 1);
-        });
-      }
-
-      // телефон в шапке: на компьютере звонок по ссылке tel: обычно не срабатывает,
-      // поэтому показываем меню с номером, копированием и мессенджерами; на телефоне — сразу звонок
-      const phone = document.querySelector<HTMLElement>('[data-phone]');
-      if (phone) {
-        const btn = phone.querySelector<HTMLElement>('[data-phone-toggle]')!;
-        const menu = phone.querySelector<HTMLElement>('[data-phone-menu]')!;
-        const desktop = window.matchMedia('(hover: hover) and (pointer: fine)');
-        btn.addEventListener('click', (e) => {
-          if (!desktop.matches) return;
-          e.preventDefault();
-          menu.hidden = !menu.hidden;
-          btn.setAttribute('aria-expanded', String(!menu.hidden));
-        });
-        document.addEventListener('click', (e) => {
-          if (!phone.contains(e.target as Node)) menu.hidden = true;
-        });
-        const copyBtn = phone.querySelector<HTMLElement>('[data-phone-copy]');
-        copyBtn?.addEventListener('click', () => {
-          const label = copyBtn.querySelector('span')!;
-          navigator.clipboard?.writeText(phone.querySelector('.phone__num')!.textContent || '').then(() => {
-            label.textContent = 'Номер скопирован';
-            setTimeout(() => (label.textContent = 'Скопировать номер'), 1800);
-          });
         });
       }
 
