@@ -53,7 +53,15 @@ const short = p.description.length > 220 ? `${p.description.slice(0, p.descripti
       {p.isExclusive && <span class="badge">Эксклюзив</span>}
       {p.isNew && <span class="badge badge--light">Новое</span>}
     </div>
-    <span class="badge badge--dark card__photos"><Icon name="photo" />{p.images.length}</span>
+    {
+      p.images.length > 1 && (
+        <>
+          <button class="card__nav card__nav--prev" type="button" data-card-step="-1" aria-label="Предыдущее фото">‹</button>
+          <button class="card__nav card__nav--next" type="button" data-card-step="1" aria-label="Следующее фото">›</button>
+        </>
+      )
+    }
+    <span class="badge badge--dark card__photos"><Icon name="photo" /><span data-card-count>{p.images.length}</span></span>
     <div class="card__tools">
       <button class="round" type="button" data-quick aria-label="Быстрый просмотр" title="Развернуть">
         <Icon name="expand" />
