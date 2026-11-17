@@ -427,13 +427,55 @@ main.wrap {
   display: none;
 }
 
-.langs--drawer {
-  margin-top: 16px;
-  font-size: 15px;
+/* переключатель языка в шапке — только на телефоне (на компьютере он в верхней полосе) */
+.mlang {
+  position: relative;
+  display: none;
 }
 
-.langs--drawer .langs__item.is-soon {
-  background: var(--page);
+.mlang__btn {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: #fff;
+  cursor: pointer;
+}
+
+.mlang__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  display: grid;
+  min-width: 140px;
+  padding: 6px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+.mlang__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.mlang__item.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.mlang__item.is-soon {
+  color: var(--muted);
+}
+
+.mlang__item small {
+  font-size: 11px;
+  font-weight: 500;
 }
 
 /* Первый экран */
@@ -3047,9 +3089,22 @@ select.search__input {
     inset: 68px 0 0;
   }
 
-  .nav__side .btn,
-  .nav__side .nav__icon:nth-child(2) {
+  .nav__side .btn {
     display: none;
+  }
+
+  .mlang {
+    display: block;
+  }
+
+  .nav__side {
+    gap: 6px;
+  }
+
+  .nav__icon,
+  .burger {
+    width: 40px;
+    height: 40px;
   }
 
   .hero {
@@ -3057,9 +3112,71 @@ select.search__input {
     padding-top: 120px;
   }
 
-  .search__row--top,
-  .search__row--bottom {
-    grid-template-columns: 1fr;
+  /* телефон: поля в два столбца в удобном порядке, кнопка «Найти» в конце */
+  .search {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .search__row {
+    display: contents;
+  }
+
+  .search [name='q'] {
+    order: 1;
+    grid-column: 1 / -1;
+  }
+
+  .search [name='region'] {
+    order: 2;
+  }
+
+  .search [name='type'] {
+    order: 3;
+  }
+
+  .search [name='beds'] {
+    order: 4;
+  }
+
+  .search__toggle-m {
+    order: 5;
+  }
+
+  .search [name='area'] {
+    order: 6;
+  }
+
+  .search [name='baths'] {
+    order: 7;
+  }
+
+  .search [name='m2'] {
+    order: 8;
+  }
+
+  .search [name='m2max'] {
+    order: 9;
+  }
+
+  .search [name='m2'],
+  .search [name='m2max'] {
+    padding: 0 10px;
+    font-size: 14px;
+  }
+
+  .search .price-range {
+    order: 10;
+    grid-column: 1 / -1;
+  }
+
+  .search .checks {
+    order: 11;
+    grid-column: 1 / -1;
+  }
+
+  .search__btn {
+    order: 12;
+    grid-column: 1 / -1;
   }
 
   .search:not(.is-expanded) .m-extra {
@@ -3100,27 +3217,7 @@ select.search__input {
     border-radius: 20px 20px 0 0;
   }
 
-  .mobile-bar {
-    grid-template-columns: repeat(4, 1fr);
-  }
 
-  .mobile-bar button {
-    position: relative;
-    display: grid;
-    justify-items: center;
-    gap: 3px;
-    padding: 9px 0;
-    border: 0;
-    border-left: 1px solid #ececf0;
-    background: none;
-    font-size: 12px;
-    font-weight: 500;
-  }
-
-  .mobile-bar .nav__count {
-    top: 2px;
-    right: calc(50% - 22px);
-  }
 
   .areas {
     grid-template-columns: 1fr;
@@ -3180,7 +3277,7 @@ select.search__input {
     left: 0;
     z-index: 50;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     padding-bottom: env(safe-area-inset-bottom);
     border-top: 1px solid var(--line);
     background: rgba(255, 255, 255, 0.96);

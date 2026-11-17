@@ -120,6 +120,23 @@ const org = {
             <Icon name="compare" />
             <span class="nav__count" data-cmp-head hidden>0</span>
           </a>
+          <div class="mlang" data-mlang>
+            <button class="nav__icon mlang__btn" type="button" data-mlang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Язык сайта">RU</button>
+            <div class="mlang__menu" data-mlang-menu hidden>
+              {
+                langs.map((l) =>
+                  l.on ? (
+                    <span class="mlang__item is-active">{l.code}</span>
+                  ) : (
+                    <span class="mlang__item is-soon">
+                      {l.code}
+                      <small>скоро</small>
+                    </span>
+                  ),
+                )
+              }
+            </div>
+          </div>
           <a class="btn nav__cta" href={wa('Здравствуйте! Помогите подобрать объект.')} target="_blank" rel="noopener">Подобрать объект</a>
           <button class="burger" type="button" aria-label="Меню" aria-expanded="false" data-burger><Icon name="menu" /></button>
         </div>
@@ -129,9 +146,6 @@ const org = {
         <a href={url('/favorites/')}>Избранное</a>
         <a href={url('/compare/')}>Сравнение</a>
         <a href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
-        <div class="langs langs--drawer" role="group" aria-label="Язык сайта">
-          {langs.map((l) => <span class:list={['langs__item', l.on ? 'is-active' : 'is-soon']}>{l.code}</span>)}
-        </div>
       </nav>
     </header>
 
@@ -187,7 +201,6 @@ const org = {
       <a href={tel}><Icon name="phone" />Позвонить</a>
       <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
       <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
-      <button type="button" data-cmp-toggle><Icon name="compare" />Сравнение<span class="nav__count" data-cmp-mob hidden>0</span></button>
     </nav>
     <div class="qv" data-qv hidden role="dialog" aria-modal="true" aria-label="Быстрый просмотр объекта">
       <div class="qv__box">
@@ -275,7 +288,7 @@ const org = {
           b.classList.toggle('is-on', on);
           b.setAttribute('aria-pressed', String(on));
         });
-        document.querySelectorAll<HTMLElement>('[data-cmp-head], [data-cmp-mob]').forEach((el) => {
+        document.querySelectorAll<HTMLElement>('[data-cmp-head]').forEach((el) => {
           el.textContent = String(cmp.length);
           el.hidden = cmp.length === 0;
         });
@@ -476,6 +489,20 @@ const org = {
           if (e.key === 'Escape') close();
           if (e.key === 'ArrowRight') show(idx + 1);
           if (e.key === 'ArrowLeft') show(idx - 1);
+        });
+      }
+
+      // переключатель языка в шапке на телефоне
+      const mlang = document.querySelector<HTMLElement>('[data-mlang]');
+      if (mlang) {
+        const btn = mlang.querySelector<HTMLElement>('[data-mlang-toggle]')!;
+        const menu = mlang.querySelector<HTMLElement>('[data-mlang-menu]')!;
+        btn.addEventListener('click', () => {
+          menu.hidden = !menu.hidden;
+          btn.setAttribute('aria-expanded', String(!menu.hidden));
+        });
+        document.addEventListener('click', (e) => {
+          if (!mlang.contains(e.target as Node)) menu.hidden = true;
         });
       }
 
