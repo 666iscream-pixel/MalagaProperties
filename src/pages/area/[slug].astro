@@ -39,7 +39,7 @@ const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
           <p class="eyebrow">Регион {area.region.name}</p>
           <h2><span class="hl">Соседние</span> районы</h2>
         </div>
-        <a class="btn btn--ghost" href={url(`/search/?loc=r:${area.region.slug}`)}>Все объекты региона →</a>
+        <a class="btn btn--ghost" href={url(`/search/?region=${area.region.slug}`)}>Все объекты региона →</a>
       </div>
       <div class="areas areas--row">
         {

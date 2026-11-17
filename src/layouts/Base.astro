@@ -10,7 +10,7 @@ interface Props {
   description?: string;
   active?: string;
 }
-const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Подбор объектов и сопровождение сделки на русском языке.', active } = Astro.props;
+const { title, description = 'Покупка недвижимости на Коста-дель-Соль: Малага, Марбелья, Нерха. Подбор объектов, проверка документов и сопровождение сделки.', active } = Astro.props;
 const fullTitle = title.includes('Malaga Community') ? title : `${title} — Malaga Community`;
 
 const links = [
@@ -58,7 +58,8 @@ const hello = 'Здравствуйте! Интересует покупка н�
       </div>
       <nav class="drawer" data-drawer aria-label="Меню">
         {links.map((l) => <a href={l.href}>{l.label}</a>)}
-        <a href={url('/favorites/')}>Избранное и сравнение</a>
+        <a href={url('/favorites/')}>Избранное</a>
+        <a href={url('/compare/')}>Сравнение</a>
         <a href={site.rentUrl} target="_blank" rel="noopener">Аренда ↗</a>
       </nav>
     </header>
@@ -70,7 +71,7 @@ const hello = 'Здравствуйте! Интересует покупка н�
         <div class="footer__grid">
           <div class="footer__brand">
             <a href={url('/')}><img src={url('/img/logo-full.png')} alt="Malaga Community" width="900" height="449" loading="lazy" /></a>
-            <p>Покупка недвижимости на Коста-дель-Соль: подбор объектов, проверка документов и сопровождение сделки на русском языке.</p>
+            <p>Покупка недвижимости на Коста-дель-Соль: подбор объектов, проверка документов и сопровождение сделки.</p>
           </div>
           {
             regions.map((r) => (
@@ -116,15 +117,23 @@ const hello = 'Здравствуйте! Интересует покупка н�
       <a href={wa(hello)} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>
       <a class="is-accent" href={url('/favorites/')}><Icon name="heart" />Избранное</a>
     </nav>
-    <div class="compare-bar" data-compare-bar hidden>
-      <div class="compare-bar__thumbs" data-compare-thumbs></div>
-      <div class="compare-bar__text">
-        <b>Сравнение</b>
-        <span><span data-compare-count>0</span> из 4 объектов</span>
+    <aside class="cmp" data-cmp hidden aria-label="Сравнение объектов">
+      <button class="cmp__tab" type="button" data-cmp-toggle aria-label="Открыть сравнение">
+        <Icon name="compare" /><span data-cmp-count>0</span>
+      </button>
+      <div class="cmp__panel">
+        <div class="cmp__head">
+          <b>Сравнение <span class="muted">(<span data-cmp-count>0</span> из 4)</span></b>
+          <button class="cmp__close" type="button" data-cmp-toggle aria-label="Свернуть">×</button>
+        </div>
+        <ul class="cmp__list" data-cmp-list></ul>
+        <p class="cmp__hint muted" data-cmp-hint>Добавьте ещё хотя бы один объект, чтобы сравнить.</p>
+        <div class="cmp__actions">
+          <a class="btn" href={url('/compare/')} data-cmp-go>Сравнить</a>
+          <button class="btn btn--ghost" type="button" data-compare-clear>Очистить</button>
+        </div>
       </div>
-      <a class="btn btn--sm" href={url('/favorites/#compare')}>Сравнить</a>
-      <button class="compare-bar__clear" type="button" data-compare-clear aria-label="Очистить сравнение" title="Очистить">×</button>
-    </div>
+    </aside>
 
     <script>
       // избранное и сравнение без регистрации: хранятся в браузере посетителя
@@ -143,14 +152,16 @@ const hello = 'Здравствуйте! Интересует покупка н�
         document.dispatchEvent(new CustomEvent('mc:store'));
       };
 
-      // миниатюры для плашки сравнения: ref → фото
-      const readMap = (): Record<string, string> => {
+      // данные для панели сравнения: ref → фото, название, цена, ссылка
+      type Meta = { img?: string; title?: string; price?: string; href?: string };
+      const readMap = (): Record<string, Meta> => {
         try {
-          return JSON.parse(localStorage.getItem('mc-compare-img') || '{}');
+          return JSON.parse(localStorage.getItem('mc-compare-meta') || '{}');
         } catch {
           return {};
         }
       };
+      let metaLoading = false;
       const sync = () => {
         const fav = read(KEY.fav);
         const cmp = read(KEY.compare);
@@ -169,24 +180,41 @@ const hello = 'Здравствуйте! Интересует покупка н�
           count.textContent = String(fav.length);
           count.hidden = fav.length === 0;
         }
-        const bar = document.querySelector<HTMLElement>('[data-compare-bar]');
-        const onFavPage = location.pathname.includes('/favorites');
-        if (bar) {
-          bar.hidden = cmp.length === 0 || onFavPage;
-          const c = bar.querySelector('[data-compare-count]');
-          if (c) c.textContent = String(cmp.length);
-          const imgs = readMap();
-          const thumbs = bar.querySelector('[data-compare-thumbs]');
-          if (thumbs) {
-            thumbs.innerHTML = '';
-            for (const ref of cmp) {
-              if (!imgs[ref]) continue;
-              const i = document.createElement('img');
-              i.src = imgs[ref] || '';
-              i.alt = '';
-              thumbs.appendChild(i);
-            }
+        // панель сравнения
+        const panel = document.querySelector<HTMLElement>('[data-cmp]');
+        if (panel) {
+          const meta = readMap();
+          // объекты, добавленные без данных (например, до обновления сайта): подтягиваем из каталога
+          if (cmp.some((r) => !meta[r]?.title) && !metaLoading) {
+            metaLoading = true;
+            fetch(`${document.body.dataset.base || ''}/data/properties.json`)
+              .then((r) => r.json())
+              .then((all: { ref: string; img: string; title: string; priceText: string; href: string }[]) => {
+                const m = readMap();
+                for (const x of all) if (cmp.includes(x.ref)) m[x.ref] = { img: x.img, title: x.title, price: x.priceText, href: x.href };
+                try {
+                  localStorage.setItem('mc-compare-meta', JSON.stringify(m));
+                } catch {}
+                sync();
+              })
+              .catch(() => {});
           }
+          panel.hidden = cmp.length === 0 || location.pathname.includes('/compare');
+          panel.querySelectorAll('[data-cmp-count]').forEach((el) => (el.textContent = String(cmp.length)));
+          const list = panel.querySelector('[data-cmp-list]')!;
+          list.innerHTML = '';
+          for (const ref of cmp) {
+            const m = meta[ref] || {};
+            const li = document.createElement('li');
+            li.className = 'cmp__item';
+            li.innerHTML = `<a href="${m.href || '#'}"><img src="${m.img || ''}" alt=""><span><b></b><small></small></span></a><button type="button" class="cmp__remove" data-compare="${ref}" aria-label="Убрать">×</button>`;
+            li.querySelector('b')!.textContent = m.title || ref;
+            li.querySelector('small')!.textContent = m.price || '';
+            list.appendChild(li);
+          }
+          const hint = panel.querySelector<HTMLElement>('[data-cmp-hint]');
+          if (hint) hint.hidden = cmp.length >= 2;
+          panel.querySelector('[data-cmp-go]')?.classList.toggle('is-disabled', cmp.length < 2);
         }
       };
 
@@ -205,16 +233,30 @@ const hello = 'Здравствуйте! Интересует покупка н�
           e.preventDefault();
           const list = read(KEY.compare);
           const id = cmp.dataset.compare!;
-          const img = cmp.dataset.img || cmp.closest<HTMLElement>('[data-card]')?.dataset.img || '';
-          if (img) {
+          if (cmp.dataset.title) {
             const map = readMap();
-            map[id] = img;
+            map[id] = { img: cmp.dataset.img, title: cmp.dataset.title, price: cmp.dataset.price, href: cmp.dataset.href };
             try {
-              localStorage.setItem('mc-compare-img', JSON.stringify(map));
+              localStorage.setItem('mc-compare-meta', JSON.stringify(map));
             } catch {}
           }
-          if (list.includes(id)) write(KEY.compare, list.filter((x) => x !== id));
-          else write(KEY.compare, [...list, id].slice(-4));
+          const adding = !list.includes(id);
+          if (!adding) write(KEY.compare, list.filter((x) => x !== id));
+          else if (list.length >= 4) {
+            alert('Сравнить можно до 4 объектов. Уберите один из списка.');
+            document.querySelector('[data-cmp]')?.classList.add('is-open');
+            return;
+          } else write(KEY.compare, [...list, id]);
+          // как в Houzez: при добавлении панель выезжает справа
+          if (adding) document.querySelector('[data-cmp]')?.classList.add('is-open');
+          return;
+        }
+        if (t.closest('[data-cmp-toggle]')) {
+          document.querySelector('[data-cmp]')?.classList.toggle('is-open');
+          return;
+        }
+        if (t.closest('[data-cmp-go].is-disabled')) {
+          e.preventDefault();
           return;
         }
         if (t.closest('[data-compare-clear]')) {

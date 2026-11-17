@@ -1,14 +1,14 @@
 ---
-// Поиск как в Houzez: где, тип, спальни + ползунок цены «от — до» и «Ещё фильтры».
-// Форма отправляет параметры на /search/; на странице поиска фильтрует список сразу.
+// Поиск по схеме Houzez demo13: широкая белая полоса,
+// 1) текст + регион + район + тип; 2) спальни, ванные, площадь от/до, кнопка; 3) диапазон цены ползунком.
 import Icon from './Icon.astro';
 import { regions } from '../data/regions';
 import { url } from '../data/site';
 
 interface Props {
-  flat?: boolean;
+  extras?: boolean; // галочки особенностей (на странице каталога)
 }
-const { flat = false } = Astro.props;
+const { extras = false } = Astro.props;
 
 const types = [
   ['Apartment', 'Квартира'],
@@ -18,7 +18,7 @@ const types = [
   ['Town House', 'Таунхаус'],
   ['Villa', 'Вилла'],
 ];
-const extras = [
+const features = [
   ['sea', 'Вид на море'],
   ['beach', 'Рядом с пляжем'],
   ['pool', 'Бассейн'],
@@ -31,90 +31,83 @@ const PRICE_MAX = 4000000;
 const PRICE_STEP = 50000;
 ---
 
-<form class:list={['search', { 'search--flat': flat }]} action={url('/search/')} method="get" data-search>
-  <div class="search__row">
-    <label class="field">
-      <span>Где</span>
-      <select name="loc">
-        <option value="">Все регионы</option>
-        {
-          regions.map((r) => (
-            <optgroup label={r.name}>
-              <option value={`r:${r.slug}`}>Весь регион {r.name}</option>
-              {r.areas.map((a) => (
-                <option value={`a:${a.slug}`}>{a.name}</option>
-              ))}
-            </optgroup>
-          ))
-        }
-      </select>
-    </label>
-    <label class="field">
-      <span>Тип</span>
-      <select name="type">
-        <option value="">Любой</option>
-        {types.map(([v, l]) => <option value={v}>{l}</option>)}
-      </select>
-    </label>
-    <label class="field">
-      <span>Спальни</span>
-      <select name="beds">
-        <option value="">Любое число</option>
-        {[1, 2, 3, 4, 5].map((n) => <option value={n}>от {n}</option>)}
-      </select>
-    </label>
-    <button class="btn" type="submit"><Icon name="search" />Найти</button>
-  </div>
-
-  <div class="search__row search__row--price">
-    <div class="price-range" data-range data-max={PRICE_MAX}>
-      <div class="price-range__head">
-        <span>Цена</span>
-        <b data-range-label>Любая</b>
-      </div>
-      <div class="price-range__track">
-        <span class="price-range__fill" data-range-fill></span>
-        <input type="range" min="0" max={PRICE_MAX} step={PRICE_STEP} value="0" data-range-min aria-label="Цена от" />
-        <input type="range" min="0" max={PRICE_MAX} step={PRICE_STEP} value={PRICE_MAX} data-range-max aria-label="Цена до" />
-      </div>
-      <input type="hidden" name="min" value="" data-range-min-out />
-      <input type="hidden" name="max" value="" data-range-max-out />
-    </div>
-    <button class="search__toggle" type="button" data-more-toggle aria-expanded="false">Ещё фильтры</button>
-  </div>
-
-  <div class="search__more" data-more hidden>
-    <label class="field">
-      <span>Ванные</span>
-      <select name="baths">
-        <option value="">Любое число</option>
-        {[1, 2, 3, 4].map((n) => <option value={n}>от {n}</option>)}
-      </select>
-    </label>
-    <label class="field">
-      <span>Площадь от, м²</span>
-      <input name="m2" type="number" min="0" step="10" inputmode="numeric" placeholder="Например, 80" />
-    </label>
-    <label class="field">
-      <span>Номер объекта</span>
-      <input name="ref" type="text" placeholder="MC-1001" />
-    </label>
-    <div class="checks">
+<form class="search" action={url('/search/')} method="get" data-search>
+  <div class="search__row search__row--top">
+    <input class="search__input search__input--wide" name="q" type="search" placeholder="Город, район или номер объекта" aria-label="Поиск" />
+    <select class="search__input" name="region" aria-label="Регион" data-region-select>
+      <option value="">Все регионы</option>
+      {regions.map((r) => <option value={r.slug}>{r.name}</option>)}
+    </select>
+    <select class="search__input" name="area" aria-label="Район" data-area-select>
+      <option value="">Все районы</option>
       {
-        extras.map(([v, l]) => (
+        regions.map((r) =>
+          r.areas.map((a) => (
+            <option value={a.slug} data-region={r.slug}>
+              {a.name}
+            </option>
+          )),
+        )
+      }
+    </select>
+    <select class="search__input" name="type" aria-label="Тип">
+      <option value="">Все типы</option>
+      {types.map(([v, l]) => <option value={v}>{l}</option>)}
+    </select>
+  </div>
+
+  <div class="search__row search__row--bottom">
+    <select class="search__input" name="beds" aria-label="Спальни">
+      <option value="">Спальни</option>
+      {[1, 2, 3, 4, 5].map((n) => <option value={n}>от {n}</option>)}
+    </select>
+    <select class="search__input" name="baths" aria-label="Ванные">
+      <option value="">Ванные</option>
+      {[1, 2, 3, 4].map((n) => <option value={n}>от {n}</option>)}
+    </select>
+    <input class="search__input" name="m2" type="number" min="0" step="10" inputmode="numeric" placeholder="Мин. площадь, м²" aria-label="Минимальная площадь" />
+    <input class="search__input" name="m2max" type="number" min="0" step="10" inputmode="numeric" placeholder="Макс. площадь, м²" aria-label="Максимальная площадь" />
+    <button class="btn search__btn" type="submit"><Icon name="search" />Найти</button>
+  </div>
+
+  <div class="price-range" data-range data-max={PRICE_MAX}>
+    <p class="price-range__head">
+      <b>Цена</b>
+      <span>›</span>
+      <span data-range-from>0 €</span>
+      <span>›</span>
+      <span data-range-to>4 млн €</span>
+    </p>
+    <div class="price-range__track">
+      <span class="price-range__fill" data-range-fill></span>
+      <input type="range" min="0" max={PRICE_MAX} step={PRICE_STEP} value="0" data-range-min aria-label="Цена от" />
+      <input type="range" min="0" max={PRICE_MAX} step={PRICE_STEP} value={PRICE_MAX} data-range-max aria-label="Цена до" />
+    </div>
+    <input type="hidden" name="min" value="" data-range-min-out />
+    <input type="hidden" name="max" value="" data-range-max-out />
+  </div>
+
+  {
+    extras && (
+      <div class="checks">
+        {features.map(([v, l]) => (
           <label class="check">
             <input type="checkbox" name="f" value={v} />
             {l}
           </label>
-        ))
-      }
-    </div>
-  </div>
+        ))}
+      </div>
+    )
+  }
 </form>
 
 <script>
   const money = (n: number) =>
-    n >= 1000000 ? `${(n / 1000000).toLocaleString('ru-RU', { maximumFractionDigits: 2 })} млн €` : `${Math.round(n / 1000)} тыс. €`;
+    n >= 1000000
+      ? `${(n / 1000000).toLocaleString('ru-RU', { maximumFractionDigits: 2 })} млн €`
+      : n === 0
+        ? '0 €'
+        : `${Math.round(n / 1000)} тыс. €`;
 
   document.querySelectorAll<HTMLFormElement>('[data-search]').forEach((form) => {
     const params = new URLSearchParams(location.search);
@@ -125,7 +118,8 @@ const PRICE_STEP = 50000;
     const loOut = range.querySelector<HTMLInputElement>('[data-range-min-out]')!;
     const hiOut = range.querySelector<HTMLInputElement>('[data-range-max-out]')!;
     const fill = range.querySelector<HTMLElement>('[data-range-fill]')!;
-    const label = range.querySelector<HTMLElement>('[data-range-label]')!;
+    const from = range.querySelector<HTMLElement>('[data-range-from]')!;
+    const to = range.querySelector<HTMLElement>('[data-range-to]')!;
 
     // ползунок цены: крайние положения = без ограничения
     const paint = (e?: Event) => {
@@ -138,13 +132,30 @@ const PRICE_STEP = 50000;
       fill.style.right = `${100 - (b / MAX) * 100}%`;
       loOut.value = a > 0 ? String(a) : '';
       hiOut.value = b < MAX ? String(b) : '';
-      label.textContent =
-        !loOut.value && !hiOut.value ? 'Любая' : !loOut.value ? `до ${money(b)}` : !hiOut.value ? `от ${money(a)}` : `${money(a)} — ${money(b)}`;
+      from.textContent = money(a);
+      to.textContent = b < MAX ? money(b) : `${money(b)}+`;
     };
     lo.addEventListener('input', paint);
     hi.addEventListener('input', paint);
 
-    // на странице поиска форма заполняется из адреса
+    // район зависит от выбранного региона
+    const regionSel = form.querySelector<HTMLSelectElement>('[data-region-select]')!;
+    const areaSel = form.querySelector<HTMLSelectElement>('[data-area-select]')!;
+    const filterAreas = () => {
+      const r = regionSel.value;
+      for (const o of Array.from(areaSel.options)) {
+        if (!o.value) continue;
+        o.hidden = !!r && o.dataset.region !== r;
+      }
+      if (areaSel.selectedOptions[0]?.hidden) areaSel.value = '';
+    };
+    regionSel.addEventListener('change', filterAreas);
+    areaSel.addEventListener('change', () => {
+      const r = areaSel.selectedOptions[0]?.dataset.region;
+      if (r) regionSel.value = r;
+    });
+
+    // на странице каталога форма заполняется из адреса
     if (location.pathname.includes('/search')) {
       for (const el of Array.from(form.elements) as HTMLInputElement[]) {
         if (!el.name || el.type === 'hidden') continue;
@@ -153,24 +164,9 @@ const PRICE_STEP = 50000;
       }
       if (params.get('min')) lo.value = params.get('min')!;
       if (params.get('max')) hi.value = params.get('max')!;
-      const more = form.querySelector<HTMLElement>('[data-more]');
-      if (more && ['baths', 'm2', 'ref', 'f'].some((k) => params.get(k))) more.hidden = false;
     }
+    filterAreas();
     paint();
-
-    const toggle = form.querySelector<HTMLButtonElement>('[data-more-toggle]');
-    const more = form.querySelector<HTMLElement>('[data-more]');
-    const syncToggle = () => {
-      if (!toggle || !more) return;
-      toggle.textContent = more.hidden ? 'Ещё фильтры' : 'Скрыть фильтры';
-      toggle.setAttribute('aria-expanded', String(!more.hidden));
-    };
-    toggle?.addEventListener('click', () => {
-      if (!more) return;
-      more.hidden = !more.hidden;
-      syncToggle();
-    });
-    syncToggle();
 
     // пустые поля не попадают в адрес
     form.addEventListener('submit', () => {

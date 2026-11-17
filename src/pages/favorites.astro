@@ -4,7 +4,7 @@ import Icon from '../components/Icon.astro';
 import { url } from '../data/site';
 ---
 
-<Base title="Избранное и сравнение" description="Ваша подборка объектов: сохраните, сравните и отправьте менеджеру.">
+<Base title="Избранное" description="Ваша подборка объектов: сохраните и отправьте менеджеру.">
   <main class="wrap">
     <section class="tile">
       <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Избранное</span></nav>
@@ -27,20 +27,6 @@ import { url } from '../data/site';
       </div>
     </section>
 
-    <section class="tile" id="compare">
-      <div class="head" style="margin-bottom:20px">
-        <div>
-          <h2><span class="hl">Сравнение</span> объектов</h2>
-          <p class="lead">Добавьте до 4 объектов кнопкой сравнения на карточке.</p>
-        </div>
-        <label class="check" data-diff-wrap hidden><input type="checkbox" data-diff />Только различия</label>
-      </div>
-      <div class="compare" data-compare-table></div>
-      <div class="empty" data-compare-empty hidden>
-        <h3>Нечего сравнивать</h3>
-        <p class="muted" style="margin-top:8px">Отметьте объекты значком сравнения в каталоге.</p>
-      </div>
-    </section>
   </main>
 </Base>
 
@@ -64,7 +50,7 @@ import { url } from '../data/site';
         <img src="${esc(p.img)}" alt="" loading="lazy">
         <div class="card__tools">
           <button class="round" type="button" data-fav="${esc(p.ref)}" aria-label="В избранное">${heart}</button>
-          <button class="round" type="button" data-compare="${esc(p.ref)}" aria-label="Сравнить">${cmpIcon}</button>
+          <button class="round" type="button" data-compare="${esc(p.ref)}" data-img="${esc(p.img)}" data-title="${esc(p.title)}" data-price="${esc(p.priceText)}" data-href="${esc(p.href)}" aria-label="Сравнить">${cmpIcon}</button>
         </div>
       </div>
       <div class="card__body">
@@ -75,25 +61,6 @@ import { url } from '../data/site';
       </div>
     </article>`;
 
-  const rows: [string, (p: Item) => string][] = [
-    ['Цена', (p) => p.priceText],
-    ['Цена за м²', (p) => `${Math.round(p.price / p.built).toLocaleString('ru-RU')} €`],
-    ['Район', (p) => p.place],
-    ['Тип', (p) => p.type],
-    ['Площадь', (p) => `${p.built} м²`],
-    ['Участок', (p) => (p.plot ? `${p.plot} м²` : '—')],
-    ['Терраса', (p) => (p.terrace ? `${p.terrace} м²` : '—')],
-    ['Спальни', (p) => String(p.beds)],
-    ['Ванные', (p) => String(p.baths)],
-    ['Бассейн', (p) => p.pool || '—'],
-    ['Сад', (p) => p.garden || '—'],
-    ['Парковка', (p) => p.garage || '—'],
-    ['Год постройки', (p) => (p.year ? String(p.year) : '—')],
-    ['Вид на море', (p) => (p.features.includes('Вид на море') ? 'да' : '—')],
-    ['Рядом с пляжем', (p) => (p.features.includes('Рядом с пляжем') ? 'да' : '—')],
-    ['Комьюнити в месяц', (p) => (p.community ? `${p.community.toLocaleString('ru-RU')} €` : '—')],
-  ];
-
   fetch(`${base}/data/properties.json`)
     .then((r) => r.json())
     .then((all: Item[]) => {
@@ -102,10 +69,6 @@ import { url } from '../data/site';
       const list = document.querySelector<HTMLElement>('[data-fav-list]')!;
       const empty = document.querySelector<HTMLElement>('[data-fav-empty]')!;
       const actions = document.querySelector<HTMLElement>('[data-fav-actions]')!;
-      const table = document.querySelector<HTMLElement>('[data-compare-table]')!;
-      const cmpEmpty = document.querySelector<HTMLElement>('[data-compare-empty]')!;
-      const diffWrap = document.querySelector<HTMLElement>('[data-diff-wrap]')!;
-      const diff = document.querySelector<HTMLInputElement>('[data-diff]')!;
 
       if (shared) {
         document.querySelector('[data-fav-title]')!.innerHTML = '<span class="hl">Подборка</span> объектов';
@@ -123,29 +86,10 @@ import { url } from '../data/site';
         document.dispatchEvent(new CustomEvent('mc:sync'));
       };
 
-      const renderCompare = () => {
-        const items = read('mc-compare').map((r) => byRef.get(r)).filter(Boolean) as Item[];
-        cmpEmpty.hidden = items.length > 0;
-        diffWrap.hidden = items.length < 2;
-        if (!items.length) { table.innerHTML = ''; return; }
-        const head = `<tr><th></th>${items.map((p) => `<td><a href="${esc(p.href)}"><img src="${esc(p.img)}" alt=""><b style="display:block;margin-top:8px">${esc(p.title)}</b></a><button class="link" type="button" data-compare="${esc(p.ref)}" style="border:0;background:none;padding:6px 0;cursor:pointer">Убрать</button></td>`).join('')}</tr>`;
-        const body = rows
-          .map(([label, fn]) => {
-            const vals = items.map(fn);
-            if (diff.checked && new Set(vals).size === 1) return '';
-            return `<tr><th>${label}</th>${vals.map((v) => `<td>${esc(v)}</td>`).join('')}</tr>`;
-          })
-          .join('');
-        table.innerHTML = `<table>${head}${body}</table>`;
-        document.dispatchEvent(new CustomEvent('mc:sync'));
-      };
-
-      // избранное или сравнение изменились — перерисовываем
+      // избранное изменилось — перерисовываем
       document.addEventListener('mc:store', () => {
         if (!shared) renderFav();
-        renderCompare();
       });
-      diff.addEventListener('change', renderCompare);
 
       // ссылка на подборку и отправка менеджеру
       const shareLink = () => `${location.origin}${base}/favorites/?ids=${favRefs().join(',')}`;
@@ -171,6 +115,5 @@ import { url } from '../data/site';
       });
 
       renderFav();
-      renderCompare();
     });
 </script>

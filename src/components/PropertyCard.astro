@@ -31,6 +31,7 @@ const beds = p.beds === 0 ? null : `${p.beds} сп.`;
   data-lat={p.lat ?? ''}
   data-lng={p.lng ?? ''}
   data-title={p.title}
+  data-q={[p.ref, p.title, p.areaName, p.regionName, p.city, p.subarea, p.type].join(' ').toLowerCase()}
   data-img={p.images[0]}
 >
   <div class="card__photo">
@@ -44,7 +45,7 @@ const beds = p.beds === 0 ? null : `${p.beds} сп.`;
       <button class="round" type="button" data-fav={p.ref} aria-label="В избранное" title="В избранное">
         <Icon name="heart" />
       </button>
-      <button class="round" type="button" data-compare={p.ref} aria-label="Сравнить" title="Сравнить">
+      <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} data-title={p.title} data-price={formatPrice(p.price)} data-href={url(`/property/${p.slug}/`)} aria-label="Сравнить" title="Сравнить">
         <Icon name="compare" />
       </button>
     </div>

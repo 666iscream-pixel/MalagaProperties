@@ -82,7 +82,7 @@ const details = [
           <a class="btn" href="#request" style="margin-top:12px">Записаться на просмотр</a>
           <div class="prop-head__actions">
             <button class="round" type="button" data-fav={p.ref} title="В избранное" aria-label="В избранное"><Icon name="heart" /></button>
-            <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
+            <button class="round" type="button" data-compare={p.ref} data-img={p.images[0]} data-title={p.title} data-price={formatPrice(p.price)} data-href={url(`/property/${p.slug}/`)} title="Сравнить" aria-label="Сравнить"><Icon name="compare" /></button>
             <button class="round" type="button" data-share={pageUrl} title="Поделиться" aria-label="Поделиться"><Icon name="share" /></button>
           </div>
         </div>
