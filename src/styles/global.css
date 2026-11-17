@@ -28,7 +28,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 130px;
 }
 
 body {
@@ -250,19 +250,24 @@ main.wrap {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  height: 80px;
+  height: 112px;
+}
+
+/* размеры шапки и логотипа — как на лендинге аренды */
+.brand {
+  flex-shrink: 0;
 }
 
 .brand img {
   width: auto;
-  height: 62px;
+  height: 94px;
 }
 
 .nav__links {
   display: flex;
   align-self: stretch;
   gap: 4px;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -303,7 +308,7 @@ main.wrap {
 @media (max-width: 1400px) {
   .nav__links {
     gap: 0;
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .nav__links a {
@@ -409,8 +414,8 @@ main.wrap {
   color: var(--accent);
 }
 
-/* ноутбуки поуже: место под номер освобождает кнопка «Подобрать объект» (она есть в первом экране и в WhatsApp) */
-@media (max-width: 1440px) {
+/* место под номер освобождает кнопка «Подобрать объект» (она есть в первом экране и в WhatsApp) */
+@media (max-width: 1780px) {
   .nav__cta {
     display: none;
   }
@@ -685,7 +690,7 @@ select.search__input {
 
 /* Регионы и районы */
 .region {
-  scroll-margin-top: 110px;
+  scroll-margin-top: 130px;
 }
 
 .areas {
@@ -1428,7 +1433,7 @@ select.search__input {
 
   .side-featured {
     position: sticky;
-    top: 100px;
+    top: 132px;
   }
 }
 
@@ -1494,7 +1499,7 @@ select.search__input {
 
 .process__head {
   position: sticky;
-  top: 120px;
+  top: 140px;
 }
 
 .timeline {
@@ -2399,7 +2404,7 @@ select.search__input {
 @media (min-width: 1181px) and (min-height: 860px) {
   .prop__side {
     position: sticky;
-    top: 100px;
+    top: 132px;
   }
 }
 
@@ -3043,8 +3048,8 @@ select.search__input {
   display: none;
 }
 
-/* Планшеты */
-@media (max-width: 1180px) {
+/* Меню в бургер — раньше планшетов: крупный логотип, пункты меню и телефон в одну строку не помещаются */
+@media (max-width: 1320px) {
   .nav__links {
     display: none;
   }
@@ -3056,7 +3061,7 @@ select.search__input {
 
   .drawer.is-open {
     position: fixed;
-    inset: 80px 0 0;
+    inset: 112px 0 0;
     z-index: 29;
     display: grid;
     align-content: start;
@@ -3071,7 +3076,10 @@ select.search__input {
     padding: 12px 6px;
     border-bottom: 1px solid var(--line);
   }
+}
 
+/* Планшеты */
+@media (max-width: 1180px) {
   .search__row--top,
   .search__row--bottom {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3160,15 +3168,28 @@ select.search__input {
 /* Телефоны */
 @media (max-width: 720px) {
   .nav__inner {
-    height: 68px;
+    height: 86px;
   }
 
   .brand img {
-    height: 50px;
+    height: 68px;
+  }
+
+  /* узкие телефоны (360–380 px): логотип чуть меньше, чтобы четыре кнопки справа поместились */
+  @media (max-width: 400px) {
+    .brand img {
+      height: 58px;
+    }
+  }
+
+  @media (max-width: 340px) {
+    .brand img {
+      height: 48px;
+    }
   }
 
   .drawer.is-open {
-    inset: 68px 0 0;
+    inset: 86px 0 0;
   }
 
   .nav__side .btn {
