@@ -1093,11 +1093,14 @@ select.search__input {
   font-size: 19px;
 }
 
+/* название — не больше двух строк, дальше многоточие */
 .cards--compact .card h3 {
+  display: -webkit-box;
   overflow: hidden;
   font-size: 15px;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .cards--compact .card__place {
@@ -1736,6 +1739,19 @@ select.search__input {
   scroll-snap-align: start;
 }
 
+/* лента тянется мышью: пока тянем, без «прилипания» к карточкам и без выделения текста */
+@media (hover: hover) and (pointer: fine) {
+  .rail {
+    cursor: grab;
+  }
+
+  .rail.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    user-select: none;
+  }
+}
+
 /* стрелки по бокам ленты, по центру фото (фото 16:10, карточка до 360px) */
 .rail-arrow {
   position: absolute;
@@ -1831,14 +1847,24 @@ select.search__input {
   font-size: 15px;
 }
 
-/* главная статья — крупная текстовая карточка на бирюзовом градиенте, без фото:
-   сразу видно, что это статья, и на странице меньше фотографий подряд */
+/* главная статья — крупная карточка: текст на бирюзовом градиенте и фото рядом,
+   сразу видно, что это статья, а не просто картинка */
 .post--lead {
+  background: linear-gradient(150deg, #0aa7c2, var(--accent-dark));
+  color: #fff;
+}
+
+.post--lead__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   justify-content: space-between;
   gap: 24px;
   padding: clamp(24px, 2.6vw, 36px);
-  background: linear-gradient(150deg, #0aa7c2, var(--accent-dark));
-  color: #fff;
+}
+
+.post--lead img {
+  order: -1;
 }
 
 .post--lead .post__meta {
@@ -1870,6 +1896,16 @@ select.search__input {
 @media (min-width: 721px) {
   .rail > .post--lead {
     grid-column: span 2;
+    flex-direction: row;
+  }
+
+  .post--lead img {
+    flex: 0 0 auto;
+    width: 42%;
+    min-width: 0;
+    order: 0;
+    aspect-ratio: auto;
+    height: 100%;
   }
 }
 
@@ -2337,6 +2373,35 @@ select.search__input {
   margin-right: 6px;
   color: var(--accent);
   font-weight: 800;
+}
+
+/* описание объекта: первые строки и кнопка «Читать полностью» */
+.clamp-text {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.clamp-text.is-clamped {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+}
+
+.clamp-toggle {
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clamp-toggle:hover {
+  color: var(--accent-dark);
 }
 
 .prop-map {

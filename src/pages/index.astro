@@ -146,12 +146,15 @@ const steps = [
           {
             posts.slice(0, 1).map((p) => (
               <a class="post post--lead" href={url(`/blog/${p.slug}/`)}>
-                <div>
-                  <p class="post__meta">Главное для покупателя</p>
-                  <h3>{p.title}</h3>
-                  <p style="margin-top:12px">{p.excerpt}</p>
+                <div class="post--lead__text">
+                  <div>
+                    <p class="post__meta">Главное для покупателя</p>
+                    <h3>{p.title}</h3>
+                    <p style="margin-top:12px">{p.excerpt}</p>
+                  </div>
+                  <span class="post__go">Читать статью →</span>
                 </div>
-                <span class="post__go">Читать статью →</span>
+                <img src={url(p.image)} alt="" loading="lazy" />
               </a>
             ))
           }

@@ -153,7 +153,7 @@ const initial = items.filter(shown).length;
       drawMap();
     };
 
-    // карта найденных объектов: OpenStreetMap через Leaflet
+    // карта найденных объектов через Leaflet
     let map: any = null;
     let layer: any = null;
     const loadLeaflet = () =>
@@ -174,7 +174,8 @@ const initial = items.filter(shown).length;
       const L = await loadLeaflet();
       if (!map) {
         map = L.map(mapEl, { scrollWheelZoom: false });
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        // зеркало OpenStreetMap (основной сервер OSM открывается не из всех сетей); позже — Google Maps
+        L.tileLayer('https://tile.openstreetmap.de/{z}/{x}/{y}.png', {
           maxZoom: 18,
           attribution: '© OpenStreetMap',
         }).addTo(map);

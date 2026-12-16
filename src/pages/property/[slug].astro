@@ -132,7 +132,10 @@ const details = [
 
         <section class="tile">
           <h2 style="font-size:24px;margin-bottom:14px">Описание</h2>
-          <p style="font-size:17px;line-height:1.7">{p.description}</p>
+          <div data-clamp>
+            <p class="clamp-text is-clamped" data-clamp-text>{p.description}</p>
+            <button class="clamp-toggle" type="button" data-clamp-toggle hidden>Читать полностью</button>
+          </div>
           {
             (p.tour || p.video || p.files.length > 0) && (
               <div class="section-foot">
@@ -289,6 +292,17 @@ const details = [
       if (e.key === 'ArrowLeft') show(i - 1);
     });
   }
+
+  // длинное описание свёрнуто до 6 строк; кнопка появляется, только если текст не помещается
+  document.querySelectorAll<HTMLElement>('[data-clamp]').forEach((box) => {
+    const text = box.querySelector<HTMLElement>('[data-clamp-text]')!;
+    const btn = box.querySelector<HTMLButtonElement>('[data-clamp-toggle]')!;
+    btn.hidden = text.scrollHeight <= text.clientHeight + 2;
+    btn.addEventListener('click', () => {
+      const open = text.classList.toggle('is-clamped') === false;
+      btn.textContent = open ? 'Свернуть' : 'Читать полностью';
+    });
+  });
 
   // ипотечный калькулятор (аннуитет) с круговой диаграммой: взнос / кредит / проценты
   const calc = document.querySelector<HTMLFormElement>('[data-calc]');
