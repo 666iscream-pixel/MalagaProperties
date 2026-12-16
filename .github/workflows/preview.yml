@@ -1,5 +1,6 @@
 name: Preview on GitHub Pages
 
+# Одно превью на две версии: main (до правок) — в корне, develop (с правками) — в /dev/
 on:
   push:
     branches: [develop]
@@ -19,18 +20,37 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+          path: develop
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
-      - run: npm ci
-      - run: npm run build
+      - name: Build main
+        working-directory: main
+        run: npm ci && npm run build
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io
           BASE_PATH: /${{ github.event.repository.name }}
+      - name: Build develop
+        working-directory: develop
+        run: npm ci && npm run build
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io
+          BASE_PATH: /${{ github.event.repository.name }}/dev
+      - name: Combine
+        run: |
+          mkdir site
+          cp -r main/dist/. site/
+          mkdir site/dev
+          cp -r develop/dist/. site/dev/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: site
 
   deploy:
     needs: build
