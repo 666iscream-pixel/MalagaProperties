@@ -23,7 +23,7 @@ const overview = [
   { icon: 'bath', value: p.baths, label: 'ванные' },
   { icon: 'area', value: `${p.built} м²`, label: 'площадь' },
   p.plot ? { icon: 'plot', value: `${p.plot} м²`, label: 'участок' } : null,
-  p.terrace ? { icon: 'terrace', value: `${p.terrace} м²`, label: 'терраса' } : null,
+  p.terrace ? { icon: 'area', value: `${p.terrace} м²`, label: 'терраса' } : null,
   p.year ? { icon: 'calendar', value: p.year, label: 'год постройки' } : null,
 ].filter(Boolean) as { icon: string; value: string | number; label: string }[];
 
