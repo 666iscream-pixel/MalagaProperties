@@ -144,7 +144,19 @@ const steps = [
         <button class="arrow rail-arrow rail-arrow--next" type="button" data-dir="1" aria-label="Вперёд">›</button>
         <div class="rail">
           {
-            posts.map((p) => (
+            posts.slice(0, 1).map((p) => (
+              <a class="post post--lead" href={url(`/blog/${p.slug}/`)}>
+                <div>
+                  <p class="post__meta">Главное для покупателя · {p.minutes} мин</p>
+                  <h3>{p.title}</h3>
+                  <p style="margin-top:12px">{p.excerpt}</p>
+                </div>
+                <span class="post__go">Читать статью →</span>
+              </a>
+            ))
+          }
+          {
+            posts.slice(1).map((p) => (
               <a class="post" href={url(`/blog/${p.slug}/`)}>
                 <img src={url(p.image)} alt="" loading="lazy" />
                 <div class="post__body">

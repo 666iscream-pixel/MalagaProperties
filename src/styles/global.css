@@ -37,7 +37,7 @@ body {
   background: var(--page);
   color: var(--text);
   font-family: var(--font);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
@@ -121,15 +121,15 @@ main.wrap {
 .eyebrow {
   margin-bottom: 12px;
   color: var(--accent);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .lead {
   color: var(--muted);
-  font-size: clamp(16px, 1.3vw, 18px);
+  font-size: clamp(17px, 1.5vw, 21px);
 }
 
 .muted {
@@ -1831,31 +1831,45 @@ select.search__input {
   font-size: 15px;
 }
 
-/* первая статья — крупная, шириной в две карточки: фото слева, текст справа */
+/* главная статья — крупная текстовая карточка на бирюзовом градиенте, без фото:
+   сразу видно, что это статья, и на странице меньше фотографий подряд */
+.post--lead {
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(24px, 2.6vw, 36px);
+  background: linear-gradient(150deg, #0aa7c2, var(--accent-dark));
+  color: #fff;
+}
+
+.post--lead .post__meta {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.post--lead h3 {
+  margin-top: 10px;
+  color: #fff;
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.2;
+}
+
+.post--lead p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+}
+
+.post--lead .post__go {
+  align-self: flex-start;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-dark);
+  font-size: 15px;
+  font-weight: 600;
+}
+
 @media (min-width: 721px) {
-  .rail > .post:first-child {
+  .rail > .post--lead {
     grid-column: span 2;
-    flex-direction: row;
-  }
-
-  .rail > .post:first-child img {
-    flex: 0 0 56%;
-    aspect-ratio: auto;
-    height: 100%;
-  }
-
-  .rail > .post:first-child .post__body {
-    align-content: center;
-    padding: clamp(20px, 2.4vw, 32px);
-  }
-
-  .rail > .post:first-child h3 {
-    font-size: 24px;
-    line-height: 1.25;
-  }
-
-  .rail > .post:first-child p {
-    font-size: 16px;
   }
 }
 
