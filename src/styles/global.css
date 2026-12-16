@@ -1560,7 +1560,12 @@ select.search__input {
 }
 
 .side-featured__item .side-featured__title {
+  display: -webkit-box;
+  overflow: hidden;
   align-self: end;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .side-featured__item .facts-row {
@@ -1573,15 +1578,17 @@ select.search__input {
   overflow: hidden;
 }
 
+/* карта по высоте экрана: под ней целиком помещаются «Рекомендуемые»
+   (шапка 132 px + отступ + «Рекомендуемые» ~250 px) */
 .map.map--side {
-  height: clamp(300px, calc(100vh - 470px), 560px);
+  height: clamp(160px, calc(100vh - 420px), 520px);
   border-radius: 0;
 }
 
 .side-featured__photo {
   position: relative;
   display: block;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   border-radius: 14px;
   overflow: hidden;
 }
