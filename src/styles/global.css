@@ -1746,7 +1746,7 @@ select.search__input {
 /* стрелки по бокам ленты, по центру фото (фото 16:10, карточка до 360px) */
 .rail-arrow {
   position: absolute;
-  top: calc(min(360px, 82vw) * 0.3125 + 4px);
+  top: calc(min(360px, 82vw) * 0.25 + 4px);
   z-index: 3;
   width: 54px;
   height: 54px;
@@ -1838,6 +1838,25 @@ select.search__input {
   font-size: 15px;
 }
 
+/* лента блога на главной — компактнее, чтобы раздел помещался в экран ноутбука */
+.rail .post img {
+  aspect-ratio: 2 / 1;
+}
+
+.rail .post .post__body {
+  gap: 6px;
+  padding: 14px 16px 16px;
+}
+
+.rail .post:not(.post--lead) h3,
+.rail .post .post__body > p:not(.post__meta) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
 /* главная статья — крупная карточка: текст на бирюзовом градиенте и фото рядом,
    сразу видно, что это статья, а не просто картинка */
 .post--lead {
@@ -1865,7 +1884,7 @@ select.search__input {
 .post--lead h3 {
   margin-top: 10px;
   color: #fff;
-  font-size: clamp(22px, 2.2vw, 30px);
+  font-size: clamp(20px, 1.8vw, 26px);
   line-height: 1.2;
 }
 
