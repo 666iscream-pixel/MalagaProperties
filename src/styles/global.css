@@ -1640,11 +1640,27 @@ select.search__input {
 }
 
 
-/* левая колонка каталога прилипает при прокрутке; --side-top считает скрипт в CatalogSidebar */
+/* левая колонка прилипает под шапкой: карта и «Рекомендуемые» всегда на виду,
+   а если колонка выше экрана — у неё своя прокрутка */
 @media (min-width: 1181px) {
   .catalog .sidebar {
     position: sticky;
-    top: var(--side-top, 132px);
+    top: 132px;
+    max-height: calc(100vh - 152px);
+    padding-right: 6px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: rgba(7, 151, 176, 0.45) transparent;
+    scrollbar-width: thin;
+  }
+
+  .catalog .sidebar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .catalog .sidebar::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: rgba(7, 151, 176, 0.45);
   }
 }
 
