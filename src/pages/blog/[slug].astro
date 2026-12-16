@@ -16,7 +16,7 @@ const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
     <section class="tile">
       <article class="article">
         <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <a href={url('/blog/')}>Блог</a></nav>
-        <p class="post__meta">{new Date(post.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })} · {post.minutes} мин чтения</p>
+        <p class="post__meta">{new Date(post.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
         <h1 style="font-size:clamp(28px,3.6vw,46px);margin-top:10px">{post.title}</h1>
         <img src={url(post.image)} alt="" />
         {post.body.map((p) => <p>{p}</p>)}

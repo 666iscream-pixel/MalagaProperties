@@ -18,7 +18,7 @@ import { url } from '../../data/site';
               <img src={url(p.image)} alt="" loading="lazy" />
               <div class="post__body">
                 <p class="post__meta">
-                  {new Date(p.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })} · {p.minutes} мин
+                  {new Date(p.date).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })}
                 </p>
                 <h3>{p.title}</h3>
                 <p>{p.excerpt}</p>
