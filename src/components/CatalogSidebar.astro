@@ -104,6 +104,17 @@ const featured = scope
 </aside>
 
 <script>
+  // колонка прилипает, как в Houzez: если она выше экрана, сначала прокручивается вместе со страницей,
+  // а потом её нижний край остаётся у низа экрана до конца списка
+  const side = document.querySelector<HTMLElement>('.catalog .sidebar');
+  if (side) {
+    const HEADER = 132;
+    const fit = () => side.style.setProperty('--side-top', `${Math.min(HEADER, window.innerHeight - side.offsetHeight - 24)}px`);
+    fit();
+    window.addEventListener('resize', fit);
+    new ResizeObserver(fit).observe(side);
+  }
+
   // карусель «Рекомендуемые»: смена раз в 6,5 с; пауза при наведении, фокусе и после нажатия стрелки
   document.querySelectorAll<HTMLElement>('[data-side-carousel]').forEach((box) => {
     const items = Array.from(box.querySelectorAll<HTMLElement>('[data-side-item]'));
