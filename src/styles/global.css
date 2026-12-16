@@ -1347,49 +1347,7 @@ select.search__input {
 
 .page-head__lead {
   max-width: 760px;
-  margin-top: 8px;
-}
-
-/* районы региона / регионы — чипами с количеством объектов */
-.area-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 18px 0 22px;
-}
-
-.area-chips a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 14px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: 15px;
-  font-weight: 500;
-  transition:
-    border-color 0.2s,
-    color 0.2s;
-}
-
-.area-chips a span {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.area-chips a:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.area-chips a.is-active {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: #fff;
-}
-
-.area-chips a.is-active span {
-  color: rgba(255, 255, 255, 0.8);
+  margin: 8px 0 22px;
 }
 
 .catalog {
@@ -1622,13 +1580,6 @@ select.search__input {
   background: var(--accent);
 }
 
-/* карта и «Рекомендуемые» остаются на виду, пока листается список (если колонка помещается в экран) */
-@media (min-width: 1181px) and (min-height: 820px) {
-  .catalog .sidebar {
-    position: sticky;
-    top: 132px;
-  }
-}
 
 /* Видео */
 .video-tile {
@@ -3413,6 +3364,10 @@ select.search__input {
 
   .side-featured {
     order: 3;
+  }
+
+  .sidebar > .side-card:last-child {
+    order: 4;
   }
 
   .prop__side {

@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import SearchForm from '../components/SearchForm.astro';
 import Listing from '../components/Listing.astro';
 import CatalogSidebar from '../components/CatalogSidebar.astro';
-import AreaChips from '../components/AreaChips.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { getProperties } from '../lib/feed';
 import { url } from '../data/site';
@@ -16,8 +15,7 @@ const all = await getProperties();
     <section class="tile">
       <nav class="crumbs" aria-label="Навигация"><a href={url('/')}>Главная</a> › <span>Каталог</span></nav>
       <h1 style="font-size:clamp(28px,3.4vw,44px)"><span class="hl">Каталог</span> недвижимости</h1>
-      <p class="lead" style="margin:10px 0 0">Квартиры, пентхаусы, таунхаусы и виллы в Малаге, Марбелье и Нерхе.</p>
-      <AreaChips all={all} />
+      <p class="lead" style="margin:10px 0 22px">Квартиры, пентхаусы, таунхаусы и виллы в Малаге, Марбелье и Нерхе.</p>
       <SearchForm extras fill />
     </section>
     <div class="catalog">

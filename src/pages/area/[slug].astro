@@ -4,7 +4,6 @@ import Base from '../../layouts/Base.astro';
 import SearchForm from '../../components/SearchForm.astro';
 import Listing from '../../components/Listing.astro';
 import CatalogSidebar from '../../components/CatalogSidebar.astro';
-import AreaChips from '../../components/AreaChips.astro';
 import FinalCta from '../../components/FinalCta.astro';
 import { areas } from '../../data/regions';
 import { getProperties, objects } from '../../lib/feed';
@@ -35,7 +34,6 @@ const inArea = all.filter((p) => p.areaSlug === area.slug);
         <p class="muted">{objects(inArea.length)} в продаже</p>
       </div>
       <p class="lead page-head__lead">{area.lead}</p>
-      <AreaChips all={all} area={area} />
       <SearchForm extras fill region={area.region.slug} area={area.slug} />
     </section>
 
