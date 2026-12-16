@@ -34,7 +34,7 @@ const PRICE_MAX = 4000000;
 const PRICE_STEP = 50000;
 ---
 
-<form class="search" action={url('/search/')} method="get" data-search data-fill={fill ? '' : undefined}>
+<form class:list={['search', { 'search--collapsible': fill }]} action={url('/search/')} method="get" data-search data-fill={fill ? '' : undefined}>
   <div class="search__row search__row--top">
     <input class="search__input search__input--wide" name="q" type="search" placeholder="Город, район или номер объекта" aria-label="Поиск" />
     <select class="search__input" name="region" aria-label="Регион" data-region-select>
@@ -57,6 +57,20 @@ const PRICE_STEP = 50000;
       <option value="">Все типы</option>
       {types.map(([v, l]) => <option value={v}>{l}</option>)}
     </select>
+    {
+      fill && (
+        <>
+          <button class="search__filters" type="button" data-filters-toggle aria-expanded="false">
+            <Icon name="sliders" />
+            Фильтры
+          </button>
+          <button class="btn search__btn search__btn--top" type="submit">
+            <Icon name="search" />
+            Найти
+          </button>
+        </>
+      )
+    }
   </div>
 
   <div class="search__row search__row--bottom">
@@ -171,6 +185,16 @@ const PRICE_STEP = 50000;
       const r = areaSel.selectedOptions[0]?.dataset.region;
       if (r) regionSel.value = r;
     });
+
+    // каталог и район (как в Houzez): спальни, ванные, площадь, цена и особенности — под кнопкой «Фильтры»;
+    // если в адресе уже есть такие условия, панель открыта сразу
+    const filtersBtn = form.querySelector<HTMLButtonElement>('[data-filters-toggle]');
+    const setOpen = (open: boolean) => {
+      form.classList.toggle('is-open', open);
+      filtersBtn?.setAttribute('aria-expanded', String(open));
+    };
+    filtersBtn?.addEventListener('click', () => setOpen(!form.classList.contains('is-open')));
+    if (filtersBtn && ['beds', 'baths', 'm2', 'm2max', 'min', 'max', 'f'].some((k) => params.get(k))) setOpen(true);
 
     // на странице каталога и района форма заполняется из адреса
     if (fromUrl) {

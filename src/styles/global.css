@@ -615,6 +615,79 @@ select.search__input {
   display: none;
 }
 
+/* каталог и район: одна строка поиска, остальное — под кнопкой «Фильтры» */
+.search__filters,
+.search__btn--top {
+  display: none;
+}
+
+@media (min-width: 721px) {
+  .search--collapsible .search__row--top {
+    grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) auto auto;
+  }
+
+  .search--collapsible .search__filters {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 46px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      color 0.2s;
+  }
+
+  .search--collapsible .search__filters .icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .search--collapsible .search__filters:hover,
+  .search--collapsible.is-open .search__filters {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .search--collapsible .search__btn--top {
+    display: inline-flex;
+    padding-inline: 22px;
+  }
+
+  .search--collapsible .search__row--bottom {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .search--collapsible .search__row--bottom .search__btn {
+    display: none;
+  }
+
+  .search--collapsible:not(.is-open) .search__row--bottom,
+  .search--collapsible:not(.is-open) .price-range,
+  .search--collapsible:not(.is-open) .checks {
+    display: none;
+  }
+}
+
+/* планшеты: строка поиска в два столбца, «Фильтры» и «Найти» рядом */
+@media (min-width: 721px) and (max-width: 1180px) {
+  .search--collapsible .search__row--top,
+  .search--collapsible .search__row--bottom {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search--collapsible .search__filters {
+    justify-content: center;
+  }
+}
+
 /* ползунок цены с двумя ручками */
 .price-range {
   display: grid;
