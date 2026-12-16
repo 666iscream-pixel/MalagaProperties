@@ -7,8 +7,11 @@ import { url } from '../data/site';
 
 interface Props {
   extras?: boolean; // галочки особенностей (на странице каталога)
+  fill?: boolean; // форма фильтрует список на этой же странице и заполняется из адреса
+  region?: string; // предустановленный регион и район (страница района)
+  area?: string;
 }
-const { extras = false } = Astro.props;
+const { extras = false, fill = false, region = '', area = '' } = Astro.props;
 
 const types = [
   ['Apartment', 'Квартира'],
@@ -31,19 +34,19 @@ const PRICE_MAX = 4000000;
 const PRICE_STEP = 50000;
 ---
 
-<form class="search" action={url('/search/')} method="get" data-search>
+<form class="search" action={url('/search/')} method="get" data-search data-fill={fill ? '' : undefined}>
   <div class="search__row search__row--top">
     <input class="search__input search__input--wide" name="q" type="search" placeholder="Город, район или номер объекта" aria-label="Поиск" />
     <select class="search__input" name="region" aria-label="Регион" data-region-select>
       <option value="">Все регионы</option>
-      {regions.map((r) => <option value={r.slug}>{r.name}</option>)}
+      {regions.map((r) => <option value={r.slug} selected={r.slug === region}>{r.name}</option>)}
     </select>
     <select class="search__input m-extra" name="area" aria-label="Район" data-area-select>
       <option value="">Все районы</option>
       {
         regions.map((r) =>
           r.areas.map((a) => (
-            <option value={a.slug} data-region={r.slug}>
+            <option value={a.slug} data-region={r.slug} selected={a.slug === area}>
               {a.name}
             </option>
           )),
@@ -159,7 +162,8 @@ const PRICE_STEP = 50000;
       mToggle.textContent = open ? 'Скрыть' : 'Все фильтры';
       mToggle.setAttribute('aria-expanded', String(open));
     });
-    if (location.pathname.includes('/search') && ['area', 'baths', 'm2', 'm2max', 'f'].some((k) => params.get(k))) {
+    const fromUrl = form.hasAttribute('data-fill');
+    if (fromUrl && ['area', 'baths', 'm2', 'm2max', 'f'].some((k) => params.get(k))) {
       form.classList.add('is-expanded');
       if (mToggle) mToggle.textContent = 'Скрыть';
     }
@@ -168,8 +172,8 @@ const PRICE_STEP = 50000;
       if (r) regionSel.value = r;
     });
 
-    // на странице каталога форма заполняется из адреса
-    if (location.pathname.includes('/search')) {
+    // на странице каталога и района форма заполняется из адреса
+    if (fromUrl) {
       for (const el of Array.from(form.elements) as HTMLInputElement[]) {
         if (!el.name || el.type === 'hidden') continue;
         if (el.type === 'checkbox') el.checked = params.getAll(el.name).includes(el.value);

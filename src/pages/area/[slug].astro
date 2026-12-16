@@ -1,8 +1,10 @@
 ---
-// Страница района (как страница города в Houzez): слева район и навигация, справа объекты списком
+// Страница района (как «for sale» в Houzez): сверху поиск, слева карта и «Рекомендуемые», справа объекты
 import Base from '../../layouts/Base.astro';
+import SearchForm from '../../components/SearchForm.astro';
 import Listing from '../../components/Listing.astro';
 import CatalogSidebar from '../../components/CatalogSidebar.astro';
+import AreaChips from '../../components/AreaChips.astro';
 import FinalCta from '../../components/FinalCta.astro';
 import { areas } from '../../data/regions';
 import { getProperties, objects } from '../../lib/feed';
@@ -14,7 +16,7 @@ export function getStaticPaths() {
 
 const area = areas.find((a) => a.slug === Astro.params.slug)!;
 const all = await getProperties();
-const items = all.filter((p) => p.areaSlug === area.slug);
+const inArea = all.filter((p) => p.areaSlug === area.slug);
 ---
 
 <Base
@@ -30,14 +32,17 @@ const items = all.filter((p) => p.areaSlug === area.slug);
       </nav>
       <div class="page-head__row">
         <h1>Недвижимость: <span class="hl">{area.name}</span></h1>
-        <p class="muted">{objects(items.length)} в продаже</p>
+        <p class="muted">{objects(inArea.length)} в продаже</p>
       </div>
+      <p class="lead page-head__lead">{area.lead}</p>
+      <AreaChips all={all} area={area} />
+      <SearchForm extras fill region={area.region.slug} area={area.slug} />
     </section>
 
     <div class="catalog">
       <CatalogSidebar all={all} area={area} />
       <section class="tile catalog__main">
-        <Listing items={items} />
+        <Listing items={all} live shown={(p) => p.areaSlug === area.slug} />
       </section>
     </div>
 

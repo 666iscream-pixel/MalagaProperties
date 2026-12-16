@@ -1,9 +1,10 @@
 ---
-// Боковая колонка каталога (как в Houzez): район, районы с количеством объектов
-// и карусель «Рекомендуемые» (стрелки + медленная автосмена, пауза при наведении).
+// Левая колонка каталога и страницы района (как «for sale» в Houzez):
+// карта найденных объектов, под ней карусель «Рекомендуемые» (стрелки + медленная автосмена).
+// Карту заполняет скрипт Listing.astro по текущим фильтрам.
 import Icon from './Icon.astro';
 import { regions, type Area } from '../data/regions';
-import { formatPrice, objects, type Property } from '../lib/feed';
+import { formatPrice, type Property } from '../lib/feed';
 import { url } from '../data/site';
 
 interface Props {
@@ -11,9 +12,6 @@ interface Props {
   area?: Area & { region: (typeof regions)[number] };
 }
 const { all, area } = Astro.props;
-const count = (slug: string) => all.filter((p) => p.areaSlug === slug).length;
-const regionCount = (slug: string) => all.filter((p) => p.regionSlug === slug).length;
-const shownRegions = area ? [area.region] : regions;
 // в «Рекомендуемых» — эксклюзивы и рекомендуемые объекты региона (или всего каталога), кроме уже показанных в списке
 const scope = area ? all.filter((p) => p.regionSlug === area.region.slug && p.areaSlug !== area.slug) : all;
 const featured = scope
@@ -23,44 +21,8 @@ const featured = scope
 ---
 
 <aside class="sidebar">
-  {
-    area && (
-      <section class="side-card side-area">
-        <img src={url(area.image)} alt="" loading="lazy" />
-        <div>
-          <p class="eyebrow">Регион {area.region.name}</p>
-          <h2>{area.name}</h2>
-          <p class="muted">{area.lead}</p>
-          <p class="side-area__count">{objects(count(area.slug))} в продаже</p>
-        </div>
-      </section>
-    )
-  }
-
-  <section class="side-card">
-    <h3>{area ? 'Районы региона' : 'Регионы и районы'}</h3>
-    {
-      shownRegions.map((r) => (
-        <div class="side-list">
-          {!area && (
-            <a class="side-list__region" href={url(`/search/?region=${r.slug}`)}>
-              {r.name}
-              <span>{regionCount(r.slug)}</span>
-            </a>
-          )}
-          <ul>
-            {r.areas.map((a) => (
-              <li>
-                <a href={url(`/area/${a.slug}/`)} class:list={{ 'is-active': area?.slug === a.slug }}>
-                  {a.name}
-                  <span>{count(a.slug)}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))
-    }
+  <section class="side-card side-map">
+    <div class="map map--side" data-side-map></div>
   </section>
 
   {

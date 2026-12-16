@@ -1,6 +1,7 @@
 ---
-// Список объектов: фильтры из адреса и формы, сортировка, страницы по 12, вид «список / карта».
+// Список объектов: фильтры из адреса и формы, сортировка, страницы по 12, вид «список / сетка».
 // Все карточки есть в HTML (их видит Google); скрипт только скрывает и пересортировывает их.
+// Найденные объекты всегда видны на карте в левой колонке ([data-side-map] в CatalogSidebar).
 import PropertyCard from './PropertyCard.astro';
 import Icon from './Icon.astro';
 import type { Property } from '../lib/feed';
@@ -8,14 +9,15 @@ import type { Property } from '../lib/feed';
 interface Props {
   items: Property[];
   live?: boolean; // фильтровать по форме поиска на этой же странице
-  map?: boolean;
+  shown?: (p: Property) => boolean; // какие объекты видны до работы скрипта
 }
-const { items, live = false, map = true } = Astro.props;
+const { items, live = false, shown = () => true } = Astro.props;
+const initial = items.filter(shown).length;
 ---
 
 <div data-listing data-live={live ? '1' : '0'}>
   <div class="toolbar">
-    <p class="toolbar__count"><span data-count>{items.length}</span> <span data-count-word>объектов</span></p>
+    <p class="toolbar__count"><span data-count>{initial}</span> <span data-count-word>объектов</span></p>
     <div class="toolbar__right">
       <select data-sort aria-label="Сортировка">
         <option value="new">Сначала новые</option>
@@ -32,21 +34,12 @@ const { items, live = false, map = true } = Astro.props;
           <Icon name="grid" />
           <span>Сетка</span>
         </button>
-        {
-          map && (
-            <button type="button" data-view="map" title="Карта">
-              <Icon name="map" />
-              <span>Карта</span>
-            </button>
-          )
-        }
       </div>
     </div>
   </div>
   <div class="cards is-list" data-grid>
-    {items.map((p) => <PropertyCard p={p} />)}
+    {items.map((p) => <PropertyCard p={p} hidden={!shown(p)} />)}
   </div>
-  {map && <div class="map" data-map hidden />}
   <div class="empty" data-empty hidden>
     <h3>Под эти условия объектов пока нет</h3>
     <p class="muted" style="margin-top:8px">Измените фильтры или напишите нам — подберём варианты под ваш запрос.</p>
@@ -69,14 +62,14 @@ const { items, live = false, map = true } = Astro.props;
     const sortSel = root.querySelector<HTMLSelectElement>('[data-sort]')!;
     const pager = root.querySelector<HTMLElement>('[data-pager]')!;
     const empty = root.querySelector<HTMLElement>('[data-empty]')!;
-    const mapEl = root.querySelector<HTMLElement>('[data-map]');
+    const mapEl = document.querySelector<HTMLElement>('[data-side-map]');
     const countEl = root.querySelector('[data-count]')!;
     const countWord = root.querySelector('[data-count-word]')!;
     const live = root.dataset.live === '1';
     const form = live ? document.querySelector<HTMLFormElement>('[data-search]') : null;
     let page = 1;
-    // вид: список (по умолчанию, как в шаблоне), сетка или карта; выбор запоминается
-    let view: 'list' | 'grid' | 'map' = 'list';
+    // вид: список (по умолчанию, как в шаблоне) или сетка; выбор запоминается
+    let view: 'list' | 'grid' = 'list';
     try {
       const saved = localStorage.getItem('mc-view');
       if (saved === 'grid' || saved === 'list') view = saved;
@@ -143,7 +136,7 @@ const { items, live = false, map = true } = Astro.props;
       countWord.textContent = word(visible.length);
       empty.hidden = visible.length > 0;
       pager.innerHTML = '';
-      if (pages > 1 && view !== 'map') {
+      if (pages > 1) {
         for (let i = 1; i <= pages; i++) {
           const b = document.createElement('button');
           b.type = 'button';
@@ -157,10 +150,10 @@ const { items, live = false, map = true } = Astro.props;
           pager.appendChild(b);
         }
       }
-      if (view === 'map') drawMap();
+      drawMap();
     };
 
-    // карта: OpenStreetMap через Leaflet, грузится только при открытии
+    // карта найденных объектов: OpenStreetMap через Leaflet
     let map: any = null;
     let layer: any = null;
     const loadLeaflet = () =>
@@ -210,17 +203,13 @@ const { items, live = false, map = true } = Astro.props;
     const applyView = () => {
       root.querySelectorAll<HTMLElement>('[data-view]').forEach((x) => x.classList.toggle('is-active', x.dataset.view === view));
       grid.classList.toggle('is-list', view === 'list');
-      grid.hidden = view === 'map';
-      if (mapEl) mapEl.hidden = view !== 'map';
     };
     root.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((b) =>
       b.addEventListener('click', () => {
-        view = b.dataset.view as 'list' | 'grid' | 'map';
-        if (view !== 'map') {
-          try {
-            localStorage.setItem('mc-view', view);
-          } catch {}
-        }
+        view = b.dataset.view as 'list' | 'grid';
+        try {
+          localStorage.setItem('mc-view', view);
+        } catch {}
         applyView();
         render();
       }),

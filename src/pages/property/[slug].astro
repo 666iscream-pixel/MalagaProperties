@@ -100,6 +100,21 @@ const details = [
 
     <div class="prop">
       <div class="prop__main">
+        {
+          p.lat && p.lng && (
+            <section class="tile">
+              <h2 style="font-size:24px;margin-bottom:6px">Расположение</h2>
+              <p class="muted" style="margin-bottom:16px">{place}. Точный адрес сообщим при записи на просмотр.</p>
+              <iframe
+                class="prop-map"
+                src={`https://maps.google.com/maps?q=${p.lat},${p.lng}&z=14&output=embed&hl=ru`}
+                title="Карта"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              />
+            </section>
+          )
+        }
         <section class="tile">
           <h2 style="font-size:24px;margin-bottom:18px">Коротко об объекте</h2>
           <ul class="overview">
@@ -201,21 +216,6 @@ const details = [
           <p class="form__note" style="margin-top:14px">Расчёт примерный. Налоги и расходы на оформление сделки не включены — посчитаем их под конкретный объект.</p>
         </section>
 
-        {
-          p.lat && p.lng && (
-            <section class="tile">
-              <h2 style="font-size:24px;margin-bottom:6px">Расположение</h2>
-              <p class="muted" style="margin-bottom:16px">{place}. Точный адрес сообщим при записи на просмотр.</p>
-              <iframe
-                class="prop-map"
-                src={`https://maps.google.com/maps?q=${p.lat},${p.lng}&z=14&output=embed&hl=ru`}
-                title="Карта"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-              />
-            </section>
-          )
-        }
       </div>
 
       <aside class="prop__side">
@@ -241,7 +241,7 @@ const details = [
         </div>
         {p.areaSlug && <a class="btn btn--ghost" href={url(`/area/${p.areaSlug}/`)}>Все объекты: {p.areaName} →</a>}
       </div>
-      <div class="cards">
+      <div class="cards cards--compact">
         {similar.map((s) => <PropertyCard p={s} />)}
       </div>
     </section>

@@ -97,7 +97,7 @@ const steps = [
         </div>
         <a class="btn btn--ghost" href={url('/search/')}>Смотреть все объекты →</a>
       </div>
-      <div class="cards">
+      <div class="cards cards--compact">
         {best.map((p) => <PropertyCard p={p} />)}
       </div>
     </section>
@@ -177,8 +177,13 @@ const steps = [
           </ul>
           <a class="btn" href={url('/about/')}>Подробнее о нас →</a>
         </div>
-        <div class="about__photo">
-          <img src={url('/img/areas/malaga-centro.webp')} alt="Малага" loading="lazy" />
+        <div class="office">
+          <iframe class="office__map" src={site.mapEmbed} title="Офис Malaga Community на карте" loading="lazy"></iframe>
+          <div class="office__info">
+            <p class="eyebrow">Наш офис</p>
+            <p class="office__addr"><Icon name="pin" />{site.address}</p>
+            <a class="btn btn--sm" href={site.googleMaps} target="_blank" rel="noopener">Проложить маршрут</a>
+          </div>
         </div>
       </div>
     </section>

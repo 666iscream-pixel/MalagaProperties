@@ -3,6 +3,7 @@
   --page: #f5f5f7;
   --surface: #ffffff;
   --text: #1d1d1f;
+  --ink: #3a3a3d; /* заголовки и цены: тёмно-серый, как «COMMUNITY» в логотипе */
   --muted: #6e6e73;
   --line: #e3e3e8;
   --accent: #0797b0;
@@ -68,6 +69,12 @@ p {
 }
 
 h1,
+h2,
+h3 {
+  color: var(--ink);
+}
+
+h1,
 h2 {
   font-weight: 800;
   line-height: 1.08;
@@ -85,7 +92,7 @@ h2 {
 
 h3 {
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.25;
 }
 
@@ -214,6 +221,7 @@ main.wrap {
 }
 
 .tile--accent {
+  --ink: currentColor; /* на тёмном и цветном фоне заголовки берут цвет блока */
   background: linear-gradient(150deg, #0aa7c2, var(--accent-dark));
   color: #fff;
 }
@@ -268,7 +276,7 @@ main.wrap {
   align-self: stretch;
   gap: 4px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -357,6 +365,38 @@ main.wrap {
   color: var(--accent);
 }
 
+/* подсказка под значками избранного и сравнения в шапке */
+@media (hover: hover) {
+  .nav__icon[data-tip]::after {
+    content: attr(data-tip);
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 45;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-4px);
+    transition:
+      opacity 0.15s,
+      transform 0.15s;
+  }
+
+  .nav__icon[data-tip]:hover::after,
+  .nav__icon[data-tip]:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+}
+
 .nav__count {
   position: absolute;
   top: -7px;
@@ -399,7 +439,7 @@ main.wrap {
   gap: 8px;
   margin: 0 8px 0 4px;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   white-space: nowrap;
   transition: color 0.2s;
 }
@@ -428,7 +468,7 @@ main.wrap {
 
 .mlang__btn {
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.04em;
   background: #fff;
   cursor: pointer;
@@ -454,7 +494,7 @@ main.wrap {
   gap: 10px;
   padding: 9px 12px;
   border-radius: 10px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .mlang__item.is-active {
@@ -473,6 +513,7 @@ main.wrap {
 
 /* Первый экран */
 .hero {
+  --ink: currentColor; /* на тёмном и цветном фоне заголовки берут цвет блока */
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -701,6 +742,7 @@ select.search__input {
 }
 
 .area {
+  --ink: currentColor; /* на тёмном и цветном фоне заголовки берут цвет блока */
   position: relative;
   display: flex;
   flex-direction: column;
@@ -747,12 +789,12 @@ select.search__input {
   background: rgba(255, 255, 255, 0.92);
   color: var(--text);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .area h3 {
   font-size: clamp(20px, 1.8vw, 26px);
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .area__more {
@@ -970,12 +1012,13 @@ select.search__input {
 }
 
 .card__price {
+  color: var(--ink);
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 4px 10px;
   font-size: 21px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
 }
 
@@ -1019,7 +1062,7 @@ select.search__input {
   padding: 0;
   list-style: none;
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .facts-row li {
@@ -1035,6 +1078,85 @@ select.search__input {
   stroke-width: 1.6;
 }
 
+/* компактные карточки («Лучшие предложения», «Похожие объекты»): фото ниже, текст плотнее,
+   кнопки на фото полупрозрачные и не закрывают картинку; вся карточка — ссылка на объект */
+.cards--compact .card__photo {
+  aspect-ratio: 16 / 10;
+}
+
+.cards--compact .card__body {
+  gap: 5px;
+  padding: 12px 16px 14px;
+}
+
+.cards--compact .card__price {
+  font-size: 19px;
+}
+
+.cards--compact .card h3 {
+  overflow: hidden;
+  font-size: 15px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.cards--compact .card__place {
+  display: block;
+  overflow: hidden;
+  font-size: 13px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.cards--compact .card__place .icon {
+  margin-right: 6px;
+  vertical-align: -3px;
+}
+
+.cards--compact .facts-row {
+  gap: 4px 14px;
+  font-size: 14px;
+}
+
+.cards--compact .facts-row .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.cards--compact .card__foot {
+  display: none;
+}
+
+.cards--compact .round {
+  width: 34px;
+  height: 34px;
+  border-color: transparent;
+  background: rgba(255, 255, 255, 0.62);
+  box-shadow: none;
+  backdrop-filter: blur(6px);
+}
+
+.cards--compact .round:hover {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.cards--compact .round.is-on {
+  background: var(--accent);
+}
+
+.cards--compact .card__nav {
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow: none;
+  font-size: 20px;
+  backdrop-filter: blur(6px);
+}
+
+.cards--compact .card__nav:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
 .card__foot {
   display: flex;
   align-items: center;
@@ -1048,7 +1170,7 @@ select.search__input {
 .card__type {
   color: var(--muted);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -1096,7 +1218,7 @@ select.search__input {
 }
 
 .toolbar__count {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .toolbar__right {
@@ -1210,7 +1332,7 @@ select.search__input {
   color: var(--accent);
 }
 
-/* Каталог: боковая колонка слева, объекты справа (как в Houzez) */
+/* Каталог и страница района: сверху поиск, слева карта и «Рекомендуемые», справа объекты (как «for sale» в Houzez) */
 .page-head__row {
   display: flex;
   flex-wrap: wrap;
@@ -1223,9 +1345,56 @@ select.search__input {
   font-size: clamp(26px, 3.2vw, 42px);
 }
 
+.page-head__lead {
+  max-width: 760px;
+  margin-top: 8px;
+}
+
+/* районы региона / регионы — чипами с количеством объектов */
+.area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 22px;
+}
+
+.area-chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.area-chips a span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.area-chips a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.area-chips a.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.area-chips a.is-active span {
+  color: rgba(255, 255, 255, 0.8);
+}
+
 .catalog {
   display: grid;
-  grid-template-columns: 340px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: var(--gap);
   align-items: start;
 }
@@ -1273,7 +1442,7 @@ select.search__input {
 .side-area__count {
   margin-top: 12px;
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .side-list + .side-list {
@@ -1290,7 +1459,7 @@ select.search__input {
 
 .side-list__region {
   margin-bottom: 4px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .side-list ul {
@@ -1320,7 +1489,7 @@ select.search__input {
   background: var(--page);
   color: var(--muted);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   text-align: center;
 }
 
@@ -1359,8 +1528,37 @@ select.search__input {
 
 .side-featured__item {
   display: grid;
-  gap: 8px;
+  grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
+  align-content: center;
+  gap: 6px 16px;
   animation: t-in 0.35s ease;
+}
+
+.side-featured__item[hidden] {
+  display: none;
+}
+
+.side-featured__item .side-featured__photo {
+  grid-row: span 2;
+}
+
+.side-featured__item .side-featured__title {
+  align-self: end;
+}
+
+.side-featured__item .facts-row {
+  align-self: start;
+}
+
+/* карта найденных объектов */
+.side-map {
+  padding: 0;
+  overflow: hidden;
+}
+
+.map.map--side {
+  height: clamp(300px, calc(100vh - 470px), 560px);
+  border-radius: 0;
 }
 
 .side-featured__photo {
@@ -1424,14 +1622,9 @@ select.search__input {
   background: var(--accent);
 }
 
-/* левая колонка тянется на всю высоту списка, а «Рекомендуемые» остаются на виду при прокрутке */
-@media (min-width: 1181px) {
+/* карта и «Рекомендуемые» остаются на виду, пока листается список (если колонка помещается в экран) */
+@media (min-width: 1181px) and (min-height: 820px) {
   .catalog .sidebar {
-    align-self: stretch;
-    align-content: start;
-  }
-
-  .side-featured {
     position: sticky;
     top: 132px;
   }
@@ -1542,7 +1735,7 @@ select.search__input {
   border-radius: 50%;
   background: var(--accent);
   color: #fff;
-  font-weight: 800;
+  font-weight: 700;
   box-shadow: 0 0 0 6px rgba(7, 151, 176, 0.14);
 }
 
@@ -1687,6 +1880,34 @@ select.search__input {
   font-size: 15px;
 }
 
+/* первая статья — крупная, шириной в две карточки: фото слева, текст справа */
+@media (min-width: 721px) {
+  .rail > .post:first-child {
+    grid-column: span 2;
+    flex-direction: row;
+  }
+
+  .rail > .post:first-child img {
+    flex: 0 0 56%;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+
+  .rail > .post:first-child .post__body {
+    align-content: center;
+    padding: clamp(20px, 2.4vw, 32px);
+  }
+
+  .rail > .post:first-child h3 {
+    font-size: 24px;
+    line-height: 1.25;
+  }
+
+  .rail > .post:first-child p {
+    font-size: 16px;
+  }
+}
+
 /* Отзывы: крупная цитата по центру и ряд фото клиентов */
 .testimonials {
   text-align: center;
@@ -1806,6 +2027,82 @@ select.search__input {
   object-fit: cover;
 }
 
+/* офис на карте рядом с текстом «О нас» */
+.office {
+  display: grid;
+  border-radius: var(--radius-sm);
+  background: var(--page);
+  overflow: hidden;
+}
+
+.office__map {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 30vw, 340px);
+  border: 0;
+}
+
+.office__info {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 18px 20px 20px;
+}
+
+.office__info .eyebrow {
+  margin: 0;
+}
+
+.office__addr {
+  display: flex;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.office__addr .icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+/* команда */
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team__item {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+}
+
+.team__item img {
+  width: 100%;
+  aspect-ratio: 1;
+  margin-bottom: 10px;
+  border-radius: var(--radius-sm);
+  background: var(--page);
+  object-fit: cover;
+}
+
+.team__item b {
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.team__item span {
+  color: var(--muted);
+  font-size: 15px;
+}
+
 .facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1825,7 +2122,7 @@ select.search__input {
   display: block;
   color: var(--accent);
   font-size: 26px;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .facts span {
@@ -1887,7 +2184,8 @@ select.search__input {
   gap: 16px;
   padding: 22px var(--pad);
   border-radius: var(--radius-sm);
-  background: var(--surface);
+  /* тот же светлый градиент, что в «Шагах покупки» и на лендинге */
+  background: linear-gradient(135deg, #dff3f7 0%, #ffffff 65%);
 }
 
 .cta-inline strong {
@@ -1939,7 +2237,7 @@ select.search__input {
   background: rgba(255, 255, 255, 0.94);
   color: var(--text);
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .prop-head {
@@ -1964,8 +2262,9 @@ select.search__input {
 }
 
 .prop-head__price {
+  color: var(--ink);
   font-size: clamp(28px, 3vw, 40px);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
@@ -2076,7 +2375,7 @@ select.search__input {
 }
 
 .prop-map {
-  height: 380px;
+  height: 320px;
   border: 0;
   border-radius: var(--radius-sm);
   width: 100%;
@@ -2359,7 +2658,7 @@ select.search__input {
 
 .donut__center strong {
   font-size: clamp(22px, 2.2vw, 28px);
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .donut__center span {
@@ -2545,7 +2844,7 @@ select.search__input {
 .qv__type {
   color: var(--accent);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -2556,11 +2855,12 @@ select.search__input {
 }
 
 .qv__price {
+  color: var(--ink);
   padding: 12px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   font-size: 26px;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .qv__desc {
@@ -2750,7 +3050,7 @@ select.search__input {
 }
 
 .cmp-card__title {
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -2805,7 +3105,7 @@ select.search__input {
   border-radius: 16px 0 0 16px;
   background: var(--accent);
   color: #fff;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
   box-shadow: -6px 8px 24px rgba(0, 0, 0, 0.18);
 }
@@ -2897,7 +3197,7 @@ select.search__input {
 
 .cmp__item small {
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .cmp__hint {
@@ -2962,7 +3262,7 @@ select.search__input {
 .footer h4 {
   margin: 0 0 12px;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .footer ul {
@@ -3096,7 +3396,23 @@ select.search__input {
   }
 
   .catalog .sidebar {
+    display: contents;
+  }
+
+  .side-map {
+    order: 1;
+  }
+
+  .map.map--side {
+    height: 300px;
+  }
+
+  .catalog__main {
     order: 2;
+  }
+
+  .side-featured {
+    order: 3;
   }
 
   .prop__side {

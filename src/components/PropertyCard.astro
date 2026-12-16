@@ -7,8 +7,9 @@ import { url } from '../data/site';
 
 interface Props {
   p: Property;
+  hidden?: boolean; // скрыта до работы фильтров (на странице района — объекты других районов)
 }
-const { p } = Astro.props;
+const { p, hidden = false } = Astro.props;
 const href = url(`/property/${p.slug}/`);
 const place = [p.subarea, p.areaName].filter((x, i, a) => x && a.indexOf(x) === i).join(', ');
 const perM2 = p.built ? `${Math.round(p.price / p.built).toLocaleString('ru-RU')} € / м²` : '';
@@ -17,6 +18,7 @@ const short = p.description.length > 220 ? `${p.description.slice(0, p.descripti
 
 <article
   class="card"
+  hidden={hidden}
   data-card
   data-ref={p.ref}
   data-region={p.regionSlug ?? ''}

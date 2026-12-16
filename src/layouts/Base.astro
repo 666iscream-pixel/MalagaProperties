@@ -89,11 +89,11 @@ const org = {
             <Icon name="phone" />
             <span>{site.phone}</span>
           </a>
-          <a class="nav__icon" href={url('/favorites/')} aria-label="Избранное" title="Избранное">
+          <a class="nav__icon" href={url('/favorites/')} aria-label="Избранное" data-tip="Избранное: объекты, отмеченные сердечком">
             <Icon name="heart" />
             <span class="nav__count" data-fav-count hidden>0</span>
           </a>
-          <a class="nav__icon" href={url('/compare/')} data-cmp-toggle aria-label="Сравнение" title="Сравнение">
+          <a class="nav__icon" href={url('/compare/')} data-cmp-toggle aria-label="Сравнение" data-tip="Сравнение: до 4 объектов рядом">
             <Icon name="compare" />
             <span class="nav__count" data-cmp-head hidden>0</span>
           </a>

@@ -3,6 +3,14 @@ import Base from '../layouts/Base.astro';
 import Reviews from '../components/Reviews.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { site, url } from '../data/site';
+
+// временные карточки: имена, должности и фото пришлёт клиент
+const team = [
+  { name: 'Имя Фамилия', role: 'Руководитель' },
+  { name: 'Имя Фамилия', role: 'Менеджер по продажам' },
+  { name: 'Имя Фамилия', role: 'Менеджер по продажам' },
+  { name: 'Имя Фамилия', role: 'Юрист' },
+];
 ---
 
 <Base title="О нас" active="about" description="Malaga Community — помощь иностранцам в переезде и покупке недвижимости на Коста-дель-Соль.">
@@ -32,6 +40,25 @@ import { site, url } from '../data/site';
         <a class="btn" href={site.googleMaps} target="_blank" rel="noopener">Проложить маршрут</a>
         <a class="link" href={url('/contact/')}>Все контакты →</a>
       </div>
+    </section>
+    <section class="tile" id="team">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Команда</p>
+          <h2><span class="hl">Люди</span>, которые ведут вашу сделку</h2>
+        </div>
+      </div>
+      <ul class="team">
+        {
+          team.map((m) => (
+            <li class="team__item">
+              <img src={url('/img/team/placeholder.svg')} alt="" loading="lazy" />
+              <b>{m.name}</b>
+              <span>{m.role}</span>
+            </li>
+          ))
+        }
+      </ul>
     </section>
     <Reviews />
     <FinalCta />
